@@ -1,0 +1,525 @@
+{
+  "image": "../assets/japan06.jpg",
+  "made": {
+    "by": "claude-opus-5-6",
+    "on": "2026-12-27"
+  },
+  "measured": "../measured/japan06.json",
+  "look": "A sheet music cover: a woman's face cut from flat shapes, with one heavy-lidded eye, under giant black characters. The black title and hair come first, then the single eye, then the outline lips. Newsprint in German fills part of her head and the corners, which is the strangest thing here. It feels like a collage made with scissors, though most of it is drawn.",
+  "seen": {
+    "colour": [
+      {
+        "note": "Aged cream paper #ECDABA, about 24%, is her lit face and the gaps",
+        "at": [
+          [
+            152,
+            180,
+            365,
+            720
+          ]
+        ]
+      },
+      {
+        "note": "Black #010204, about 20%, for title, hair and curl",
+        "at": [
+          [
+            134,
+            38,
+            540,
+            202
+          ],
+          [
+            5,
+            218,
+            230,
+            585
+          ],
+          [
+            310,
+            400,
+            410,
+            550
+          ]
+        ]
+      },
+      {
+        "note": "Orange #DA8C3B is the shaded side of her face, neck and the top band",
+        "at": [
+          [
+            0,
+            0,
+            412,
+            150
+          ],
+          [
+            42,
+            384,
+            152,
+            690
+          ]
+        ]
+      },
+      {
+        "note": "Brick red #BA4625 is kept to one block behind the hair, the heart and a small shape",
+        "at": [
+          [
+            1,
+            151,
+            228,
+            301
+          ],
+          [
+            402,
+            560,
+            530,
+            725
+          ]
+        ]
+      },
+      {
+        "note": "Browns are warm shadow between the bright parts",
+        "at": [
+          [
+            230,
+            98,
+            550,
+            400
+          ]
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "note": "The page is split into rectangles by a vertical at about x 230 and horizontals near y 150 and y 400, and the face is laid over them",
+        "at": [
+          [
+            0,
+            0,
+            550,
+            767
+          ]
+        ]
+      },
+      {
+        "note": "The face fills the left two thirds and is itself split in half by a straight vertical, light and dark",
+        "at": [
+          [
+            42,
+            180,
+            370,
+            720
+          ]
+        ]
+      },
+      {
+        "note": "Three columns of credits run down the right, reading right to left",
+        "at": [
+          [
+            410,
+            415,
+            540,
+            660
+          ]
+        ]
+      },
+      {
+        "note": "One line of thin text closes the top and one the bottom",
+        "at": [
+          [
+            28,
+            6,
+            528,
+            34
+          ],
+          [
+            148,
+            717,
+            534,
+            755
+          ]
+        ]
+      }
+    ],
+    "line": [
+      {
+        "note": "Few lines. The lips are only a thin red outline",
+        "at": [
+          [
+            152,
+            611,
+            232,
+            654
+          ]
+        ]
+      },
+      {
+        "note": "Lashes are a row of small black spikes on a curved lid",
+        "at": [
+          [
+            198,
+            433,
+            290,
+            468
+          ]
+        ]
+      },
+      {
+        "note": "Fine pale rings circle the sun disc",
+        "at": [
+          [
+            26,
+            38,
+            136,
+            146
+          ]
+        ]
+      }
+    ],
+    "type": [
+      {
+        "note": "The main title is black shapes as much as letters, with dots, leaves and a sweeping blade",
+        "at": [
+          [
+            134,
+            38,
+            340,
+            202
+          ],
+          [
+            344,
+            38,
+            540,
+            202
+          ]
+        ]
+      },
+      {
+        "note": "All other Japanese text is thin, even and squarish, drawn as if with one pen",
+        "at": [
+          [
+            28,
+            6,
+            528,
+            34
+          ],
+          [
+            410,
+            415,
+            540,
+            660
+          ],
+          [
+            148,
+            717,
+            534,
+            755
+          ]
+        ]
+      },
+      {
+        "note": "German serif newsprint is used as texture, turned sideways at the right and upside down at the left",
+        "at": [
+          [
+            230,
+            200,
+            368,
+            402
+          ],
+          [
+            358,
+            38,
+            548,
+            242
+          ],
+          [
+            0,
+            595,
+            150,
+            730
+          ]
+        ]
+      },
+      {
+        "note": "Three stencil capitals stacked at the lower left, possibly HOR",
+        "at": [
+          [
+            6,
+            625,
+            33,
+            730
+          ]
+        ]
+      }
+    ],
+    "texture": [
+      {
+        "note": "Small black specks or halftone make the greys beside the hair and under the eye",
+        "at": [
+          [
+            42,
+            366,
+            152,
+            480
+          ],
+          [
+            215,
+            448,
+            288,
+            492
+          ]
+        ]
+      },
+      {
+        "note": "Paper is stained at the edges and worn at the corners",
+        "at": [
+          [
+            0,
+            700,
+            550,
+            767
+          ]
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "note": "The title lies over the sun, colour blocks and newsprint without moving aside",
+        "at": [
+          [
+            14,
+            38,
+            540,
+            202
+          ]
+        ]
+      },
+      {
+        "note": "Credits run straight over the heart and stay readable",
+        "at": [
+          [
+            410,
+            555,
+            540,
+            660
+          ]
+        ]
+      },
+      {
+        "note": "Hair is cut by the same vertical that splits the background, so part of her head becomes newsprint",
+        "at": [
+          [
+            185,
+            218,
+            368,
+            402
+          ]
+        ]
+      }
+    ],
+    "oddities": [
+      {
+        "note": "Only one eye is drawn",
+        "at": [
+          [
+            186,
+            418,
+            322,
+            492
+          ]
+        ]
+      },
+      {
+        "note": "A bird-like head in the same colours sits at her right, unexplained",
+        "at": [
+          [
+            380,
+            300,
+            550,
+            398
+          ]
+        ]
+      },
+      {
+        "note": "The heart has a second orange heart slipped behind it",
+        "at": [
+          [
+            402,
+            548,
+            542,
+            725
+          ]
+        ]
+      },
+      {
+        "note": "Newsprint faces three different ways",
+        "at": [
+          [
+            230,
+            200,
+            368,
+            402
+          ],
+          [
+            358,
+            38,
+            548,
+            242
+          ],
+          [
+            0,
+            595,
+            150,
+            730
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": {
+    "leaves_open": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Leaves out her other eye, half her outline and any reason for the bird. States the song's credits in full.",
+      "at": [
+        [
+          42,
+          384,
+          152,
+          690
+        ],
+        [
+          380,
+          300,
+          550,
+          398
+        ]
+      ]
+    },
+    "tension": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "A soft, seductive face against a hard grid of blocks and newsprint. It helps: she looks modern and a little unreal.",
+      "at": [
+        [
+          0,
+          0,
+          550,
+          767
+        ]
+      ]
+    },
+    "who": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "A woman with waved hair and a beauty spot, half looking at us and half falling asleep.",
+      "at": [
+        [
+          42,
+          180,
+          370,
+          720
+        ]
+      ]
+    },
+    "understanding": {
+      "state": "not applicable",
+      "text": "She is being shown, not studied. Nothing here tries to work anything out."
+    },
+    "time": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Around 1930, from the bob, the make-up and the cut-and-paste German text."
+    },
+    "real": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Real: worn corners and stains, and tiny slips between shapes.",
+      "at": [
+        [
+          0,
+          700,
+          550,
+          767
+        ]
+      ]
+    },
+    "body": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Draws you close, then holds you at a distance."
+    },
+    "worn": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "The flapper face is a cliché of the period. The title and the newsprint are not."
+    },
+    "talking_to": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "People who play film songs at home: it is harmonica sheet music, number 6. Glamorous and knowing.",
+      "at": [
+        [
+          28,
+          6,
+          528,
+          34
+        ]
+      ]
+    },
+    "maker": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "A designer in a film company who had foreign magazines at hand."
+    },
+    "tradition": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Japanese modernism of the film world, borrowing from Dada collage and Art Deco."
+    },
+    "whole": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Yes, because orange, black and cream repeat in every part. The heart is the weakest link.",
+      "at": [
+        [
+          0,
+          0,
+          550,
+          767
+        ]
+      ]
+    },
+    "sound": {
+      "state": "can't tell",
+      "text": "It is a cover for music, and the red line mentions a Columbia record, but the song can't be heard from the page."
+    },
+    "over_time": {
+      "state": "not applicable",
+      "text": "A single printed image."
+    },
+    "leads": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Black leads, in title and hair. The lips are held back to a thin line, which makes you look for them.",
+      "at": [
+        [
+          134,
+          38,
+          540,
+          202
+        ],
+        [
+          152,
+          611,
+          232,
+          654
+        ]
+      ]
+    }
+  },
+  "owner": [],
+  "summary": {
+    "ai": "A woman's face built from flat cut shapes in orange, cream and black, half lit and half shaded by one straight vertical. Behind her the page is divided into blocks, some filled with German newsprint used as texture. The title is so heavy that its characters become shapes of their own. It feels glamorous, sleepy and slightly strange. It is harmonica sheet music for a film song, probably from around 1930, mixing Art Deco with cut-and-paste collage.",
+    "owner": ""
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "families": [
+    {
+      "id": "cut-shapes",
+      "name": "Cut shapes",
+      "what": "One flat figure, almost no outlines, with a frame or strip that breaks the calm"
+    },
+    {
+      "id": "built-signs",
+      "name": "Built signs",
+      "what": "Bars, rings and diagonals put together like objects, with lettering as part of the building"
+    }
+  ],
+  "findings": [
+    {
+      "text": "Very few inks, usually two to four, and the bare paper counts as one of the colours: it makes the dress, the skin, the samurai's robe",
+      "images": [
+        "japan03",
+        "japan05",
+        "japan07",
+        "swiss"
+      ],
+      "verdict": "right",
+      "owner": "Right for all"
+    },
+    {
+      "text": "Colour is few rather than small. One colour may fill a third of the picture, but any second accent stays tiny: green at about 1% on the elephant, yellow at about 2% on the children's magazine",
+      "images": [
+        "japan07",
+        "japan05",
+        "japan03"
+      ],
+      "verdict": "right",
+      "owner": "Right for all. Asked what \"small amounts of color\" meant: \"Few colors\""
+    },
+    {
+      "text": "One big simple shape does most of the work, with empty space around it: a semicircle of an elephant, a red corner block, a ring crossed by a pen",
+      "images": [
+        "japan07",
+        "japan03",
+        "japan04"
+      ],
+      "verdict": "right",
+      "owner": "Right for all"
+    },
+    {
+      "text": "A strict frame or grid is set up, then broken in one clear place: a frame line through a face, one tilted strip, a pen across a ring, bars cut to different lengths",
+      "images": [
+        "japan03",
+        "japan05",
+        "japan04",
+        "swiss",
+        "japan01"
+      ],
+      "verdict": "right",
+      "owner": "Right for all"
+    },
+    {
+      "text": "Shapes meet without outlines, and details are gaps or a single thin line. The shop signs are the exception: they are held by heavy black outlines",
+      "images": [
+        "japan07",
+        "japan05",
+        "japan03",
+        "japan04"
+      ],
+      "verdict": "right",
+      "owner": "Right for all"
+    },
+    {
+      "text": "The title is drawn as heavy black or coloured shapes. Everything else is small and thin, in columns, often vertical",
+      "images": [
+        "japan06",
+        "japan05",
+        "japan07",
+        "japan01"
+      ],
+      "verdict": "right",
+      "owner": "Right for all"
+    },
+    {
+      "text": "The strict shapes are softened by print: grain, speckle, ink that slipped a hair, worn paper. The Swiss posters have almost none of this",
+      "images": [
+        "japan05",
+        "japan04",
+        "japan07",
+        "japan01"
+      ],
+      "verdict": "right",
+      "owner": "Right for all"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "image": "../assets/japan03.jpg",
+  "made": {
+    "by": "claude-opus-5-6",
+    "on": "2026-12-27"
+  },
+  "measured": "../measured/japan03.json",
+  "look": "A magazine cover with a stern samurai drawn in three flat tones: orange-red, black and cream. The big red block in the top left and the black hair come first, then one hard eye. From there the eye drops past two sword hilts to a red pool with a drip above it. What is odd is that a red frame passes straight through the figure: left of it he is a solid cut-out against red, right of it he is a single thin line on bare paper.",
+  "seen": {
+    "colour": [
+      {
+        "note": "Cream paper #FAF3DB is both the ground and the man's skin and clothes, about 65%",
+        "at": [
+          [
+            72,
+            220,
+            305,
+            362
+          ]
+        ]
+      },
+      {
+        "note": "Red #DA5341, about 25%, has two jobs: a flat background and blood",
+        "at": [
+          [
+            0,
+            0,
+            305,
+            368
+          ],
+          [
+            176,
+            480,
+            386,
+            631
+          ]
+        ]
+      },
+      {
+        "note": "Blue-black #1B222B, about 6%, is saved for hair, collar, crest and hilts",
+        "at": [
+          [
+            222,
+            40,
+            335,
+            115
+          ],
+          [
+            200,
+            185,
+            324,
+            362
+          ],
+          [
+            124,
+            260,
+            187,
+            320
+          ],
+          [
+            165,
+            364,
+            334,
+            512
+          ]
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "note": "A red rectangle fills the top left corner to about two thirds of the width and just over half the height",
+        "at": [
+          [
+            0,
+            0,
+            305,
+            368
+          ]
+        ]
+      },
+      {
+        "note": "The figure straddles the rectangle's right edge, and the lower third is almost empty",
+        "at": [
+          [
+            72,
+            40,
+            386,
+            500
+          ]
+        ]
+      },
+      {
+        "note": "Text sits in two opposite corners: top right and bottom left. The signature is bottom right",
+        "at": [
+          [
+            424,
+            14,
+            447,
+            152
+          ],
+          [
+            22,
+            494,
+            50,
+            650
+          ],
+          [
+            422,
+            638,
+            455,
+            656
+          ]
+        ]
+      }
+    ],
+    "line": [
+      {
+        "note": "A red line about 5 px thick closes the rectangle where the figure has covered it",
+        "at": [
+          [
+            298,
+            110,
+            306,
+            368
+          ],
+          [
+            72,
+            360,
+            306,
+            368
+          ]
+        ]
+      },
+      {
+        "note": "The right shoulder and arm are one thin brush line that thickens and thins",
+        "at": [
+          [
+            322,
+            235,
+            386,
+            500
+          ]
+        ]
+      },
+      {
+        "note": "The face is about ten short brush strokes: brow, eye, nose, mouth",
+        "at": [
+          [
+            243,
+            115,
+            290,
+            200
+          ]
+        ]
+      }
+    ],
+    "type": [
+      {
+        "note": "Hand-lettered characters in black, set vertically, with small wedge ends and a round full stop after each",
+        "at": [
+          [
+            424,
+            14,
+            447,
+            152
+          ],
+          [
+            22,
+            494,
+            50,
+            650
+          ]
+        ]
+      }
+    ],
+    "texture": [
+      {
+        "note": "The red is faintly uneven, like ink rolled on paper, and the paper is slightly stained",
+        "at": [
+          [
+            0,
+            0,
+            305,
+            368
+          ]
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "note": "The figure covers the red block, but the red frame line is drawn over his face and robe",
+        "at": [
+          [
+            298,
+            110,
+            306,
+            368
+          ]
+        ]
+      },
+      {
+        "note": "The black collar covers the red line where they meet",
+        "at": [
+          [
+            290,
+            185,
+            324,
+            280
+          ]
+        ]
+      }
+    ],
+    "oddities": [
+      {
+        "note": "Most of the body is never drawn: the left shoulder is only the edge of the red, the right only a line",
+        "at": [
+          [
+            72,
+            220,
+            150,
+            362
+          ],
+          [
+            322,
+            235,
+            386,
+            500
+          ]
+        ]
+      },
+      {
+        "note": "The two hilts float with no blades and no hands",
+        "at": [
+          [
+            165,
+            364,
+            334,
+            512
+          ]
+        ]
+      },
+      {
+        "note": "The drip above the pool rises as if it just splashed",
+        "at": [
+          [
+            352,
+            480,
+            373,
+            590
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": {
+    "leaves_open": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Never shows who was cut or where the blades are. States the blood plainly.",
+      "at": [
+        [
+          165,
+          364,
+          334,
+          512
+        ],
+        [
+          176,
+          480,
+          386,
+          631
+        ]
+      ]
+    },
+    "tension": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Solid against outline, split by the red line. It helps: he looks half there, half gone.",
+      "at": [
+        [
+          72,
+          40,
+          386,
+          500
+        ]
+      ]
+    },
+    "who": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "A samurai looking sideways, wary or about to act.",
+      "at": [
+        [
+          222,
+          40,
+          335,
+          200
+        ]
+      ]
+    },
+    "understanding": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "He is watching something outside the picture, to our left or right, and we aren't told what."
+    },
+    "time": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Around the late 1920s or 1930s, from the lettering and flat cut-out drawing. It could pass for a new poster."
+    },
+    "real": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Confident handwork. The brush lines wobble and the lettering is uneven, but nothing is wasted.",
+      "at": [
+        [
+          322,
+          235,
+          386,
+          500
+        ],
+        [
+          424,
+          14,
+          447,
+          152
+        ]
+      ]
+    },
+    "body": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "A small jolt, then stillness: the eye and the pool hold you between them."
+    },
+    "worn": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Red, black and cream with a samurai is very familiar. Splitting the figure across a frame is not."
+    },
+    "talking_to": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "People about to be entertained by a sword drama. Dramatic, slightly amused with itself."
+    },
+    "maker": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Someone who signs with a brushed mark like an R and a dot. The text reads issue 170 of the Fuji Weekly.",
+      "at": [
+        [
+          422,
+          638,
+          455,
+          656
+        ],
+        [
+          22,
+          494,
+          50,
+          650
+        ],
+        [
+          424,
+          14,
+          447,
+          152
+        ]
+      ]
+    },
+    "tradition": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Japanese modernist print: brush drawing meeting European poster design."
+    },
+    "whole": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Fully together. Every part uses the same three tones, and the empty paper is part of the figure.",
+      "at": [
+        [
+          0,
+          0,
+          462,
+          664
+        ]
+      ]
+    },
+    "sound": {
+      "state": "not applicable",
+      "text": "A printed cover with no sound."
+    },
+    "over_time": {
+      "state": "not applicable",
+      "text": "A single image, though the falling drop suggests a moment."
+    },
+    "leads": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The red block and the eye lead. The text and the hilts wait their turn.",
+      "at": [
+        [
+          0,
+          0,
+          305,
+          368
+        ],
+        [
+          243,
+          115,
+          290,
+          150
+        ]
+      ]
+    }
+  },
+  "owner": [],
+  "summary": {
+    "ai": "A samurai on a magazine cover, made from three flat tones: red, blue-black and bare cream paper. A red rectangle cuts the picture, and the figure changes as he crosses it, from a solid cut-out to a single brush line. Most of him is never drawn. It feels tense and controlled, with two small hilts and one red pool telling the story. The text names the Fuji Weekly, issue 170. It is probably from the late 1920s or 1930s, when Japanese brush drawing met European poster design.",
+    "owner": ""
+  }
+}

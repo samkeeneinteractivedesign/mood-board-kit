@@ -1,0 +1,288 @@
+{
+  "paper-cream": {
+    "from": "japan03:measured.area.0.hex"
+  },
+  "paper-cream-share": {
+    "from": "japan03:measured.area.0.percent"
+  },
+  "block-red": {
+    "from": "japan03:measured.area.1.hex"
+  },
+  "block-red-share": {
+    "from": "japan03:measured.area.1.percent"
+  },
+  "ink-blue-black": {
+    "from": "japan03:measured.area.2.hex"
+  },
+  "ink-blue-black-share": {
+    "from": "japan03:measured.area.2.percent"
+  },
+  "warm-black": {
+    "from": "japan07:measured.area.0.hex"
+  },
+  "warm-black-share": {
+    "from": "japan07:measured.area.0.percent"
+  },
+  "sky-orange": {
+    "from": "japan07:measured.area.1.hex"
+  },
+  "sky-orange-share": {
+    "from": "japan07:measured.area.1.percent"
+  },
+  "off-white": {
+    "from": "japan07:measured.area.2.hex"
+  },
+  "quiet-title-red": {
+    "from": "japan07:measured.area.3.hex"
+  },
+  "accent-green": {
+    "from": "japan07:measured.area.4.hex"
+  },
+  "accent-green-share": {
+    "from": "japan07:measured.area.4.percent"
+  },
+  "panel-teal": {
+    "from": "japan05:measured.area.0.hex"
+  },
+  "panel-teal-share": {
+    "from": "japan05:measured.area.0.percent"
+  },
+  "paper-tan": {
+    "from": "japan05:measured.area.1.hex"
+  },
+  "title-black": {
+    "from": "japan05:measured.area.3.hex"
+  },
+  "accent-yellow": {
+    "from": "japan05:measured.accents.0.hex"
+  },
+  "accent-yellow-share": {
+    "from": "japan05:measured.accents.0.percent"
+  },
+  "sign-paper": {
+    "from": "japan04:measured.area.0.hex"
+  },
+  "sign-paper-share": {
+    "from": "japan04:measured.area.0.percent"
+  },
+  "sign-black": {
+    "from": "japan04:measured.area.1.hex"
+  },
+  "sign-blue": {
+    "from": "japan04:measured.area.2.hex"
+  },
+  "sign-red": {
+    "from": "japan04:measured.area.3.hex"
+  },
+  "sign-yellow": {
+    "from": "japan04:measured.area.4.hex"
+  },
+  "poster-grey": {
+    "from": "swiss:measured.area.0.hex"
+  },
+  "poster-blue": {
+    "from": "swiss:measured.area.1.hex"
+  },
+  "poster-yellow": {
+    "from": "swiss:measured.area.2.hex"
+  },
+  "poster-red": {
+    "from": "swiss:measured.area.3.hex"
+  },
+  "poster-black": {
+    "from": "swiss:measured.area.5.hex"
+  },
+  "inks": {
+    "value": "two to four",
+    "images": [
+      "japan03",
+      "japan05",
+      "japan07",
+      "swiss"
+    ],
+    "by": "seen"
+  },
+  "accent-cap": {
+    "value": "about 2%",
+    "images": [
+      "japan05",
+      "japan07"
+    ],
+    "by": "seen"
+  },
+  "big-shape-width": {
+    "value": "60 to 87% of the width",
+    "images": [
+      "japan07",
+      "japan03",
+      "japan08"
+    ],
+    "by": "seen"
+  },
+  "frame-line": {
+    "value": "3 to 5 px",
+    "images": [
+      "japan03",
+      "japan05"
+    ],
+    "by": "seen"
+  },
+  "hairline": {
+    "value": "1 px",
+    "images": [
+      "japan04",
+      "japan02"
+    ],
+    "by": "seen"
+  },
+  "gap-line": {
+    "value": "4 to 6 px",
+    "images": [
+      "japan07"
+    ],
+    "by": "seen"
+  },
+  "sign-outline": {
+    "value": "about 10 px",
+    "images": [
+      "japan04"
+    ],
+    "by": "seen"
+  },
+  "strip-tilt": {
+    "value": "about 7 degrees",
+    "images": [
+      "japan05"
+    ],
+    "by": "seen"
+  },
+  "pen-tilt": {
+    "value": "about 30 degrees",
+    "images": [
+      "japan04"
+    ],
+    "by": "seen"
+  },
+  "bar-tilt": {
+    "value": "45 degrees",
+    "images": [
+      "swiss"
+    ],
+    "by": "seen"
+  },
+  "title-height": {
+    "value": "8 to 21% of the page height",
+    "images": [
+      "japan05",
+      "japan06",
+      "japan07"
+    ],
+    "by": "seen"
+  },
+  "title-stroke": {
+    "value": "up to 40 px",
+    "images": [
+      "japan06"
+    ],
+    "by": "seen"
+  },
+  "small-stroke": {
+    "value": "about 3 px",
+    "images": [
+      "japan06"
+    ],
+    "by": "seen"
+  },
+  "small-height": {
+    "value": "2 to 4% of the page height",
+    "images": [
+      "japan03",
+      "japan05",
+      "japan07"
+    ],
+    "by": "seen"
+  },
+  "slip": {
+    "value": "1 to 2 px",
+    "images": [
+      "japan05",
+      "japan01"
+    ],
+    "by": "guessed"
+  },
+  "ui-body": {
+    "value": "17 px",
+    "images": [
+      "japan03"
+    ],
+    "by": "guessed"
+  },
+  "ui-small": {
+    "value": "13 px",
+    "images": [
+      "japan03"
+    ],
+    "by": "guessed"
+  },
+  "ui-title": {
+    "value": "56 px or more",
+    "images": [
+      "japan05",
+      "japan06"
+    ],
+    "by": "guessed"
+  },
+  "ui-frame": {
+    "value": "3 px",
+    "images": [
+      "japan05"
+    ],
+    "by": "guessed"
+  },
+  "ui-outline": {
+    "value": "4 px",
+    "images": [
+      "japan04"
+    ],
+    "by": "guessed"
+  },
+  "ui-touch": {
+    "value": "44 px",
+    "images": [
+      "japan04"
+    ],
+    "by": "guessed"
+  },
+  "ui-margin": {
+    "value": "24 px",
+    "images": [
+      "japan05"
+    ],
+    "by": "guessed"
+  },
+  "mottle": {
+    "value": "about 1 px",
+    "images": [
+      "japan05",
+      "japan04"
+    ],
+    "by": "seen"
+  },
+  "bare-specks": {
+    "value": "about ten",
+    "images": [
+      "japan05"
+    ],
+    "by": "seen"
+  },
+  "quiet-title-share": {
+    "from": "japan07:measured.area.3.percent"
+  },
+  "ui-figure": {
+    "value": "26 px",
+    "images": [
+      "japan05"
+    ],
+    "by": "guessed"
+  }
+}

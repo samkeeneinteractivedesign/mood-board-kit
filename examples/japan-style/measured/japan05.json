@@ -1,0 +1,107 @@
+{
+  "accents" : [
+    {
+      "at" : [
+        [
+          271,
+          688,
+          329,
+          831
+        ],
+        [
+          501,
+          536,
+          554,
+          634
+        ],
+        [
+          327,
+          568,
+          411,
+          601
+        ],
+        [
+          278,
+          483,
+          312,
+          537
+        ],
+        [
+          176,
+          570,
+          263,
+          604
+        ],
+        [
+          276,
+          243,
+          324,
+          279
+        ]
+      ],
+      "hex" : "#E9A22C",
+      "percent" : 1.84
+    }
+  ],
+  "area" : [
+    {
+      "hex" : "#629589",
+      "percent" : 38.42
+    },
+    {
+      "hex" : "#DCC1A4",
+      "percent" : 25.86
+    },
+    {
+      "hex" : "#E5E1DD",
+      "percent" : 15.82
+    },
+    {
+      "hex" : "#2B2B2A",
+      "percent" : 7.25
+    },
+    {
+      "hex" : "#C39B74",
+      "percent" : 5.33
+    },
+    {
+      "hex" : "#4A3A2C",
+      "percent" : 1.74
+    }
+  ],
+  "edge_percent" : 4.67,
+  "file" : "japan05.webp",
+  "ink_percent" : 60.73,
+  "median_ink_run_px" : 19,
+  "row_period" : null,
+  "settings" : {
+    "accent_min_chroma" : 38,
+    "accent_min_distance" : 18,
+    "accent_min_hue_degrees" : 15,
+    "accent_min_lightness" : 35,
+    "accent_min_share" : 0.00008,
+    "accent_min_solid_px" : 4,
+    "accent_most" : 12,
+    "accent_vivid_share" : 0.05,
+    "area_merge_distance" : 14,
+    "area_most" : 6,
+    "box_min_share" : 0.02,
+    "box_most" : 6,
+    "box_tile_px" : 12,
+    "colour_bits" : 5,
+    "core_min_strength" : 0.9,
+    "core_reach_px" : 2,
+    "edge_min_lightness" : 10,
+    "ink_min_distance" : 18,
+    "row_max_px" : 24,
+    "row_min_px" : 2,
+    "row_min_strength" : 0.35,
+    "row_smooth_px" : 8
+  },
+  "sha256" : "8fff04d4689930c9ec5f9db1019be5816fa18b735c87a85de4e9c030109e86a5",
+  "size" : [
+    819,
+    1024
+  ],
+  "tool" : "pixels 2"
+}

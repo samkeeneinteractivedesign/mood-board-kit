@@ -1,0 +1,449 @@
+{
+  "image": "../assets/japan08.jpg",
+  "made": {
+    "by": "claude-opus-5-6",
+    "on": "2026-12-27"
+  },
+  "measured": "../measured/japan08.json",
+  "look": "A product photo of twenty postcards laid out in a tidy four-by-five grid on white, each a different old Japanese advert. The grid comes first, then whichever card is brightest: the pink and yellow face, the yellow elephant, the red cards. Two cards are ones I have already seen in this group, the toothpaste elephant and the Tanaka pen. The odd thing is that many cards lie on their side, so half the pictures have to be read with your head tilted.",
+  "seen": {
+    "colour": [
+      {
+        "note": "White page and gaps, #FDFDFC, hold it together",
+        "at": [
+          [
+            122,
+            0,
+            130,
+            693
+          ]
+        ]
+      },
+      {
+        "note": "Taken together it is loud: red #F04E41, yellow #E1BA16, pink #ED5872, green #3CB978 and blue #1683CC",
+        "at": [
+          [
+            0,
+            0,
+            640,
+            693
+          ]
+        ]
+      },
+      {
+        "note": "Taken one card at a time, most keep to about three or four inks and paper",
+        "at": [
+          [
+            2,
+            355,
+            118,
+            518
+          ],
+          [
+            262,
+            527,
+            376,
+            688
+          ],
+          [
+            518,
+            527,
+            634,
+            690
+          ]
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "note": "Five columns by four rows, twenty cards of about 116 by 164 px with narrow white gaps",
+        "at": [
+          [
+            0,
+            0,
+            640,
+            693
+          ]
+        ]
+      },
+      {
+        "note": "Many cards put one big shape against an almost empty ground",
+        "at": [
+          [
+            262,
+            527,
+            376,
+            688
+          ],
+          [
+            518,
+            2,
+            636,
+            166
+          ],
+          [
+            518,
+            527,
+            634,
+            690
+          ]
+        ]
+      },
+      {
+        "note": "One card is only lettering, in four columns of six, reading right to left",
+        "at": [
+          [
+            131,
+            180,
+            248,
+            346
+          ]
+        ]
+      }
+    ],
+    "line": [
+      {
+        "note": "Edges are mostly flat shape against flat shape. Thin lines are used sparingly, for wires, lashes and stripes",
+        "at": [
+          [
+            131,
+            354,
+            248,
+            518
+          ],
+          [
+            388,
+            180,
+            504,
+            342
+          ]
+        ]
+      },
+      {
+        "note": "Diagonals split or drive many of the cards",
+        "at": [
+          [
+            2,
+            4,
+            120,
+            168
+          ],
+          [
+            388,
+            354,
+            506,
+            520
+          ],
+          [
+            131,
+            527,
+            248,
+            690
+          ]
+        ]
+      }
+    ],
+    "type": [
+      {
+        "note": "The all-lettering card builds each column from a different shape: circles, thin strokes, squares and diamonds",
+        "at": [
+          [
+            131,
+            180,
+            248,
+            346
+          ]
+        ]
+      },
+      {
+        "note": "RADIO is a tall sign in orange on blue, with a face inside the letter's bowl",
+        "at": [
+          [
+            388,
+            180,
+            504,
+            342
+          ]
+        ]
+      },
+      {
+        "note": "Other lettering is too small here to read",
+        "at": [
+          [
+            518,
+            354,
+            634,
+            518
+          ]
+        ]
+      }
+    ],
+    "texture": [
+      {
+        "note": "Every card shows a fine paper grain and slight fading",
+        "at": [
+          [
+            262,
+            527,
+            376,
+            688
+          ]
+        ]
+      },
+      {
+        "note": "Soft grey airbrush shading appears on a few, such as the dog and the jazz players",
+        "at": [
+          [
+            2,
+            527,
+            120,
+            692
+          ],
+          [
+            388,
+            527,
+            506,
+            690
+          ]
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "note": "Each card throws a small shadow on the white, so they read as objects",
+        "at": [
+          [
+            360,
+            2,
+            380,
+            168
+          ]
+        ]
+      },
+      {
+        "note": "Inside the cards, shapes overlap flatly with no blending on most of them",
+        "at": [
+          [
+            2,
+            4,
+            120,
+            168
+          ],
+          [
+            262,
+            527,
+            376,
+            688
+          ]
+        ]
+      }
+    ],
+    "oddities": [
+      {
+        "note": "Several cards are shown sideways",
+        "at": [
+          [
+            518,
+            2,
+            636,
+            166
+          ],
+          [
+            388,
+            180,
+            504,
+            342
+          ],
+          [
+            2,
+            527,
+            120,
+            692
+          ]
+        ]
+      },
+      {
+        "note": "Cards are not perfectly straight or equal in size",
+        "at": [
+          [
+            0,
+            177,
+            120,
+            346
+          ]
+        ]
+      },
+      {
+        "note": "The mermaid card is shaded and detailed, unlike most of the others",
+        "at": [
+          [
+            262,
+            4,
+            380,
+            168
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": {
+    "leaves_open": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Leaves out who made each one and when. Shows plainly that this is a set.",
+      "at": [
+        [
+          0,
+          0,
+          640,
+          693
+        ]
+      ]
+    },
+    "tension": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Twenty loud pictures against a silent white grid. It helps you compare, and hurts each single card.",
+      "at": [
+        [
+          0,
+          0,
+          640,
+          693
+        ]
+      ]
+    },
+    "who": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Women, children, musicians, marchers, elephants, a zebra and dogs, mostly selling something.",
+      "at": [
+        [
+          131,
+          354,
+          248,
+          518
+        ],
+        [
+          388,
+          354,
+          506,
+          520
+        ],
+        [
+          388,
+          2,
+          506,
+          168
+        ]
+      ]
+    },
+    "understanding": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The photo lines the cards up like a collection to be compared.",
+      "at": [
+        [
+          0,
+          0,
+          640,
+          693
+        ]
+      ]
+    },
+    "time": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "The cards look like the 1920s and 30s. The photo is a recent shop picture."
+    },
+    "real": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The cards look like clean new prints of worn old ones: the grain is printed on, and the edges are crisp.",
+      "at": [
+        [
+          262,
+          527,
+          376,
+          688
+        ]
+      ]
+    },
+    "body": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Restless. The eye hops and does not settle."
+    },
+    "worn": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "The grid of cards is a very common product shot. Single cards, such as the angular black bird, are not common at all."
+    },
+    "talking_to": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Someone deciding whether to buy the set."
+    },
+    "maker": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "A publisher's or shop's photographer, showing many designers' work at once."
+    },
+    "tradition": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Japanese commercial modernism inside, an online shop outside."
+    },
+    "whole": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Only as a collection. The cards share flat colour and few inks, but don't share one design.",
+      "at": [
+        [
+          0,
+          0,
+          640,
+          693
+        ]
+      ]
+    },
+    "sound": {
+      "state": "not applicable",
+      "text": "A photo of cards with no sound."
+    },
+    "over_time": {
+      "state": "not applicable",
+      "text": "A single photo."
+    },
+    "leads": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "No single thing leads. The brightest cards win, and the lettering card is the calmest.",
+      "at": [
+        [
+          131,
+          354,
+          248,
+          518
+        ],
+        [
+          518,
+          2,
+          636,
+          166
+        ],
+        [
+          131,
+          180,
+          248,
+          346
+        ]
+      ]
+    }
+  },
+  "owner": [],
+  "summary": {
+    "ai": "Twenty old Japanese advertising cards, photographed in a neat white grid. Seen as a whole it is loud and restless, but most cards by themselves use a few flat inks, one large shape and a lot of empty ground. The best examples are an angular black bird, a boy with a watering can and a card made only of lettering. It is a recent product photo of designs probably from the 1920s and 30s, and it also contains the elephant and the pen seen elsewhere in this group.",
+    "owner": ""
+  }
+}

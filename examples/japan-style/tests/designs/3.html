@@ -1,0 +1,73 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><title>Tide Baths 3</title><style>html,body{margin:0;width:1200px;height:960px;overflow:hidden}svg{display:block}</style></head><body></body><script>
+let seed=7;const R=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const rect=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;
+const circ=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const path=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`;
+const line=(d,c,w,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" ${x}/>`;
+const txt=(s,x,y,z,c,o={})=>`<text x="${x}" y="${y}" font-size="${z}" fill="${c}" letter-spacing="${o.ls??z*.06}" text-anchor="${o.a||'start'}" font-weight="${o.w||500}" ${o.x||''}>${s}</text>`;
+// limb: hull of two circles
+const limb=(x1,y1,r1,x2,y2,r2,f)=>{const a=Math.atan2(y2-y1,x2-x1),d=Math.hypot(x2-x1,y2-y1),b=Math.acos((r1-r2)/d),p=(x,y,r,t)=>`${(x+r*Math.cos(t)).toFixed(1)} ${(y+r*Math.sin(t)).toFixed(1)}`;
+return path(`M${p(x1,y1,r1,a+b)}L${p(x2,y2,r2,a+b)}L${p(x2,y2,r2,a-b)}L${p(x1,y1,r1,a-b)}Z`,f)+circ(x1,y1,r1,f)+circ(x2,y2,r2,f)};
+const specks=(n,x,y,w,h,c)=>Array.from({length:n},()=>circ((x+R()*w).toFixed(1),(y+R()*h).toFixed(1),(.6+R()*.7).toFixed(2),c)).join('');
+const grain=s=>`<g filter="url(#g)">${s}</g>`;
+// cut letters, box 100 x 130, [width, path]
+const FAT={T:[100,'M0 0H100V42H73V130H27V42H0Z'],I:[46,'M0 0H46V130H0Z'],
+D:[100,'M0 0H46Q100 0 100 65Q100 130 46 130H0ZM45 32V98H54V32Z'],
+E:[90,'M0 0H90V37H46V46H90V84H46V93H90V130H0Z'],
+B:[98,'M0 0H60Q94 0 94 32Q94 56 78 63Q98 72 98 96Q98 130 62 130H0ZM44 34V43H60V34ZM44 86V95H62V86Z'],
+A:[106,'M30 0H76L106 130H60V101H47V130H0ZM49 44L46 72H61L58 44Z'],
+H:[102,'M0 0H46V46H56V0H102V130H56V84H46V130H0Z'],
+S:[94,'M40 0H94V36H44V45H58Q94 45 94 86Q94 130 54 130H0V94H50V85H36Q0 85 0 44Q0 0 40 0Z'],
+O:[110,'M55 0A55 65 0 0 1 55 130A55 65 0 0 1 55 0ZM50 32V98H60V32Z'],
+Y:[104,'M0 0H46L52 40L58 0H104L76 84V130H28V84Z']};
+const CUT={T:[100,'M0 0H100V34L70 42L78 130H22L30 42L0 34Z'],I:[50,'M4 0H46L50 130H0Z'],
+D:[100,'M0 0H34L100 58V72L34 130H0ZM40 46V84L58 65Z'],
+E:[88,'M0 0H88V32L40 43L88 52V80L40 90L88 100V130H0Z'],
+B:[96,'M0 0H60L94 30L74 62L96 94L62 130H0ZM40 28V46L58 37ZM40 82V104L60 93Z'],
+A:[110,'M38 0H72L110 130H66L55 96L44 130H0ZM55 38L47 70H63Z'],
+H:[100,'M0 0H42L37 47H63L58 0H100V130H58L63 83H37L42 130H0Z'],
+S:[92,'M34 0H92V30L42 42L92 70V96L58 130H0V100L50 88L0 60V34Z'],
+O:[108,'M34 0H74L108 40V90L74 130H34L0 90V40ZM54 36L42 65L54 94L66 65Z'],
+Y:[104,'M0 0H42L52 38L62 0H104L74 76V130H30V76Z'],
+K:[100,'M0 0H42V48L62 0H100L74 62L100 130H60L42 82V130H0Z']};
+const word=(s,x,y,h,set,f,gap=7,wide=1)=>{const k=h/130;let o='';for(const c of s){if(c==' '){x+=34*k*wide;continue}const[w,d]=set[c];o+=path(d,f,`fill-rule="evenodd" transform="translate(${x.toFixed(1)} ${y}) scale(${k*wide} ${k})"`);x+=w*k*wide+gap*k}word.end=x-gap*k;return o};
+// built letters: bars and 45 degree corners
+const bar=(c,x,y,w,h,s,f)=>{const a=s/2,b=w-a,t=a,e=h-a,m=h/2,k=Math.min(w,h)*.24,mid=w/2;const P={
+T:`M0 ${t}H${w}M${mid} ${t}V${h}`,I:`M${mid} 0V${h}`,D:`M${a} ${t}H${b-k}L${b} ${t+k}V${e-k}L${b-k} ${e}H${a}Z`,
+E:`M${w} ${t}H${a}V${e}H${w}M${a} ${m}H${w*.88}`,B:`M${a} ${t}H${b-k*.7}L${b} ${t+k*.7}V${e-k*.7}L${b-k*.7} ${e}H${a}ZM${a} ${m}H${b}`,
+A:`M${a} ${h}V${t+k}L${a+k} ${t}H${b-k}L${b} ${t+k}V${h}M${a} ${h*.62}H${b}`,H:`M${a} 0V${h}M${b} 0V${h}M${a} ${m}H${b}`,
+S:`M${w} ${t}H${a+k*.7}L${a} ${t+k*.7}V${m-k*.7}L${a+k*.7} ${m}H${b-k*.7}L${b} ${m+k*.7}V${e-k*.7}L${b-k*.7} ${e}H0`,
+O:`M${a+k} ${t}H${b-k}L${b} ${t+k}V${e-k}L${b-k} ${e}H${a+k}L${a} ${e-k}V${t+k}Z`,Y:`M${a} 0V${h*.3}L${mid} ${h*.3+mid-a}L${b} ${h*.3}V0M${mid} ${h*.3+mid-a}V${h}`,
+K:`M${a} 0V${h}M${b} 0V${m-(b-a)*.55+0}L${a+s*.6} ${m}L${b} ${m+(b-a)*.55}V${h}`};
+return `<path d="${P[c]}" fill="none" stroke="${f}" stroke-width="${s}" transform="translate(${x} ${y})"/>`};
+const draw=(sheet,paper,poster,app)=>{document.body.innerHTML=`<svg width="1200" height="960" viewBox="0 0 1200 960" font-family="Futura,'Avenir Next','Century Gothic',sans-serif"><defs>
+<filter id="g" filterUnits="userSpaceOnUse" x="-80" y="-20" width="720" height="960" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" values="1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1" result="m"/><feComposite in="SourceGraphic" in2="m" operator="arithmetic" k2="1" k3=".13" k4="-.065" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in"/></filter>
+<clipPath id="cp"><rect width="600" height="900"/></clipPath><clipPath id="ca"><rect width="390" height="844"/></clipPath></defs>
+<rect width="1200" height="960" fill="${sheet}"/>
+<g transform="translate(40 30)" clip-path="url(#cp)">${rect(0,0,600,900,paper)}${poster}</g>
+<g transform="translate(740 58)" clip-path="url(#ca)">${rect(0,0,390,844,paper)}${app}</g></svg>`};
+const P='#FAF3DB',K='#1B222B',R1='#DA5341';
+const strip=(x,y,w,h,s)=>`<g transform="translate(${x} ${y}) rotate(-7)">${grain(rect(0,0,w,h,K))}${s}</g>`;
+// diver, head down, toes at 0,0, hands at 0,330
+const diver=()=>{const L=(...a)=>limb(...a,K);
+return L(-12,140,13,-9,44,8)+path('M-17 46Q-17 14 -8 -4Q-1 14 -1 46Z',K)+L(12,140,13,60,86,10)+L(60,86,10,20,50,6)+path('M15 55Q2 44 4 30Q16 34 25 46Z',K)
++path('M-26 146H26L22 178H-22Z',R1)+path('M-22 183H22Q26 206 40 216Q46 224 42 234L30 236Q26 222 0 222Q-26 222 -30 236L-42 234Q-46 224 -40 216Q-26 206 -22 183Z',K)
++L(-34,232,9,-5,328,5)+L(34,232,9,5,328,5)+circ(0,246,17,K)+path('M-17.5 249H17.5A17.5 17.5 0 0 1 -17.5 249Z',R1)};
+let p=grain(rect(0,720,600,180,R1))+specks(9,0,730,600,170,P);
+p+=grain(line('M63 722V262M400 262H540V722'.replace('M400 262H540','M537 262H537'),R1,6)+rect(508,259,32,6,R1));
+p+=strip(60,262,372,46,txt('6 am to 10 pm',24,32,24,P));
+p+=`<g transform="translate(464 330) scale(1.12)">${grain(diver())}</g>`;
+p+=txt('Summer season',60,72,24,K)+txt('From 1 June',60,106,24,K);
+const t1=word('TIDE BATHS',0,0,100,CUT,P,6,.67),wd=word.end;
+p+=grain(`<g transform="translate(${60} 760)">${t1}</g>`);
+let a='';
+a+=txt('Tide Baths',24,48,20,K)+grain(word('TODAY',24,78,62,CUT,K,7,1));
+const tp=184,bot=728;
+a+=grain(line(`M26 ${tp}V${bot}M364 ${tp}V${bot}M24 ${tp+2}H366M24 266H366M24 348H366M24 646H366`,R1,4));
+const row=(y,t,l,n)=>txt(t,44,y+50,26,K,{ls:1})+txt(l,140,y+49,17,K,{ls:.4})+txt(n,346,y+49,17,K,{a:'end',ls:.2});
+a+=row(184,'6:30','Lane 2','8 places left')+row(266,'9:00','Lane 4','3 places left')+row(646,'18:00','Lane 5','6 places left');
+a+=strip(24,456,300,60,txt('12:30',16,40,26,P,{ls:1})+txt('Lane 1',106,39,17,P,{ls:.4})+txt('11 places left',288,39,17,P,{a:'end',ls:.2}));
+a+=`<g transform="translate(334 490) scale(.4)">${grain(diver())}</g>`;
+a+=grain(rect(0,bot,390,116,R1))+grain(word('BOOK',0,0,60,CUT,P,7,1).replace(/^/,'<g transform="translate(97 756)">')+'</g>');
+draw('#D3C9AE',P,p,a);
+</script></html>

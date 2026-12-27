@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "japan03",
+    "image": "refs/japan03.jpg",
+    "source": null,
+    "family": "cut-shapes",
+    "role": "main",
+    "subject": "A samurai split by a red frame",
+    "measured": "measured/japan03.json",
+    "seen": {
+      "colour": [
+        {
+          "note": "Cream paper #FAF3DB is both the ground and the man's skin and clothes, about 65%",
+          "at": [
+            [
+              72,
+              220,
+              305,
+              362
+            ]
+          ]
+        },
+        {
+          "note": "Red #DA5341, about 25%, has three jobs: the flat background, the frame line that carries on from it, and the blood",
+          "at": [
+            [
+              0,
+              0,
+              305,
+              368
+            ],
+            [
+              176,
+              480,
+              386,
+              631
+            ]
+          ]
+        },
+        {
+          "note": "Blue-black #1B222B, about 6%: big solid parts are hair, collar, crest and hilts. The face strokes, the arm line and the lettering are the same ink, but thin",
+          "at": [
+            [
+              222,
+              40,
+              335,
+              115
+            ],
+            [
+              200,
+              185,
+              324,
+              362
+            ],
+            [
+              124,
+              260,
+              187,
+              320
+            ],
+            [
+              165,
+              364,
+              334,
+              512
+            ]
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "note": "A red rectangle fills the top left corner to about two thirds of the width and just over half the height",
+          "at": [
+            [
+              0,
+              0,
+              305,
+              368
+            ]
+          ]
+        },
+        {
+          "note": "The figure straddles the rectangle's right edge, and the lower third is almost empty",
+          "at": [
+            [
+              72,
+              40,
+              386,
+              500
+            ]
+          ]
+        },
+        {
+          "note": "Text sits in two opposite corners: top right and bottom left. The signature is bottom right",
+          "at": [
+            [
+              424,
+              14,
+              447,
+              152
+            ],
+            [
+              22,
+              494,
+              50,
+              650
+            ],
+            [
+              422,
+              638,
+              455,
+              656
+            ]
+          ]
+        },
+        {
+          "note": "The red block is 305 by 368 px of a 462 by 664 page: 66% of the width, 55% of the height",
+          "at": [
+            [
+              0,
+              0,
+              305,
+              368
+            ]
+          ],
+          "crop": "crops/japan03-solid-to-line.png"
+        },
+        {
+          "note": "The pool is a flat lying blob, 210 by 61 px, a third of the way across. A separate teardrop hangs above its right end, 20 by 66 px, point up. Nothing sits beside the pool on the left",
+          "at": [
+            [
+              176,
+              570,
+              386,
+              631
+            ],
+            [
+              352,
+              480,
+              373,
+              548
+            ]
+          ]
+        },
+        {
+          "note": "Head: seen from the front, turned slightly to our right, 95 px wide. The left cheek is the edge of the red at about x 228. The right cheek is not drawn. Hair is one smooth black cap with a rounded fringe that dips to y 110, a short tuft out to the left and another to the right, and one thin strand down each side",
+          "at": [
+            [
+              222,
+              40,
+              335,
+              190
+            ]
+          ]
+        },
+        {
+          "note": "Robe: a paper shape with a square body and one rounded shoulder. Its left edge is straight at x 72, the corner curves at about (80, 245), and the top is nearly level at y 225 until the collar",
+          "at": [
+            [
+              72,
+              220,
+              305,
+              362
+            ]
+          ]
+        },
+        {
+          "note": "Collar: two black bands about 30 to 35 px wide with sharp corners. The left one begins as a point at (222, 188), its outer corner at (200, 217). The right one starts at (309, 211). They meet in a V at (262, 283), and the right one passes over and ends cut square at (212 to 233, 345 to 361)",
+          "at": [
+            [
+              200,
+              185,
+              324,
+              362
+            ]
+          ]
+        },
+        {
+          "note": "Crest: a black disc 62 px wide, centred at (155, 289), with four upright paper-coloured slits, the outer two shorter and curved",
+          "at": [
+            [
+              124,
+              260,
+              187,
+              320
+            ]
+          ]
+        },
+        {
+          "note": "Two hilts make an open V, tops apart and guards together. The left one runs from a knob at (168, 417) down to the right to a guard at about (215, 475). The right one is larger and runs from a ring at (325, 368) down to the left to a wide axe-shaped guard at (242 to 306, 446 to 513). Handles have bumpy scalloped edges and no inner detail. Each guard has a thin paper-coloured line just inside its lower edge",
+          "at": [
+            [
+              165,
+              410,
+              240,
+              500
+            ],
+            [
+              240,
+              364,
+              334,
+              513
+            ]
+          ]
+        }
+      ],
+      "line": [
+        {
+          "note": "A red line about 5 px thick closes the rectangle where the figure has covered it",
+          "at": [
+            [
+              298,
+              110,
+              306,
+              368
+            ],
+            [
+              72,
+              360,
+              306,
+              368
+            ]
+          ]
+        },
+        {
+          "note": "The right shoulder and arm are one thin brush line that thickens and thins",
+          "at": [
+            [
+              322,
+              235,
+              386,
+              500
+            ]
+          ]
+        },
+        {
+          "note": "The face is about ten short brush strokes: brow, eye, nose, mouth",
+          "at": [
+            [
+              243,
+              115,
+              290,
+              200
+            ]
+          ]
+        },
+        {
+          "note": "Only one eye is drawn, frowning, at about (258, 133). The nose is one straight vertical line at x 271 from y 136 to 175. The mouth is one short flat line at y 185",
+          "at": [
+            [
+              243,
+              115,
+              290,
+              200
+            ]
+          ]
+        }
+      ],
+      "type": [
+        {
+          "note": "Hand-lettered characters in black, set vertically, with small wedge ends and a solid black dot about 8 px wide after each column: five characters, 第百七十号, at the top right and four, 富士週報, at the bottom left. The signature is a small R and a dot. There is no big title",
+          "at": [
+            [
+              424,
+              14,
+              447,
+              152
+            ],
+            [
+              22,
+              494,
+              50,
+              650
+            ]
+          ]
+        }
+      ],
+      "texture": [
+        {
+          "note": "The red is faintly uneven, like ink rolled on paper, and the paper is slightly stained",
+          "at": [
+            [
+              0,
+              0,
+              305,
+              368
+            ]
+          ]
+        },
+        {
+          "note": "Edges are clean and smooth, not ragged. There are no visible specks in the red or black, only a slight cloudiness"
+        }
+      ],
+      "layers": [
+        {
+          "note": "The figure covers the red block, but the red frame line is drawn over his face and robe",
+          "at": [
+            [
+              298,
+              110,
+              306,
+              368
+            ]
+          ]
+        },
+        {
+          "note": "The black collar covers the red line where they meet",
+          "at": [
+            [
+              290,
+              185,
+              324,
+              280
+            ]
+          ]
+        },
+        {
+          "note": "The red frame line runs down the far right side of his face, well clear of the nose, and disappears behind the collar",
+          "at": [
+            [
+              298,
+              110,
+              306,
+              220
+            ]
+          ],
+          "crop": "crops/japan03-frame-through-face.png"
+        }
+      ],
+      "oddities": [
+        {
+          "note": "Most of the body is never drawn: the left shoulder is only the edge of the red, the right only a line",
+          "at": [
+            [
+              72,
+              220,
+              150,
+              362
+            ],
+            [
+              322,
+              235,
+              386,
+              500
+            ]
+          ]
+        },
+        {
+          "note": "The two hilts float with no blades and no hands",
+          "at": [
+            [
+              165,
+              364,
+              334,
+              512
+            ]
+          ]
+        },
+        {
+          "note": "A thin spike rises from the pool under the teardrop, as if it just splashed",
+          "at": [
+            [
+              360,
+              558,
+              370,
+              590
+            ]
+          ]
+        }
+      ]
+    },
+    "guessed": [
+      "The frame may stand for a stage or a film screen he is stepping out of"
+    ],
+    "owner": []
+  },
+  {
+    "id": "japan07",
+    "image": "refs/japan07.jpg",
+    "source": null,
+    "family": "cut-shapes",
+    "role": "main",
+    "subject": "An elephant on a toothpaste tube",
+    "measured": "measured/japan07.json",
+    "seen": {
+      "colour": [
+        {
+          "note": "Black #1C1912 is over half the picture, both animal and ground",
+          "at": [
+            [
+              48,
+              176,
+              668,
+              612
+            ],
+            [
+              0,
+              706,
+              714,
+              1000
+            ]
+          ]
+        },
+        {
+          "note": "Orange #EA6229, about a third, is one flat sky",
+          "at": [
+            [
+              0,
+              0,
+              714,
+              706
+            ]
+          ]
+        },
+        {
+          "note": "Off-white #F2E4D2, about 5%, picks out tusk, eye, tube, paste and brush",
+          "at": [
+            [
+              38,
+              388,
+              210,
+              468
+            ],
+            [
+              222,
+              606,
+              690,
+              714
+            ],
+            [
+              116,
+              684,
+              302,
+              928
+            ]
+          ]
+        },
+        {
+          "note": "Green #3BAB64, about 1%, appears only as shading on the tube, paste and brush",
+          "at": [
+            [
+              266,
+              656,
+              690,
+              708
+            ],
+            [
+              124,
+              690,
+              302,
+              928
+            ]
+          ]
+        },
+        {
+          "note": "Red #CC3229 on orange makes a quiet title",
+          "at": [
+            [
+              70,
+              38,
+              656,
+              118
+            ]
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "note": "The elephant is nearly a semicircle, about 87% of the width, centred",
+          "at": [
+            [
+              48,
+              176,
+              690,
+              612
+            ]
+          ]
+        },
+        {
+          "note": "A straight horizon at about 70% of the height splits orange from black",
+          "at": [
+            [
+              0,
+              703,
+              714,
+              709
+            ]
+          ]
+        },
+        {
+          "note": "One line of Japanese title across the top; the newer English block sits low on the right",
+          "at": [
+            [
+              70,
+              38,
+              656,
+              118
+            ],
+            [
+              356,
+              748,
+              644,
+              966
+            ]
+          ]
+        },
+        {
+          "note": "Head to rump is 620 px of 714. The back peaks at y 176, just below the title",
+          "at": [
+            [
+              48,
+              176,
+              668,
+              612
+            ]
+          ]
+        },
+        {
+          "note": "The tube is 468 px long and about 100 px high, and starts right of the trunk",
+          "at": [
+            [
+              222,
+              606,
+              690,
+              714
+            ]
+          ],
+          "crop": "crops/japan07-tube.png"
+        },
+        {
+          "note": "The elephant faces left. The trunk hangs straight down at the left and curls round the brush handle. The eye is high, at about (184, 311), well above the tusk",
+          "at": [
+            [
+              48,
+              176,
+              668,
+              742
+            ]
+          ]
+        },
+        {
+          "note": "The ear is a half-circle gap line that bulges to the RIGHT and closes in a sharp corner at the bottom, near (287, 410)",
+          "at": [
+            [
+              218,
+              224,
+              348,
+              412
+            ]
+          ]
+        },
+        {
+          "note": "The tube lies with its ridged cap at the left and its flat crimped end at the right. A ribbon of paste runs from the cap down in an S to the brush head",
+          "at": [
+            [
+              222,
+              606,
+              690,
+              714
+            ],
+            [
+              190,
+              640,
+              302,
+              928
+            ]
+          ]
+        },
+        {
+          "note": "The brush leans from its handle end at the upper left (30, 565) to its head at the lower right (245, 925). The bristles face right",
+          "at": [
+            [
+              26,
+              560,
+              302,
+              928
+            ]
+          ]
+        }
+      ],
+      "line": [
+        {
+          "note": "Inner details are gaps in the black where orange shows: ear, mouth, legs, trunk edge",
+          "at": [
+            [
+              218,
+              224,
+              348,
+              412
+            ],
+            [
+              272,
+              454,
+              330,
+              610
+            ],
+            [
+              80,
+              700,
+              175,
+              742
+            ]
+          ]
+        },
+        {
+          "note": "Most edges have no outline",
+          "at": [
+            [
+              48,
+              176,
+              668,
+              612
+            ]
+          ]
+        },
+        {
+          "note": "Orange gaps are 4 to 6 px wide with blunt ends",
+          "at": [
+            [
+              218,
+              224,
+              348,
+              412
+            ]
+          ],
+          "crop": "crops/japan07-gaps-as-line.png"
+        }
+      ],
+      "type": [
+        {
+          "note": "Japanese title in heavy, blocky, slightly uneven shapes, reading right to left, with one small thin connecting letter",
+          "at": [
+            [
+              70,
+              38,
+              656,
+              118
+            ]
+          ]
+        },
+        {
+          "note": "JAPAN MODERNE in light geometric capitals with a red dot beside it",
+          "at": [
+            [
+              358,
+              748,
+              618,
+              842
+            ]
+          ]
+        },
+        {
+          "note": "Small text in the same light capitals, the last line in red",
+          "at": [
+            [
+              356,
+              864,
+              644,
+              966
+            ]
+          ]
+        }
+      ],
+      "texture": [
+        {
+          "note": "The orange is mottled and lightly worn, with small dark specks",
+          "at": [
+            [
+              0,
+              0,
+              714,
+              180
+            ]
+          ]
+        },
+        {
+          "note": "The black shows fine paper grain",
+          "at": [
+            [
+              48,
+              176,
+              668,
+              612
+            ]
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "note": "The elephant's feet stand on the tube, and the tube overlaps the horizon",
+          "at": [
+            [
+              222,
+              606,
+              690,
+              714
+            ]
+          ]
+        },
+        {
+          "note": "The trunk curls in front of the brush handle and behind part of it",
+          "at": [
+            [
+              26,
+              560,
+              176,
+              742
+            ]
+          ]
+        }
+      ],
+      "oddities": [
+        {
+          "note": "Black merges with black where trunk meets ground, saved by a hairline of orange",
+          "at": [
+            [
+              80,
+              700,
+              175,
+              742
+            ]
+          ]
+        },
+        {
+          "note": "The back legs are drawn without feet, just flat ends on the tube",
+          "at": [
+            [
+              440,
+              490,
+              668,
+              612
+            ]
+          ]
+        },
+        {
+          "note": "The tail and tube end poke out past the round body on the right",
+          "at": [
+            [
+              634,
+              332,
+              680,
+              362
+            ],
+            [
+              636,
+              606,
+              690,
+              714
+            ]
+          ]
+        },
+        {
+          "note": "The clean modern type has none of the grain of the picture",
+          "at": [
+            [
+              356,
+              748,
+              644,
+              966
+            ]
+          ]
+        }
+      ]
+    },
+    "guessed": [],
+    "owner": []
+  },
+  {
+    "id": "japan05",
+    "image": "refs/japan05.webp",
+    "source": null,
+    "family": "cut-shapes",
+    "role": "main",
+    "subject": "Two children skipping, 1946 magazine cover",
+    "measured": "measured/japan05.json",
+    "seen": {
+      "colour": [
+        {
+          "note": "Teal #629589 fills one large panel, about 38%",
+          "at": [
+            [
+              111,
+              290,
+              722,
+              950
+            ]
+          ]
+        },
+        {
+          "note": "Bare paper #DCC1A4 is used as a colour: dress, hat, shorts, ropes and white lettering",
+          "at": [
+            [
+              230,
+              527,
+              369,
+              692
+            ],
+            [
+              479,
+              453,
+              582,
+              528
+            ],
+            [
+              408,
+              655,
+              655,
+              874
+            ]
+          ]
+        },
+        {
+          "note": "Near-black #2B2B2A for the title, one child, hair, strip and the 9",
+          "at": [
+            [
+              132,
+              97,
+              698,
+              226
+            ],
+            [
+              418,
+              474,
+              630,
+              869
+            ],
+            [
+              105,
+              822,
+              497,
+              925
+            ]
+          ]
+        },
+        {
+          "note": "Yellow #E9A22C, about 2%, in the girl's skin, the vest and the lettering",
+          "at": [
+            [
+              271,
+              688,
+              329,
+              831
+            ],
+            [
+              500,
+              536,
+              554,
+              634
+            ],
+            [
+              217,
+              243,
+              620,
+              280
+            ]
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "note": "A thin black frame holds everything; the teal panel fills the lower two thirds of it and the title the top",
+          "at": [
+            [
+              101,
+              39,
+              730,
+              959
+            ]
+          ]
+        },
+        {
+          "note": "Girl left and higher, boy right and lower, on a falling diagonal",
+          "at": [
+            [
+              177,
+              470,
+              414,
+              831
+            ],
+            [
+              408,
+              453,
+              655,
+              874
+            ]
+          ]
+        },
+        {
+          "note": "The strip tilts up to the right by about 7 degrees and is the only thing not straight or curved",
+          "at": [
+            [
+              105,
+              822,
+              497,
+              925
+            ]
+          ]
+        },
+        {
+          "note": "The teal panel is 611 by 660 px. The title band above it is about 250 px high",
+          "at": [
+            [
+              111,
+              290,
+              722,
+              950
+            ],
+            [
+              101,
+              39,
+              730,
+              290
+            ]
+          ]
+        },
+        {
+          "note": "Girl about 360 px tall, boy about 415 px with his hat, feet about 40 px lower than hers",
+          "at": [
+            [
+              177,
+              470,
+              414,
+              831
+            ],
+            [
+              408,
+              453,
+              655,
+              869
+            ]
+          ],
+          "crop": "crops/japan05-children.png"
+        }
+      ],
+      "line": [
+        {
+          "note": "Black frame about 3 px, plain and square",
+          "at": [
+            [
+              101,
+              39,
+              730,
+              959
+            ]
+          ]
+        },
+        {
+          "note": "The ropes are one even pale line, about 5 px, in loose near-ovals",
+          "at": [
+            [
+              150,
+              319,
+              432,
+              600
+            ],
+            [
+              408,
+              655,
+              655,
+              874
+            ]
+          ]
+        },
+        {
+          "note": "Figures have no outlines at all: edges are where two flat shapes meet",
+          "at": [
+            [
+              177,
+              470,
+              414,
+              831
+            ]
+          ]
+        }
+      ],
+      "type": [
+        {
+          "note": "The title is very heavy, almost square characters with blade-like curved cuts",
+          "at": [
+            [
+              132,
+              97,
+              698,
+              226
+            ]
+          ]
+        },
+        {
+          "note": "SINRI NO KUNI in condensed yellow capitals with wide gaps",
+          "at": [
+            [
+              217,
+              243,
+              620,
+              280
+            ]
+          ]
+        },
+        {
+          "note": "The issue number 9 is a fat condensed figure, alone in the teal",
+          "at": [
+            [
+              590,
+              327,
+              634,
+              423
+            ]
+          ]
+        },
+        {
+          "note": "Smaller text is a plain book serif, widely spaced, in teal, yellow or paper colour",
+          "at": [
+            [
+              174,
+              50,
+              681,
+              68
+            ],
+            [
+              526,
+              893,
+              675,
+              930
+            ],
+            [
+              138,
+              961,
+              253,
+              982
+            ]
+          ]
+        },
+        {
+          "note": "Title characters are about 130 px square, set about 15 px apart",
+          "at": [
+            [
+              132,
+              97,
+              698,
+              226
+            ]
+          ],
+          "crop": "crops/japan05-title.png"
+        }
+      ],
+      "texture": [
+        {
+          "note": "The teal is faintly mottled all over, about 1 px at a time and only a little lighter or darker than itself. Bare-paper specks are rare, about ten in the whole panel, plus one short scratch",
+          "at": [
+            [
+              111,
+              290,
+              722,
+              950
+            ]
+          ]
+        },
+        {
+          "note": "The black has tiny pinholes",
+          "at": [
+            [
+              132,
+              97,
+              698,
+              226
+            ]
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "note": "The strip covers the bottom of the boy's rope and crosses the panel's left edge to the frame",
+          "at": [
+            [
+              105,
+              822,
+              497,
+              925
+            ]
+          ]
+        },
+        {
+          "note": "Yellow overlaps teal by a hair around the girl's arms and legs, making a dark olive edge",
+          "at": [
+            [
+              177,
+              560,
+              414,
+              831
+            ]
+          ]
+        }
+      ],
+      "oddities": [
+        {
+          "note": "Neither child has a face",
+          "at": [
+            [
+              277,
+              470,
+              316,
+              533
+            ],
+            [
+              503,
+              474,
+              543,
+              540
+            ]
+          ]
+        },
+        {
+          "note": "The teal panel sits slightly off inside its frame, with a thin strip of paper on some sides",
+          "at": [
+            [
+              103,
+              288,
+              730,
+              958
+            ]
+          ]
+        },
+        {
+          "note": "The boy's bent leg simply stops at the knee",
+          "at": [
+            [
+              489,
+              697,
+              524,
+              765
+            ]
+          ]
+        },
+        {
+          "note": "A pencil note and stains are damage or handling, not design",
+          "at": [
+            [
+              120,
+              236,
+              160,
+              265
+            ]
+          ]
+        }
+      ]
+    },
+    "guessed": [
+      "The ropes would swing if it moved"
+    ],
+    "owner": []
+  },
+  {
+    "id": "japan06",
+    "image": "refs/japan06.jpg",
+    "source": null,
+    "family": "cut-shapes",
+    "role": "support",
+    "subject": "A woman's face on sheet music, with newsprint",
+    "measured": "measured/japan06.json",
+    "seen": {
+      "colour": [
+        {
+          "note": "Aged cream paper #ECDABA, about 24%, is her lit face and the gaps",
+          "at": [
+            [
+              152,
+              180,
+              365,
+              720
+            ]
+          ]
+        },
+        {
+          "note": "Black #010204, about 20%, for title, hair and curl",
+          "at": [
+            [
+              134,
+              38,
+              540,
+              202
+            ],
+            [
+              5,
+              218,
+              230,
+              585
+            ],
+            [
+              310,
+              400,
+              410,
+              550
+            ]
+          ]
+        },
+        {
+          "note": "Orange #DA8C3B is the shaded side of her face, neck and the top band",
+          "at": [
+            [
+              0,
+              0,
+              412,
+              150
+            ],
+            [
+              42,
+              384,
+              152,
+              690
+            ]
+          ]
+        },
+        {
+          "note": "Brick red #BA4625 is kept to one block behind the hair, the heart and a small shape",
+          "at": [
+            [
+              1,
+              151,
+              228,
+              301
+            ],
+            [
+              402,
+              560,
+              530,
+              725
+            ]
+          ]
+        },
+        {
+          "note": "Browns are warm shadow between the bright parts",
+          "at": [
+            [
+              230,
+              98,
+              550,
+              400
+            ]
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "note": "The page is split into rectangles by a vertical at about x 230 and horizontals near y 150 and y 400, and the face is laid over them",
+          "at": [
+            [
+              0,
+              0,
+              550,
+              767
+            ]
+          ]
+        },
+        {
+          "note": "The face fills the left two thirds and is itself split in half by a straight vertical, light and dark",
+          "at": [
+            [
+              42,
+              180,
+              370,
+              720
+            ]
+          ]
+        },
+        {
+          "note": "Three columns of credits run down the right, reading right to left",
+          "at": [
+            [
+              410,
+              415,
+              540,
+              660
+            ]
+          ]
+        },
+        {
+          "note": "One line of thin text closes the top and one the bottom",
+          "at": [
+            [
+              28,
+              6,
+              528,
+              34
+            ],
+            [
+              148,
+              717,
+              534,
+              755
+            ]
+          ]
+        },
+        {
+          "note": "The dividing vertical of the face is at x 152",
+          "at": [
+            [
+              42,
+              384,
+              370,
+              700
+            ]
+          ],
+          "crop": "crops/japan06-split-face.png"
+        }
+      ],
+      "line": [
+        {
+          "note": "Few lines. The lips are only a thin red outline",
+          "at": [
+            [
+              152,
+              611,
+              232,
+              654
+            ]
+          ]
+        },
+        {
+          "note": "Lashes are a row of small black spikes on a curved lid",
+          "at": [
+            [
+              198,
+              433,
+              290,
+              468
+            ]
+          ]
+        },
+        {
+          "note": "Fine pale rings circle the sun disc",
+          "at": [
+            [
+              26,
+              38,
+              136,
+              146
+            ]
+          ]
+        }
+      ],
+      "type": [
+        {
+          "note": "The main title is black shapes as much as letters, with dots, leaves and a sweeping blade",
+          "at": [
+            [
+              134,
+              38,
+              340,
+              202
+            ],
+            [
+              344,
+              38,
+              540,
+              202
+            ]
+          ]
+        },
+        {
+          "note": "All other Japanese text is thin, even and squarish, drawn as if with one pen",
+          "at": [
+            [
+              28,
+              6,
+              528,
+              34
+            ],
+            [
+              410,
+              415,
+              540,
+              660
+            ],
+            [
+              148,
+              717,
+              534,
+              755
+            ]
+          ]
+        },
+        {
+          "note": "German serif newsprint is used as texture, turned sideways at the right and upside down at the left",
+          "at": [
+            [
+              230,
+              200,
+              368,
+              402
+            ],
+            [
+              358,
+              38,
+              548,
+              242
+            ],
+            [
+              0,
+              595,
+              150,
+              730
+            ]
+          ]
+        },
+        {
+          "note": "Three stencil capitals stacked at the lower left, possibly HOR",
+          "at": [
+            [
+              6,
+              625,
+              33,
+              730
+            ]
+          ]
+        },
+        {
+          "note": "Title strokes are up to 40 px thick, the thin text about 3 px",
+          "at": [
+            [
+              134,
+              38,
+              340,
+              202
+            ],
+            [
+              28,
+              6,
+              528,
+              34
+            ]
+          ],
+          "crop": "crops/japan06-title.png"
+        }
+      ],
+      "texture": [
+        {
+          "note": "Small black specks or halftone make the greys beside the hair and under the eye",
+          "at": [
+            [
+              42,
+              366,
+              152,
+              480
+            ],
+            [
+              215,
+              448,
+              288,
+              492
+            ]
+          ]
+        },
+        {
+          "note": "Paper is stained at the edges and worn at the corners",
+          "at": [
+            [
+              0,
+              700,
+              550,
+              767
+            ]
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "note": "The title lies over the sun, colour blocks and newsprint without moving aside",
+          "at": [
+            [
+              14,
+              38,
+              540,
+              202
+            ]
+          ]
+        },
+        {
+          "note": "Credits run straight over the heart and stay readable",
+          "at": [
+            [
+              410,
+              555,
+              540,
+              660
+            ]
+          ]
+        },
+        {
+          "note": "Hair is cut by the same vertical that splits the background, so part of her head becomes newsprint",
+          "at": [
+            [
+              185,
+              218,
+              368,
+              402
+            ]
+          ]
+        }
+      ],
+      "oddities": [
+        {
+          "note": "Only one eye is drawn",
+          "at": [
+            [
+              186,
+              418,
+              322,
+              492
+            ]
+          ]
+        },
+        {
+          "note": "A bird-like head in the same colours sits at her right, unexplained",
+          "at": [
+            [
+              380,
+              300,
+              550,
+              398
+            ]
+          ]
+        },
+        {
+          "note": "The heart has a second orange heart slipped behind it",
+          "at": [
+            [
+              402,
+              548,
+              542,
+              725
+            ]
+          ]
+        },
+        {
+          "note": "Newsprint faces three different ways",
+          "at": [
+            [
+              230,
+              200,
+              368,
+              402
+            ],
+            [
+              358,
+              38,
+              548,
+              242
+            ],
+            [
+              0,
+              595,
+              150,
+              730
+            ]
+          ]
+        }
+      ]
+    },
+    "guessed": [],
+    "owner": []
+  },
+  {
+    "id": "japan02",
+    "image": "refs/japan02.jpg",
+    "source": null,
+    "family": "cut-shapes",
+    "role": "support",
+    "subject": "Blue chrysanthemums over thin grass",
+    "measured": "measured/japan02.json",
+    "seen": {
+      "colour": [
+        {
+          "note": "Cream paper #ECDDCA covers about 60%, inside and outside the frame",
+          "at": [
+            [
+              0,
+              0,
+              452,
+              130
+            ]
+          ]
+        },
+        {
+          "note": "One blue, #3B5B7B, does all the heavy work, about 18%",
+          "at": [
+            [
+              47,
+              243,
+              280,
+              485
+            ],
+            [
+              248,
+              412,
+              398,
+              579
+            ]
+          ]
+        },
+        {
+          "note": "Orange #EA6941 is only in thin strokes, so it glows without taking over",
+          "at": [
+            [
+              52,
+              139,
+              123,
+              240
+            ]
+          ]
+        },
+        {
+          "note": "Pale green on the leaves is the only light spot on the blue",
+          "at": [
+            [
+              284,
+              165,
+              332,
+              207
+            ],
+            [
+              190,
+              527,
+              243,
+              579
+            ]
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "note": "A rectangle of pattern sits a little below the middle of the page, with wide empty margins",
+          "at": [
+            [
+              47,
+              133,
+              398,
+              579
+            ]
+          ]
+        },
+        {
+          "note": "Three blue clusters: top middle, left, bottom right, making a loose diagonal zigzag",
+          "at": [
+            [
+              150,
+              133,
+              360,
+              235
+            ],
+            [
+              47,
+              243,
+              280,
+              485
+            ],
+            [
+              190,
+              412,
+              398,
+              579
+            ]
+          ]
+        },
+        {
+          "note": "The frame cuts through the flowers on every side, so it reads as a piece of something endless",
+          "at": [
+            [
+              47,
+              250,
+              60,
+              485
+            ],
+            [
+              385,
+              412,
+              398,
+              579
+            ]
+          ]
+        }
+      ],
+      "line": [
+        {
+          "note": "A hairline dark frame, about 1 px",
+          "at": [
+            [
+              47,
+              133,
+              398,
+              579
+            ]
+          ]
+        },
+        {
+          "note": "Grass is drawn in thin tapering strokes fanning from one point, crossing freely",
+          "at": [
+            [
+              50,
+              480,
+              190,
+              579
+            ],
+            [
+              355,
+              295,
+              398,
+              400
+            ]
+          ]
+        },
+        {
+          "note": "Flower edges are one wobbling dark line with small scallops",
+          "at": [
+            [
+              248,
+              436,
+              342,
+              518
+            ]
+          ]
+        },
+        {
+          "note": "Grass strokes are 1 to 3 px, flower outlines about 2 px",
+          "at": [
+            [
+              30,
+              330,
+              330,
+              560
+            ]
+          ],
+          "crop": "crops/japan02-mass-and-line.png"
+        }
+      ],
+      "type": [
+        {
+          "note": "None here",
+          "at": [
+            [
+              0,
+              0,
+              452,
+              678
+            ]
+          ]
+        }
+      ],
+      "texture": [
+        {
+          "note": "The blue is mottled like ink soaked into paper, with a cluster of small dark dots at each flower's centre",
+          "at": [
+            [
+              250,
+              440,
+              340,
+              515
+            ]
+          ]
+        },
+        {
+          "note": "The paper has fibres, specks and slight stains",
+          "at": [
+            [
+              0,
+              0,
+              452,
+              130
+            ]
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "note": "Flowers sit on top of the grass and hide it completely. Leaves sit on top of the flowers",
+          "at": [
+            [
+              47,
+              243,
+              280,
+              485
+            ]
+          ]
+        },
+        {
+          "note": "Grass strokes of three colours cross without hiding each other",
+          "at": [
+            [
+              170,
+              330,
+              300,
+              460
+            ]
+          ]
+        }
+      ],
+      "oddities": [
+        {
+          "note": "Some orange strokes run a pixel or two past the frame at the top left",
+          "at": [
+            [
+              45,
+              130,
+              130,
+              140
+            ]
+          ]
+        },
+        {
+          "note": "Grass at the top hangs down, grass at the bottom grows up",
+          "at": [
+            [
+              50,
+              133,
+              240,
+              240
+            ],
+            [
+              50,
+              480,
+              190,
+              579
+            ]
+          ]
+        },
+        {
+          "note": "Stray specks on the paper outside the frame were never cleaned away",
+          "at": [
+            [
+              180,
+              594,
+              186,
+              602
+            ],
+            [
+              222,
+              76,
+              228,
+              82
+            ]
+          ]
+        }
+      ]
+    },
+    "guessed": [],
+    "owner": []
+  },
+  {
+    "id": "japan08",
+    "image": "refs/japan08.jpg",
+    "source": null,
+    "family": "cut-shapes",
+    "role": "support",
+    "subject": "Twenty postcards in a grid",
+    "measured": "measured/japan08.json",
+    "seen": {
+      "colour": [
+        {
+          "note": "White page and gaps, #FDFDFC, hold it together",
+          "at": [
+            [
+              122,
+              0,
+              130,
+              693
+            ]
+          ]
+        },
+        {
+          "note": "Taken together it is loud: red #F04E41, yellow #E1BA16, pink #ED5872, green #3CB978 and blue #1683CC",
+          "at": [
+            [
+              0,
+              0,
+              640,
+              693
+            ]
+          ]
+        },
+        {
+          "note": "Taken one card at a time, most keep to about three or four inks and paper",
+          "at": [
+            [
+              2,
+              355,
+              118,
+              518
+            ],
+            [
+              262,
+              527,
+              376,
+              688
+            ],
+            [
+              518,
+              527,
+              634,
+              690
+            ]
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "note": "Five columns by four rows, twenty cards of about 116 by 164 px with narrow white gaps",
+          "at": [
+            [
+              0,
+              0,
+              640,
+              693
+            ]
+          ]
+        },
+        {
+          "note": "Many cards put one big shape against an almost empty ground",
+          "at": [
+            [
+              262,
+              527,
+              376,
+              688
+            ],
+            [
+              518,
+              2,
+              636,
+              166
+            ],
+            [
+              518,
+              527,
+              634,
+              690
+            ]
+          ]
+        },
+        {
+          "note": "One card is only lettering, in four columns of six, reading right to left",
+          "at": [
+            [
+              131,
+              180,
+              248,
+              346
+            ]
+          ]
+        },
+        {
+          "note": "The bird card: one angular black form, about 60% of the card's width, on empty brown",
+          "at": [
+            [
+              262,
+              527,
+              376,
+              688
+            ]
+          ],
+          "crop": "crops/japan08-bird-card.png"
+        }
+      ],
+      "line": [
+        {
+          "note": "Edges are mostly flat shape against flat shape. Thin lines are used sparingly, for wires, lashes and stripes",
+          "at": [
+            [
+              131,
+              354,
+              248,
+              518
+            ],
+            [
+              388,
+              180,
+              504,
+              342
+            ]
+          ]
+        },
+        {
+          "note": "Diagonals split or drive many of the cards",
+          "at": [
+            [
+              2,
+              4,
+              120,
+              168
+            ],
+            [
+              388,
+              354,
+              506,
+              520
+            ],
+            [
+              131,
+              527,
+              248,
+              690
+            ]
+          ]
+        }
+      ],
+      "type": [
+        {
+          "note": "The all-lettering card builds each column from a different shape: circles, thin strokes, squares and diamonds",
+          "at": [
+            [
+              131,
+              180,
+              248,
+              346
+            ]
+          ]
+        },
+        {
+          "note": "RADIO is a tall sign in orange on blue, with a face inside the letter's bowl",
+          "at": [
+            [
+              388,
+              180,
+              504,
+              342
+            ]
+          ]
+        },
+        {
+          "note": "Other lettering is too small here to read",
+          "at": [
+            [
+              518,
+              354,
+              634,
+              518
+            ]
+          ]
+        },
+        {
+          "note": "The lettering card changes the holding shape from column to column but keeps the character size",
+          "at": [
+            [
+              131,
+              180,
+              248,
+              346
+            ]
+          ],
+          "crop": "crops/japan08-lettering-card.png"
+        }
+      ],
+      "texture": [
+        {
+          "note": "Every card shows a fine paper grain and slight fading",
+          "at": [
+            [
+              262,
+              527,
+              376,
+              688
+            ]
+          ]
+        },
+        {
+          "note": "Soft grey airbrush shading appears on a few, such as the dog and the jazz players",
+          "at": [
+            [
+              2,
+              527,
+              120,
+              692
+            ],
+            [
+              388,
+              527,
+              506,
+              690
+            ]
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "note": "Each card throws a small shadow on the white, so they read as objects",
+          "at": [
+            [
+              360,
+              2,
+              380,
+              168
+            ]
+          ]
+        },
+        {
+          "note": "Inside the cards, shapes overlap flatly with no blending on most of them",
+          "at": [
+            [
+              2,
+              4,
+              120,
+              168
+            ],
+            [
+              262,
+              527,
+              376,
+              688
+            ]
+          ]
+        }
+      ],
+      "oddities": [
+        {
+          "note": "Several cards are shown sideways",
+          "at": [
+            [
+              518,
+              2,
+              636,
+              166
+            ],
+            [
+              388,
+              180,
+              504,
+              342
+            ],
+            [
+              2,
+              527,
+              120,
+              692
+            ]
+          ]
+        },
+        {
+          "note": "Cards are not perfectly straight or equal in size",
+          "at": [
+            [
+              0,
+              177,
+              120,
+              346
+            ]
+          ]
+        },
+        {
+          "note": "The mermaid card is shaded and detailed, unlike most of the others",
+          "at": [
+            [
+              262,
+              4,
+              380,
+              168
+            ]
+          ]
+        }
+      ]
+    },
+    "guessed": [],
+    "owner": []
+  },
+  {
+    "id": "japan04",
+    "image": "refs/japan04.jpg",
+    "source": null,
+    "family": "built-signs",
+    "role": "main",
+    "subject": "Four electric shop signs across two pages",
+    "measured": "measured/japan04.json",
+    "seen": {
+      "colour": [
+        {
+          "note": "Warm cream paper #E3D4C2 is about 63% of the spread",
+          "at": [
+            [
+              640,
+              0,
+              1240,
+              90
+            ]
+          ]
+        },
+        {
+          "note": "Black #3C3229, really a dark brown, about 15%, makes every outline, side and shadow",
+          "at": [
+            [
+              60,
+              97,
+              148,
+              404
+            ],
+            [
+              440,
+              115,
+              468,
+              790
+            ]
+          ]
+        },
+        {
+          "note": "Blue #4C7A9C, red #EB4A33 and yellow #E4AB59 fill whole flat parts, each about 4 to 7%",
+          "at": [
+            [
+              783,
+              550,
+              1140,
+              712
+            ],
+            [
+              468,
+              160,
+              536,
+              390
+            ],
+            [
+              770,
+              220,
+              1108,
+              545
+            ]
+          ]
+        },
+        {
+          "note": "A pale blue tint is used for glass and for letters",
+          "at": [
+            [
+              860,
+              310,
+              1030,
+              468
+            ]
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "note": "Each page is one hairline frame with a wide empty margin and captions underneath",
+          "at": [
+            [
+              58,
+              90,
+              578,
+              818
+            ],
+            [
+              699,
+              97,
+              1223,
+              820
+            ]
+          ]
+        },
+        {
+          "note": "Left page: three signs of different sizes, locked to the left edge and right side of the frame. Right page: one large sign, a little below centre",
+          "at": [
+            [
+              60,
+              97,
+              420,
+              404
+            ],
+            [
+              70,
+              430,
+              403,
+              810
+            ],
+            [
+              428,
+              85,
+              565,
+              830
+            ],
+            [
+              740,
+              152,
+              1175,
+              752
+            ]
+          ]
+        },
+        {
+          "note": "Narrow ruled columns at the outer edges hold the page number, issue and sideways text",
+          "at": [
+            [
+              0,
+              0,
+              34,
+              893
+            ],
+            [
+              1246,
+              0,
+              1280,
+              893
+            ]
+          ]
+        },
+        {
+          "note": "The pen leans about 30 degrees from upright. The ring is about 340 px across and its hole about 195 px",
+          "at": [
+            [
+              800,
+              152,
+              1160,
+              712
+            ],
+            [
+              772,
+              208,
+              1120,
+              555
+            ]
+          ],
+          "crop": "crops/japan04-pen-ring.png"
+        },
+        {
+          "note": "The column is 110 px wide and about 720 px tall, with three pairs of tilted bands",
+          "at": [
+            [
+              440,
+              85,
+              550,
+              805
+            ]
+          ]
+        },
+        {
+          "note": "Pen: black barrel about 75 px wide with two thin pale lines along it. Round cap at the TOP LEFT, near (845, 165). Yellow nib at the BOTTOM RIGHT, its tip at (1148, 710). Three pale rings cross the barrel near (1060, 555)",
+          "at": [
+            [
+              800,
+              152,
+              1160,
+              712
+            ]
+          ]
+        },
+        {
+          "note": "Ring: yellow, centred at about (948, 380), with a black outline and a pale blue hole. A black thickness shows at its left and lower left. Large pale letters with red outlines sit on it: 萬年筆 over the top, タナカ along the bottom",
+          "at": [
+            [
+              772,
+              208,
+              1120,
+              555
+            ]
+          ]
+        },
+        {
+          "note": "Box behind and below: a blue front from (797, 550) to (1160, 712), a blue back panel that rises behind the ring to y 460 at the right, a narrow blue side at the left, and a thick black base. The word Tanaka runs across the front as red neon script with a pale core and a black shadow, sloping down to the right to meet the nib. タナカ runs down the narrow side in the same neon",
+          "at": [
+            [
+              750,
+              447,
+              1175,
+              752
+            ]
+          ]
+        },
+        {
+          "note": "Sign B, top left: a solid black block at x 60 to 148. Two black arms about 38 px wide leave its right corners and meet in a point to the right, like a sideways A. Between them is a blue triangle with corners (149, 139), (149, 365), (276, 252). The upper arm carries six pale characters running down it, ワタナベ薬局, and ends as a black disc",
+          "at": [
+            [
+              60,
+              97,
+              300,
+              404
+            ]
+          ]
+        },
+        {
+          "note": "The disc of sign B is a red ring 156 px across, centred at (333, 252), with a black hub 82 px across, a yellow dot at the centre, and a thin blue line round the outside. A hairline copy of the outline sits about 14 px down and to the right",
+          "at": [
+            [
+              254,
+              170,
+              420,
+              348
+            ]
+          ]
+        },
+        {
+          "note": "Sign C, bottom left: a half ring, flat side on the left at x 70, centred at (70, 621), outer radius 185. From outside in: black 5 px, paper 5 px, blue 43 px, paper 5 px, black 7 px, then empty paper. A black-edged bar crosses its middle and sticks out to x 403",
+          "at": [
+            [
+              68,
+              432,
+              255,
+              810
+            ],
+            [
+              70,
+              565,
+              403,
+              669
+            ]
+          ]
+        },
+        {
+          "note": "The bar of sign C has a red panel with three large, thin, pale signs, a circle, 喫 and 茶, widely spaced, and under it a thin yellow strip holding black capitals so tight they nearly fill it",
+          "at": [
+            [
+              80,
+              572,
+              396,
+              638
+            ],
+            [
+              80,
+              640,
+              396,
+              659
+            ]
+          ]
+        },
+        {
+          "note": "Sign A, the column: a red face at x 468 to 536 between black sides, wider on the left. Pale characters run down it: 旅具文具 between the first and second pairs of bands, 森市商店 between the second and third",
+          "at": [
+            [
+              440,
+              85,
+              550,
+              805
+            ]
+          ]
+        },
+        {
+          "note": "Outer columns: page numbers 166 and 167 at the top, ADVERTISEMENTS WITH ELECTRICITY sideways in small bold serif capitals, ISSUE and a large 8 at the middle, 現代商業美術全集 down the lower part",
+          "at": [
+            [
+              0,
+              0,
+              34,
+              893
+            ],
+            [
+              1246,
+              0,
+              1280,
+              893
+            ]
+          ]
+        },
+        {
+          "note": "On sign B the upper arm lies over the red ring and runs into the hub, so the ring is cut by it. Five small pale characters sit in the blue triangle",
+          "at": [
+            [
+              60,
+              97,
+              420,
+              404
+            ]
+          ]
+        }
+      ],
+      "line": [
+        {
+          "note": "Heavy black outlines, about 10 px on the ring, against hairline frames of 1 px",
+          "at": [
+            [
+              770,
+              208,
+              1120,
+              555
+            ],
+            [
+              699,
+              97,
+              1223,
+              820
+            ]
+          ]
+        },
+        {
+          "note": "Straight lines, circles and 45-degree cuts build almost everything",
+          "at": [
+            [
+              60,
+              97,
+              420,
+              404
+            ]
+          ]
+        },
+        {
+          "note": "A thin black offset line shadows the arrow and disc",
+          "at": [
+            [
+              150,
+              170,
+              420,
+              405
+            ]
+          ]
+        }
+      ],
+      "type": [
+        {
+          "note": "Every sign has its own drawn lettering: stencil-like characters, thin round ones, neon script, heavy slab capitals",
+          "at": [
+            [
+              475,
+              170,
+              528,
+              710
+            ],
+            [
+              135,
+              585,
+              345,
+              632
+            ],
+            [
+              800,
+              560,
+              1150,
+              712
+            ],
+            [
+              428,
+              85,
+              565,
+              165
+            ]
+          ]
+        },
+        {
+          "note": "MILK PARLOUR HOSHINO is Art Deco capitals in black on yellow with low and high crossbars",
+          "at": [
+            [
+              78,
+              638,
+              400,
+              662
+            ]
+          ]
+        },
+        {
+          "note": "Captions are tiny, widely spaced and evenly set",
+          "at": [
+            [
+              404,
+              830,
+              548,
+              843
+            ],
+            [
+              736,
+              834,
+              816,
+              847
+            ]
+          ]
+        },
+        {
+          "note": "The name bands project from the column on both sides and tilt down to the right",
+          "at": [
+            [
+              428,
+              85,
+              565,
+              165
+            ]
+          ],
+          "crop": "crops/japan04-lettering-bands.png"
+        },
+        {
+          "note": "On the MORIICHI bands the letters are tall black slabs standing on a black band, touching it top and bottom, so letters and band are one black object. Blue shows in the gaps between letters",
+          "at": [
+            [
+              428,
+              85,
+              565,
+              165
+            ]
+          ]
+        }
+      ],
+      "texture": [
+        {
+          "note": "Flat inks have a fine grain and soft edges, like old offset or letterpress",
+          "at": [
+            [
+              440,
+              85,
+              580,
+              330
+            ]
+          ]
+        },
+        {
+          "note": "The paper is stained and shows faint ghosts of the facing page",
+          "at": [
+            [
+              720,
+              130,
+              1200,
+              300
+            ]
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "note": "The pen passes over the top of the ring, then across its hole and over the box, so three objects lock together",
+          "at": [
+            [
+              800,
+              152,
+              1160,
+              712
+            ]
+          ]
+        },
+        {
+          "note": "The tilted MORIICHI bands wrap across the column in three pairs",
+          "at": [
+            [
+              428,
+              85,
+              565,
+              165
+            ],
+            [
+              428,
+              392,
+              565,
+              488
+            ],
+            [
+              428,
+              718,
+              565,
+              805
+            ]
+          ]
+        },
+        {
+          "note": "Column and bands cross the page's hairline frame, which breaks for them",
+          "at": [
+            [
+              424,
+              84,
+              480,
+              96
+            ],
+            [
+              460,
+              796,
+              496,
+              830
+            ]
+          ]
+        }
+      ],
+      "oddities": [
+        {
+          "note": "Blue shows through the MORIICHI letters only in places, and slips outside at the left",
+          "at": [
+            [
+              428,
+              85,
+              565,
+              165
+            ]
+          ]
+        },
+        {
+          "note": "A plain yellow ball about 32 px across, with no outline, sits on the bottom frame line under the column, half outside",
+          "at": [
+            [
+              460,
+              796,
+              496,
+              830
+            ]
+          ]
+        },
+        {
+          "note": "Each sign has a different depth and light, though they share a page",
+          "at": [
+            [
+              58,
+              90,
+              578,
+              818
+            ]
+          ]
+        },
+        {
+          "note": "The thin columns at the outer edges belong to the newer book, not the old pages",
+          "at": [
+            [
+              0,
+              0,
+              34,
+              893
+            ],
+            [
+              1246,
+              0,
+              1280,
+              893
+            ]
+          ]
+        }
+      ]
+    },
+    "guessed": [],
+    "owner": []
+  },
+  {
+    "id": "swiss",
+    "image": "refs/swiss.jpg",
+    "source": null,
+    "family": "built-signs",
+    "role": "main",
+    "subject": "Two Zurich concert posters, 1959",
+    "measured": "measured/swiss.json",
+    "seen": {
+      "colour": [
+        {
+          "note": "Pale warm grey #DAD4CB is about 68% of the picture, and is the space between bars",
+          "at": [
+            [
+              380,
+              0,
+              490,
+              140
+            ],
+            [
+              510,
+              440,
+              640,
+              600
+            ]
+          ]
+        },
+        {
+          "note": "Blue #01598C is the heavy colour of the left poster, about 13% overall",
+          "at": [
+            [
+              0,
+              4,
+              373,
+              590
+            ]
+          ]
+        },
+        {
+          "note": "Yellow #EDC302 and red #ED033B are about 5% each",
+          "at": [
+            [
+              4,
+              312,
+              455,
+              594
+            ],
+            [
+              36,
+              0,
+              487,
+              283
+            ]
+          ]
+        },
+        {
+          "note": "Black #222325 is under 2%, in the text and a few blocks of the right poster",
+          "at": [
+            [
+              510,
+              204,
+              912,
+              458
+            ],
+            [
+              10,
+              606,
+              484,
+              678
+            ]
+          ]
+        },
+        {
+          "note": "The right poster's blue is lighter than the left's",
+          "at": [
+            [
+              532,
+              172,
+              820,
+              549
+            ]
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "note": "Two posters, about 490 px wide each, with a white gap of 20 px",
+          "at": [
+            [
+              490,
+              0,
+              510,
+              684
+            ]
+          ]
+        },
+        {
+          "note": "Everything in the picture area is turned exactly 45 degrees, while the text stays level",
+          "at": [
+            [
+              0,
+              0,
+              490,
+              594
+            ],
+            [
+              510,
+              0,
+              1000,
+              602
+            ]
+          ]
+        },
+        {
+          "note": "Text is four equal columns in the bottom tenth, all starting on the same line",
+          "at": [
+            [
+              10,
+              606,
+              484,
+              678
+            ],
+            [
+              522,
+              614,
+              990,
+              680
+            ]
+          ]
+        },
+        {
+          "note": "Shapes run off the left and right edges, and leave the corners empty",
+          "at": [
+            [
+              0,
+              204,
+              42,
+              286
+            ],
+            [
+              960,
+              276,
+              1000,
+              340
+            ]
+          ]
+        },
+        {
+          "note": "Left: four or five blue bars step down from top left to bottom right, with four red bars in the upper half and four yellow in the lower half",
+          "at": [
+            [
+              0,
+              0,
+              490,
+              594
+            ]
+          ],
+          "crop": "crops/swiss-bars.png"
+        },
+        {
+          "note": "Right: blocks of about 60 by 31 px sit across the gaps between lines, not on the lines",
+          "at": [
+            [
+              510,
+              0,
+              1000,
+              602
+            ]
+          ],
+          "crop": "crops/swiss-stave.png"
+        }
+      ],
+      "line": [
+        {
+          "note": "Left: two bar widths only, blue about 58 px and red or yellow about 24 px",
+          "at": [
+            [
+              0,
+              4,
+              373,
+              590
+            ],
+            [
+              36,
+              0,
+              487,
+              283
+            ]
+          ]
+        },
+        {
+          "note": "Right: seven thin yellow lines about 5 px thick, about 75 px apart",
+          "at": [
+            [
+              510,
+              0,
+              1000,
+              602
+            ]
+          ]
+        },
+        {
+          "note": "Ends are cut square across the bar, never rounded",
+          "at": [
+            [
+              4,
+              312,
+              455,
+              594
+            ]
+          ]
+        }
+      ],
+      "type": [
+        {
+          "note": "One grotesque sans in one small size, all lower case, tight lines",
+          "at": [
+            [
+              10,
+              606,
+              484,
+              678
+            ]
+          ]
+        },
+        {
+          "note": "The only emphasis is two bold names in the right poster",
+          "at": [
+            [
+              640,
+              646,
+              740,
+              680
+            ]
+          ]
+        }
+      ],
+      "texture": [
+        {
+          "note": "Almost none: flat ink, with faint wear and tiny pale scuffs in the blue and red",
+          "at": [
+            [
+              186,
+              430,
+              300,
+              560
+            ]
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "note": "Bars touch edge to edge and don't visibly overlap. The narrow ones lie along the sides of the wide ones",
+          "at": [
+            [
+              0,
+              4,
+              373,
+              590
+            ]
+          ]
+        },
+        {
+          "note": "In the right poster two blocks are split into two colours where they meet",
+          "at": [
+            [
+              654,
+              134,
+              746,
+              224
+            ],
+            [
+              784,
+              218,
+              876,
+              306
+            ]
+          ]
+        }
+      ],
+      "oddities": [
+        {
+          "note": "Bars that belong to one system stop at different lengths, so the edge of the pattern is ragged",
+          "at": [
+            [
+              0,
+              0,
+              490,
+              594
+            ]
+          ]
+        },
+        {
+          "note": "Text lines break in odd places, such as after 'tonhalle-', and columns have gaps to keep lines level",
+          "at": [
+            [
+              130,
+              606,
+              240,
+              678
+            ]
+          ]
+        }
+      ]
+    },
+    "guessed": [
+      "Bars and blocks may stand for beats and notes"
+    ],
+    "owner": [
+      "I didn't realize they were swiss, I just saw bauhaus and wanted to separate it"
+    ]
+  },
+  {
+    "id": "japan01",
+    "image": "refs/japan01.jpg",
+    "source": null,
+    "family": "built-signs",
+    "role": "support",
+    "subject": "A striped stall on a book cover",
+    "measured": "measured/japan01.json",
+    "seen": {
+      "colour": [
+        {
+          "note": "Flat navy blue #054B8B is the ground, about 37% of the picture",
+          "at": [
+            [
+              25,
+              36,
+              439,
+              640
+            ]
+          ]
+        },
+        {
+          "note": "Red #E40C12 is only about 6% but is what you see first: roof stripes, curtains, base",
+          "at": [
+            [
+              50,
+              120,
+              425,
+              585
+            ]
+          ]
+        },
+        {
+          "note": "Pale grey #CACACA margin on three sides makes the blue a panel, not a page",
+          "at": [
+            [
+              0,
+              0,
+              464,
+              36
+            ]
+          ]
+        },
+        {
+          "note": "Pinks and light blues are not extra inks: they are red and blue sprayed as dots on white",
+          "at": [
+            [
+              45,
+              345,
+              130,
+              515
+            ]
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "note": "The stall is symmetrical and fills the lower two thirds, its flag almost at the top edge",
+          "at": [
+            [
+              50,
+              36,
+              425,
+              585
+            ]
+          ]
+        },
+        {
+          "note": "Title type is set in vertical columns in both top corners, reading right to left, and shares the space with the roof's slope",
+          "at": [
+            [
+              25,
+              14,
+              182,
+              300
+            ],
+            [
+              405,
+              14,
+              464,
+              390
+            ]
+          ]
+        },
+        {
+          "note": "The panel has square top corners and a wide curved bottom",
+          "at": [
+            [
+              25,
+              560,
+              439,
+              642
+            ]
+          ]
+        },
+        {
+          "note": "The stage is an empty white rectangle, the calmest place in the picture",
+          "at": [
+            [
+              130,
+              400,
+              335,
+              515
+            ]
+          ]
+        }
+      ],
+      "line": [
+        {
+          "note": "Thin blue outlines of about 1 px hold the stall, with heavier red strokes inside them",
+          "at": [
+            [
+              130,
+              268,
+              345,
+              335
+            ]
+          ]
+        },
+        {
+          "note": "Stripes change width: thin at the roof tip, thicker lower down, then thin again",
+          "at": [
+            [
+              135,
+              150,
+              320,
+              290
+            ]
+          ]
+        },
+        {
+          "note": "Curtain stripes fan out from the bottom corners of the stage",
+          "at": [
+            [
+              92,
+              375,
+              170,
+              512
+            ],
+            [
+              300,
+              375,
+              365,
+              512
+            ]
+          ]
+        }
+      ],
+      "type": [
+        {
+          "note": "Even-weight sans characters in white, very large, stacked vertically",
+          "at": [
+            [
+              125,
+              14,
+              182,
+              130
+            ],
+            [
+              405,
+              14,
+              464,
+              390
+            ]
+          ]
+        },
+        {
+          "note": "'1920-30s' is turned on its side to run down the column",
+          "at": [
+            [
+              22,
+              14,
+              57,
+              300
+            ]
+          ]
+        },
+        {
+          "note": "Small red Japanese text runs down the grey margin; small white English runs down beside the title",
+          "at": [
+            [
+              5,
+              14,
+              20,
+              350
+            ],
+            [
+              372,
+              14,
+              398,
+              236
+            ]
+          ]
+        },
+        {
+          "note": "FUKU on the sign is a fat-and-thin display face drawn as outlines, bulging to fill the arch",
+          "at": [
+            [
+              165,
+              270,
+              300,
+              328
+            ]
+          ]
+        }
+      ],
+      "texture": [
+        {
+          "note": "Sprayed dots make the tints, thicker at the edge of the sign and fading inward",
+          "at": [
+            [
+              130,
+              268,
+              345,
+              335
+            ]
+          ]
+        },
+        {
+          "note": "The dots are irregular, like spatter, not a regular halftone",
+          "at": [
+            [
+              45,
+              345,
+              95,
+              515
+            ]
+          ]
+        },
+        {
+          "note": "Blue and red spatter fills some of the patchwork rectangles and leaves the rest bare",
+          "at": [
+            [
+              130,
+              260,
+              350,
+              430
+            ]
+          ],
+          "crop": "crops/japan01-sign.png"
+        }
+      ],
+      "layers": [
+        {
+          "note": "White title type runs over the edge of the blue panel onto the grey, where it is hard to read",
+          "at": [
+            [
+              22,
+              14,
+              182,
+              40
+            ],
+            [
+              437,
+              14,
+              464,
+              390
+            ]
+          ]
+        },
+        {
+          "note": "Dark edges sit beside the red on the lanterns and curtains, as if red overprints blue there",
+          "at": [
+            [
+              112,
+              378,
+              352,
+              405
+            ]
+          ]
+        },
+        {
+          "note": "The first characters lie half on grey and half on blue",
+          "at": [
+            [
+              0,
+              0,
+              230,
+              40
+            ]
+          ],
+          "crop": "crops/japan01-type-off-panel.png"
+        }
+      ],
+      "oddities": [
+        {
+          "note": "Dark and red edges don't line up exactly on the lanterns: slight misregistration",
+          "at": [
+            [
+              112,
+              378,
+              352,
+              405
+            ]
+          ]
+        },
+        {
+          "note": "The patchwork wall is made of rectangles that never repeat, inside a strictly symmetrical building",
+          "at": [
+            [
+              35,
+              345,
+              130,
+              515
+            ],
+            [
+              335,
+              345,
+              425,
+              515
+            ]
+          ]
+        },
+        {
+          "note": "The right-hand title is cropped by the edge of the page",
+          "at": [
+            [
+              437,
+              14,
+              464,
+              390
+            ]
+          ]
+        }
+      ]
+    },
+    "guessed": [],
+    "owner": []
+  },
+  {
+    "id": "bauhaus",
+    "image": "refs/bauhaus.jpg",
+    "role": "not-it",
+    "owner": [
+      "it is German bauhaus not Janpanese"
+    ]
+  }
+]

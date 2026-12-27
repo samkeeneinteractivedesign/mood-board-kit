@@ -1,0 +1,429 @@
+{
+  "image": "../assets/swiss.jpg",
+  "made": {
+    "by": "claude-opus-5-6",
+    "on": "2026-12-27"
+  },
+  "measured": "../measured/swiss.json",
+  "look": "Two concert posters side by side, both made only of tilted rectangles above four small columns of text. In the left one the thick blue bars come first, then the red and yellow ones laid against them. In the right one the thin yellow lines come first, with small red, blue and black blocks sitting between them like notes on a stave. The odd thing is how much is missing: the bars are cut to different lengths, so the pattern looks as if it had been interrupted.",
+  "seen": {
+    "colour": [
+      {
+        "note": "Pale warm grey #DAD4CB is about 68% of the picture, and is the space between bars",
+        "at": [
+          [
+            380,
+            0,
+            490,
+            140
+          ],
+          [
+            510,
+            440,
+            640,
+            600
+          ]
+        ]
+      },
+      {
+        "note": "Blue #01598C is the heavy colour of the left poster, about 13% overall",
+        "at": [
+          [
+            0,
+            4,
+            373,
+            590
+          ]
+        ]
+      },
+      {
+        "note": "Yellow #EDC302 and red #ED033B are about 5% each",
+        "at": [
+          [
+            4,
+            312,
+            455,
+            594
+          ],
+          [
+            36,
+            0,
+            487,
+            283
+          ]
+        ]
+      },
+      {
+        "note": "Black #222325 is under 2%, in the text and a few blocks of the right poster",
+        "at": [
+          [
+            510,
+            204,
+            912,
+            458
+          ],
+          [
+            10,
+            606,
+            484,
+            678
+          ]
+        ]
+      },
+      {
+        "note": "The right poster's blue is lighter than the left's",
+        "at": [
+          [
+            532,
+            172,
+            820,
+            549
+          ]
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "note": "Two posters, about 490 px wide each, with a white gap of 20 px",
+        "at": [
+          [
+            490,
+            0,
+            510,
+            684
+          ]
+        ]
+      },
+      {
+        "note": "Everything in the picture area is turned exactly 45 degrees, while the text stays level",
+        "at": [
+          [
+            0,
+            0,
+            490,
+            594
+          ],
+          [
+            510,
+            0,
+            1000,
+            602
+          ]
+        ]
+      },
+      {
+        "note": "Text is four equal columns in the bottom tenth, all starting on the same line",
+        "at": [
+          [
+            10,
+            606,
+            484,
+            678
+          ],
+          [
+            522,
+            614,
+            990,
+            680
+          ]
+        ]
+      },
+      {
+        "note": "Shapes run off the left and right edges, and leave the corners empty",
+        "at": [
+          [
+            0,
+            204,
+            42,
+            286
+          ],
+          [
+            960,
+            276,
+            1000,
+            340
+          ]
+        ]
+      }
+    ],
+    "line": [
+      {
+        "note": "Left: two bar widths only, blue about 58 px and red or yellow about 24 px",
+        "at": [
+          [
+            0,
+            4,
+            373,
+            590
+          ],
+          [
+            36,
+            0,
+            487,
+            283
+          ]
+        ]
+      },
+      {
+        "note": "Right: seven thin yellow lines about 5 px thick, about 75 px apart",
+        "at": [
+          [
+            510,
+            0,
+            1000,
+            602
+          ]
+        ]
+      },
+      {
+        "note": "Ends are cut square across the bar, never rounded",
+        "at": [
+          [
+            4,
+            312,
+            455,
+            594
+          ]
+        ]
+      }
+    ],
+    "type": [
+      {
+        "note": "One grotesque sans in one small size, all lower case, tight lines",
+        "at": [
+          [
+            10,
+            606,
+            484,
+            678
+          ]
+        ]
+      },
+      {
+        "note": "The only emphasis is two bold names in the right poster",
+        "at": [
+          [
+            640,
+            646,
+            740,
+            680
+          ]
+        ]
+      }
+    ],
+    "texture": [
+      {
+        "note": "Almost none: flat ink, with faint wear and tiny pale scuffs in the blue and red",
+        "at": [
+          [
+            186,
+            430,
+            300,
+            560
+          ]
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "note": "Bars touch edge to edge and don't visibly overlap. The narrow ones lie along the sides of the wide ones",
+        "at": [
+          [
+            0,
+            4,
+            373,
+            590
+          ]
+        ]
+      },
+      {
+        "note": "In the right poster two blocks are split into two colours where they meet",
+        "at": [
+          [
+            654,
+            134,
+            746,
+            224
+          ],
+          [
+            784,
+            218,
+            876,
+            306
+          ]
+        ]
+      }
+    ],
+    "oddities": [
+      {
+        "note": "Bars that belong to one system stop at different lengths, so the edge of the pattern is ragged",
+        "at": [
+          [
+            0,
+            0,
+            490,
+            594
+          ]
+        ]
+      },
+      {
+        "note": "Text lines break in odd places, such as after 'tonhalle-', and columns have gaps to keep lines level",
+        "at": [
+          [
+            130,
+            606,
+            240,
+            678
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": {
+    "leaves_open": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Never says what the shapes stand for. States date, hall, players and prices plainly.",
+      "at": [
+        [
+          10,
+          606,
+          484,
+          678
+        ]
+      ]
+    },
+    "tension": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "A strict system against ragged ends. It helps: it looks ordered and moving at once.",
+      "at": [
+        [
+          0,
+          0,
+          490,
+          594
+        ]
+      ]
+    },
+    "who": {
+      "state": "not applicable",
+      "text": "No people or creatures, only shapes."
+    },
+    "understanding": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "The shapes may be trying to show how music is ordered: beats between the lines of a stave."
+    },
+    "time": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "1959, printed in the text. It could still be made today.",
+      "at": [
+        [
+          10,
+          606,
+          60,
+          628
+        ],
+        [
+          522,
+          614,
+          570,
+          636
+        ]
+      ]
+    },
+    "real": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Close to perfect. Only tiny scuffs show it is a printed sheet.",
+      "at": [
+        [
+          186,
+          430,
+          300,
+          560
+        ]
+      ]
+    },
+    "body": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Pulls you up and to the right, in steps, like counting."
+    },
+    "worn": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Swiss diagonals have been copied endlessly. The uneven lengths are the part copies usually lose."
+    },
+    "talking_to": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Concert-goers. Dry and exact, with no attempt to charm.",
+      "at": [
+        [
+          10,
+          606,
+          484,
+          678
+        ]
+      ]
+    },
+    "maker": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "A Zurich designer making a series for one concert hall, probably Josef Müller-Brockmann, judging by the date and hall. Not checked."
+    },
+    "tradition": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Swiss modernist poster design. It is not Japanese, unlike the rest of the group."
+    },
+    "whole": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Each poster works alone, and the pair shows the same rule giving two different results.",
+      "at": [
+        [
+          0,
+          0,
+          1000,
+          684
+        ]
+      ]
+    },
+    "sound": {
+      "state": "can't tell",
+      "text": "It advertises concerts, and seems to picture rhythm, but there is nothing to hear."
+    },
+    "over_time": {
+      "state": "not applicable",
+      "text": "Two still posters."
+    },
+    "leads": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Blue mass leads on the left and yellow lines on the right. The text is held back to one small size.",
+      "at": [
+        [
+          0,
+          4,
+          373,
+          590
+        ],
+        [
+          510,
+          0,
+          1000,
+          602
+        ]
+      ]
+    }
+  },
+  "owner": [],
+  "summary": {
+    "ai": "Two Swiss concert posters from 1959, made only from rectangles turned to 45 degrees on pale warm grey, with four small columns of level text beneath. One uses heavy blue bars edged in red and yellow, the other thin yellow lines with small blocks between them. The system is strict, but every bar stops at a different length, which makes it feel rhythmic. It is the cleanest image in the group and the only one that isn't Japanese.",
+    "owner": ""
+  }
+}

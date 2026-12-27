@@ -40,6 +40,8 @@ Reload the board when it's done. Edit the tag headings in `mood-board/settings.m
 
 Claude reads every image closely, checks twice with you, and tests its own notes by having a fresh chat rebuild your images without seeing them. It takes a while and uses a fair amount of your Claude plan. The result is in `styles/NAME/`.
 
+To see what you get, look at [the example](examples/japan-style/README.md).
+
 Then ask for something new in that style:
 
 > Design a poster in the style in styles/NAME. Start at its START.md.
@@ -58,6 +60,7 @@ To come back to a group later, press **View or pick a style group**. To add or t
 |---|---|
 | `images/` | Your pictures |
 | `styles/` | Finished style packs |
+| `examples/japan-style/` | A finished pack to read, without its source pictures |
 | `mood-board/STYLE-PACK.md` | The recipe, step by step |
 | `mood-board/settings.md` | Your tag headings, rules and questions |
 | `.claude/skills/read-images/` | How Claude reads an image, and the questions it asks |

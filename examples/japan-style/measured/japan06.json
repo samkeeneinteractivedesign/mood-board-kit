@@ -1,0 +1,113 @@
+{
+  "accents" : [
+    {
+      "at" : [
+        [
+          1,
+          151,
+          228,
+          301
+        ],
+        [
+          404,
+          566,
+          529,
+          719
+        ],
+        [
+          412,
+          304,
+          446,
+          366
+        ]
+      ],
+      "hex" : "#BA4625",
+      "percent" : 5.55
+    },
+    {
+      "at" : [
+        [
+          238,
+          11,
+          405,
+          97
+        ],
+        [
+          31,
+          26,
+          215,
+          147
+        ],
+        [
+          170,
+          112,
+          216,
+          147
+        ]
+      ],
+      "hex" : "#F29E17",
+      "percent" : 0.19
+    }
+  ],
+  "area" : [
+    {
+      "hex" : "#ECDABA",
+      "percent" : 24.1
+    },
+    {
+      "hex" : "#010204",
+      "percent" : 20.29
+    },
+    {
+      "hex" : "#DA8C3B",
+      "percent" : 12.6
+    },
+    {
+      "hex" : "#5B4333",
+      "percent" : 8.09
+    },
+    {
+      "hex" : "#D3B383",
+      "percent" : 7.36
+    },
+    {
+      "hex" : "#332B23",
+      "percent" : 5.6
+    }
+  ],
+  "edge_percent" : 20.2,
+  "file" : "japan06.jpg",
+  "ink_percent" : 68.94,
+  "median_ink_run_px" : 4,
+  "row_period" : null,
+  "settings" : {
+    "accent_min_chroma" : 38,
+    "accent_min_distance" : 18,
+    "accent_min_hue_degrees" : 15,
+    "accent_min_lightness" : 35,
+    "accent_min_share" : 0.00008,
+    "accent_min_solid_px" : 4,
+    "accent_most" : 12,
+    "accent_vivid_share" : 0.05,
+    "area_merge_distance" : 14,
+    "area_most" : 6,
+    "box_min_share" : 0.02,
+    "box_most" : 6,
+    "box_tile_px" : 12,
+    "colour_bits" : 5,
+    "core_min_strength" : 0.9,
+    "core_reach_px" : 2,
+    "edge_min_lightness" : 10,
+    "ink_min_distance" : 18,
+    "row_max_px" : 24,
+    "row_min_px" : 2,
+    "row_min_strength" : 0.35,
+    "row_smooth_px" : 8
+  },
+  "sha256" : "e804af6d607dba3c7255a1bdc1e4e41d857969747130ff55a883307f31163bcd",
+  "size" : [
+    550,
+    767
+  ],
+  "tool" : "pixels 2"
+}

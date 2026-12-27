@@ -1,0 +1,66 @@
+{
+  "accents" : [
+
+  ],
+  "area" : [
+    {
+      "hex" : "#FAF3DB",
+      "percent" : 64.59
+    },
+    {
+      "hex" : "#DA5341",
+      "percent" : 24.65
+    },
+    {
+      "hex" : "#1B222B",
+      "percent" : 6.48
+    },
+    {
+      "hex" : "#3B342B",
+      "percent" : 0.94
+    },
+    {
+      "hex" : "#D36A54",
+      "percent" : 0.74
+    },
+    {
+      "hex" : "#D3CBBB",
+      "percent" : 0.68
+    }
+  ],
+  "edge_percent" : 4.31,
+  "file" : "japan03.jpg",
+  "ink_percent" : 34.81,
+  "median_ink_run_px" : 8,
+  "row_period" : null,
+  "settings" : {
+    "accent_min_chroma" : 38,
+    "accent_min_distance" : 18,
+    "accent_min_hue_degrees" : 15,
+    "accent_min_lightness" : 35,
+    "accent_min_share" : 0.00008,
+    "accent_min_solid_px" : 4,
+    "accent_most" : 12,
+    "accent_vivid_share" : 0.05,
+    "area_merge_distance" : 14,
+    "area_most" : 6,
+    "box_min_share" : 0.02,
+    "box_most" : 6,
+    "box_tile_px" : 12,
+    "colour_bits" : 5,
+    "core_min_strength" : 0.9,
+    "core_reach_px" : 2,
+    "edge_min_lightness" : 10,
+    "ink_min_distance" : 18,
+    "row_max_px" : 24,
+    "row_min_px" : 2,
+    "row_min_strength" : 0.35,
+    "row_smooth_px" : 8
+  },
+  "sha256" : "e698e96a81e026bcf43cdca74af3a4d5b136b84fd8b7b4e3ed631b21ad0ac5fe",
+  "size" : [
+    462,
+    664
+  ],
+  "tool" : "pixels 2"
+}

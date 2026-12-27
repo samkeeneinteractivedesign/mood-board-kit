@@ -1,0 +1,504 @@
+{
+  "image": "../assets/japan04.jpg",
+  "made": {
+    "by": "claude-opus-5-6",
+    "on": "2026-12-27"
+  },
+  "measured": "../measured/japan04.json",
+  "look": "A spread from a book about electric shop signs, showing four sign designs as if already built. The fountain pen crossing a yellow ring on the right page comes first, because it is the biggest single thing. Then the red and black column, the record-like arrow and the milk parlour sign on the left page. The odd thing is how thick and black the signs are inside such thin page frames, and that the pen's ink is a neon name, Tanaka.",
+  "seen": {
+    "colour": [
+      {
+        "note": "Warm cream paper #E3D4C2 is about 63% of the spread",
+        "at": [
+          [
+            640,
+            0,
+            1240,
+            90
+          ]
+        ]
+      },
+      {
+        "note": "Black #3C3229, really a dark brown, about 15%, makes every outline, side and shadow",
+        "at": [
+          [
+            60,
+            97,
+            148,
+            404
+          ],
+          [
+            440,
+            115,
+            468,
+            790
+          ]
+        ]
+      },
+      {
+        "note": "Blue #4C7A9C, red #EB4A33 and yellow #E4AB59 fill whole flat parts, each about 4 to 7%",
+        "at": [
+          [
+            783,
+            550,
+            1140,
+            712
+          ],
+          [
+            468,
+            160,
+            536,
+            390
+          ],
+          [
+            770,
+            220,
+            1108,
+            545
+          ]
+        ]
+      },
+      {
+        "note": "A pale blue tint is used for glass and for letters",
+        "at": [
+          [
+            860,
+            310,
+            1030,
+            468
+          ]
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "note": "Each page is one hairline frame with a wide empty margin and captions underneath",
+        "at": [
+          [
+            58,
+            90,
+            578,
+            818
+          ],
+          [
+            699,
+            97,
+            1223,
+            820
+          ]
+        ]
+      },
+      {
+        "note": "Left page: three signs of different sizes, locked to the left edge and right side of the frame. Right page: one large sign, a little below centre",
+        "at": [
+          [
+            60,
+            97,
+            420,
+            404
+          ],
+          [
+            70,
+            430,
+            403,
+            810
+          ],
+          [
+            428,
+            85,
+            565,
+            830
+          ],
+          [
+            740,
+            152,
+            1175,
+            752
+          ]
+        ]
+      },
+      {
+        "note": "Narrow ruled columns at the outer edges hold the page number, issue and sideways text",
+        "at": [
+          [
+            0,
+            0,
+            34,
+            893
+          ],
+          [
+            1246,
+            0,
+            1280,
+            893
+          ]
+        ]
+      }
+    ],
+    "line": [
+      {
+        "note": "Heavy black outlines, about 10 px on the ring, against hairline frames of 1 px",
+        "at": [
+          [
+            770,
+            208,
+            1120,
+            555
+          ],
+          [
+            699,
+            97,
+            1223,
+            820
+          ]
+        ]
+      },
+      {
+        "note": "Straight lines, circles and 45-degree cuts build almost everything",
+        "at": [
+          [
+            60,
+            97,
+            420,
+            404
+          ]
+        ]
+      },
+      {
+        "note": "A thin black offset line shadows the arrow and disc",
+        "at": [
+          [
+            150,
+            170,
+            420,
+            405
+          ]
+        ]
+      }
+    ],
+    "type": [
+      {
+        "note": "Every sign has its own drawn lettering: stencil-like characters, thin round ones, neon script, heavy slab capitals",
+        "at": [
+          [
+            475,
+            170,
+            528,
+            710
+          ],
+          [
+            135,
+            585,
+            345,
+            632
+          ],
+          [
+            800,
+            560,
+            1150,
+            712
+          ],
+          [
+            428,
+            85,
+            565,
+            165
+          ]
+        ]
+      },
+      {
+        "note": "MILK PARLOUR HOSHINO is Art Deco capitals in black on yellow with low and high crossbars",
+        "at": [
+          [
+            78,
+            638,
+            400,
+            662
+          ]
+        ]
+      },
+      {
+        "note": "Captions are tiny, widely spaced and evenly set",
+        "at": [
+          [
+            404,
+            830,
+            548,
+            843
+          ],
+          [
+            736,
+            834,
+            816,
+            847
+          ]
+        ]
+      }
+    ],
+    "texture": [
+      {
+        "note": "Flat inks have a fine grain and soft edges, like old offset or letterpress",
+        "at": [
+          [
+            440,
+            85,
+            580,
+            330
+          ]
+        ]
+      },
+      {
+        "note": "The paper is stained and shows faint ghosts of the facing page",
+        "at": [
+          [
+            720,
+            130,
+            1200,
+            300
+          ]
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "note": "The pen passes over the top of the ring, then across its hole and over the box, so three objects lock together",
+        "at": [
+          [
+            800,
+            152,
+            1160,
+            712
+          ]
+        ]
+      },
+      {
+        "note": "The tilted MORIICHI bands wrap across the column in three pairs",
+        "at": [
+          [
+            428,
+            85,
+            565,
+            165
+          ],
+          [
+            428,
+            392,
+            565,
+            488
+          ],
+          [
+            428,
+            718,
+            565,
+            805
+          ]
+        ]
+      },
+      {
+        "note": "Column and bands cross the page's hairline frame, which breaks for them",
+        "at": [
+          [
+            424,
+            84,
+            480,
+            96
+          ],
+          [
+            460,
+            796,
+            496,
+            830
+          ]
+        ]
+      }
+    ],
+    "oddities": [
+      {
+        "note": "Blue shows through the MORIICHI letters only in places, and slips outside at the left",
+        "at": [
+          [
+            428,
+            85,
+            565,
+            165
+          ]
+        ]
+      },
+      {
+        "note": "A yellow ball sits on the bottom frame line, half outside",
+        "at": [
+          [
+            460,
+            796,
+            496,
+            830
+          ]
+        ]
+      },
+      {
+        "note": "Each sign has a different depth and light, though they share a page",
+        "at": [
+          [
+            58,
+            90,
+            578,
+            818
+          ]
+        ]
+      },
+      {
+        "note": "The thin columns at the outer edges belong to the newer book, not the old pages",
+        "at": [
+          [
+            0,
+            0,
+            34,
+            893
+          ],
+          [
+            1246,
+            0,
+            1280,
+            893
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": {
+    "leaves_open": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Leaves out the street, the building and the light. The names and trades are all spelled out.",
+      "at": [
+        [
+          58,
+          90,
+          578,
+          818
+        ]
+      ]
+    },
+    "tension": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Massive black objects inside delicate frames. It helps: the page feels like a small exhibition.",
+      "at": [
+        [
+          699,
+          97,
+          1223,
+          820
+        ]
+      ]
+    },
+    "who": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Shops: a chemist, a stationer, a milk parlour and a pen seller, each trying to be seen from far off."
+    },
+    "understanding": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The book sorts and labels the signs with A, B and C and captions, like specimens.",
+      "at": [
+        [
+          84,
+          826,
+          188,
+          868
+        ],
+        [
+          404,
+          118,
+          422,
+          128
+        ]
+      ]
+    },
+    "time": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "The signs look like the late 1920s or 1930s. The outer columns look recent."
+    },
+    "real": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Real: stained paper, grain and slipped inks, though the drawing itself is ruled and exact.",
+      "at": [
+        [
+          720,
+          130,
+          1200,
+          300
+        ]
+      ]
+    },
+    "body": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Wakes you up. The diagonals push and point, and you want to turn your head."
+    },
+    "worn": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Deco shapes in primary colours have been revived often. These have more invention than the revivals, sign by sign."
+    },
+    "talking_to": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Sign makers and shop owners looking for ideas. Practical and proud."
+    },
+    "maker": {
+      "state": "answered",
+      "basis": "known",
+      "text": "The captions name a designer for each sign, and the edge reads as a complete collection of modern commercial art."
+    },
+    "tradition": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Japanese commercial art taking in Constructivism, Bauhaus and Art Deco, and keeping vertical text."
+    },
+    "whole": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Yes: every sign uses the same black and the same three colours, so four styles of lettering still agree.",
+      "at": [
+        [
+          0,
+          0,
+          1280,
+          893
+        ]
+      ]
+    },
+    "sound": {
+      "state": "not applicable",
+      "text": "A book spread with no sound."
+    },
+    "over_time": {
+      "state": "answered",
+      "basis": "known",
+      "text": "The page is about electric signs, so in life they would light up, and the neon name might write itself. None of that is shown."
+    },
+    "leads": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The pen leads by size and diagonal. Captions and frames stay as thin as they can.",
+      "at": [
+        [
+          800,
+          152,
+          1160,
+          712
+        ]
+      ]
+    }
+  },
+  "owner": [],
+  "summary": {
+    "ai": "Four electric shop signs shown as solid objects on cream book pages. Circles, bars and diagonals in flat red, blue and yellow are held by very heavy dark outlines, while the page around them is all hairlines, tiny captions and space. Each sign has its own lettering, often running vertically. It feels loud and organised at once. The pages come from a Japanese collection of commercial art, probably late 1920s or 1930s, inside a more recent book.",
+    "owner": ""
+  }
+}

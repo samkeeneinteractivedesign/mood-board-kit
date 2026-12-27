@@ -1,0 +1,457 @@
+{
+  "image": "../assets/japan07.jpg",
+  "made": {
+    "by": "claude-opus-5-6",
+    "on": "2026-12-27"
+  },
+  "measured": "../measured/japan07.json",
+  "look": "A round black elephant standing on a tube of toothpaste, holding a toothbrush, on bright orange. The elephant's huge curve comes first and fills most of the picture. Then the white ribbon of paste leads down to the brush. The black ground and the black elephant are the same colour, so his trunk melts into the floor and only a thin orange line keeps it apart. The new title at the bottom right is polite and separate.",
+  "seen": {
+    "colour": [
+      {
+        "note": "Black #1C1912 is over half the picture, both animal and ground",
+        "at": [
+          [
+            48,
+            176,
+            668,
+            612
+          ],
+          [
+            0,
+            706,
+            714,
+            1000
+          ]
+        ]
+      },
+      {
+        "note": "Orange #EA6229, about a third, is one flat sky",
+        "at": [
+          [
+            0,
+            0,
+            714,
+            706
+          ]
+        ]
+      },
+      {
+        "note": "Off-white #F2E4D2, about 5%, picks out tusk, eye, tube, paste and brush",
+        "at": [
+          [
+            38,
+            388,
+            210,
+            468
+          ],
+          [
+            222,
+            606,
+            690,
+            714
+          ],
+          [
+            116,
+            684,
+            302,
+            928
+          ]
+        ]
+      },
+      {
+        "note": "Green #3BAB64, about 1%, appears only as shading on the tube, paste and brush",
+        "at": [
+          [
+            266,
+            656,
+            690,
+            708
+          ],
+          [
+            124,
+            690,
+            302,
+            928
+          ]
+        ]
+      },
+      {
+        "note": "Red #CC3229 on orange makes a quiet title",
+        "at": [
+          [
+            70,
+            38,
+            656,
+            118
+          ]
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "note": "The elephant is nearly a semicircle, about 87% of the width, centred",
+        "at": [
+          [
+            48,
+            176,
+            690,
+            612
+          ]
+        ]
+      },
+      {
+        "note": "A straight horizon at about 70% of the height splits orange from black",
+        "at": [
+          [
+            0,
+            703,
+            714,
+            709
+          ]
+        ]
+      },
+      {
+        "note": "One line of Japanese title across the top; the newer English block sits low on the right",
+        "at": [
+          [
+            70,
+            38,
+            656,
+            118
+          ],
+          [
+            356,
+            748,
+            644,
+            966
+          ]
+        ]
+      }
+    ],
+    "line": [
+      {
+        "note": "Inner details are gaps in the black where orange shows: ear, mouth, legs, trunk edge",
+        "at": [
+          [
+            218,
+            224,
+            348,
+            412
+          ],
+          [
+            272,
+            454,
+            330,
+            610
+          ],
+          [
+            80,
+            700,
+            175,
+            742
+          ]
+        ]
+      },
+      {
+        "note": "Most edges have no outline",
+        "at": [
+          [
+            48,
+            176,
+            668,
+            612
+          ]
+        ]
+      }
+    ],
+    "type": [
+      {
+        "note": "Japanese title in heavy, blocky, slightly uneven shapes, reading right to left, with one small thin connecting letter",
+        "at": [
+          [
+            70,
+            38,
+            656,
+            118
+          ]
+        ]
+      },
+      {
+        "note": "JAPAN MODERNE in light geometric capitals with a red dot beside it",
+        "at": [
+          [
+            358,
+            748,
+            618,
+            842
+          ]
+        ]
+      },
+      {
+        "note": "Small text in the same light capitals, the last line in red",
+        "at": [
+          [
+            356,
+            864,
+            644,
+            966
+          ]
+        ]
+      }
+    ],
+    "texture": [
+      {
+        "note": "The orange is mottled and lightly worn, with small dark specks",
+        "at": [
+          [
+            0,
+            0,
+            714,
+            180
+          ]
+        ]
+      },
+      {
+        "note": "The black shows fine paper grain",
+        "at": [
+          [
+            48,
+            176,
+            668,
+            612
+          ]
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "note": "The elephant's feet stand on the tube, and the tube overlaps the horizon",
+        "at": [
+          [
+            222,
+            606,
+            690,
+            714
+          ]
+        ]
+      },
+      {
+        "note": "The trunk curls in front of the brush handle and behind part of it",
+        "at": [
+          [
+            26,
+            560,
+            176,
+            742
+          ]
+        ]
+      }
+    ],
+    "oddities": [
+      {
+        "note": "Black merges with black where trunk meets ground, saved by a hairline of orange",
+        "at": [
+          [
+            80,
+            700,
+            175,
+            742
+          ]
+        ]
+      },
+      {
+        "note": "The back legs are drawn without feet, just flat ends on the tube",
+        "at": [
+          [
+            440,
+            490,
+            668,
+            612
+          ]
+        ]
+      },
+      {
+        "note": "The tail and tube end poke out past the round body on the right",
+        "at": [
+          [
+            634,
+            332,
+            680,
+            362
+          ],
+          [
+            636,
+            606,
+            690,
+            714
+          ]
+        ]
+      },
+      {
+        "note": "The clean modern type has none of the grain of the picture",
+        "at": [
+          [
+            356,
+            748,
+            644,
+            966
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": {
+    "leaves_open": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Gives no brand and no reason for an elephant. The product is unmistakable.",
+      "at": [
+        [
+          222,
+          606,
+          690,
+          714
+        ],
+        [
+          116,
+          684,
+          302,
+          928
+        ]
+      ]
+    },
+    "tension": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "An enormous animal against tiny bathroom things. It's the joke, and it works.",
+      "at": [
+        [
+          48,
+          176,
+          690,
+          612
+        ]
+      ]
+    },
+    "who": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "An elephant, calmly getting ready to brush.",
+      "at": [
+        [
+          48,
+          176,
+          668,
+          742
+        ]
+      ]
+    },
+    "understanding": {
+      "state": "not applicable",
+      "text": "Nobody is studying anything; the elephant is only busy."
+    },
+    "time": {
+      "state": "answered",
+      "basis": "known",
+      "text": "The added text says 1920s and 30s. The new type is recent. The elephant itself could be from many decades."
+    },
+    "real": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The ink wear feels real. The type over it is too clean and shows it was added.",
+      "at": [
+        [
+          0,
+          0,
+          714,
+          180
+        ],
+        [
+          356,
+          748,
+          644,
+          966
+        ]
+      ]
+    },
+    "body": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Makes you smile, and feels heavy and steady at the same time."
+    },
+    "worn": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Animals selling products are common. The near-perfect semicircle makes this one memorable."
+    },
+    "talking_to": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Families once; now people who buy design postcards. Friendly and dry."
+    },
+    "maker": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Two makers: the original advertiser, and a publisher reusing the image for 40 postcards.",
+      "at": [
+        [
+          356,
+          748,
+          644,
+          966
+        ]
+      ]
+    },
+    "tradition": {
+      "state": "answered",
+      "basis": "known",
+      "text": "Japanese advertising of the 1920s and 30s, by its own text, close to the European object poster."
+    },
+    "whole": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The picture does. The English block sits on it politely but isn't part of it.",
+      "at": [
+        [
+          356,
+          748,
+          644,
+          966
+        ]
+      ]
+    },
+    "sound": {
+      "state": "not applicable",
+      "text": "A printed image with no sound."
+    },
+    "over_time": {
+      "state": "not applicable",
+      "text": "A single image, though the paste seems to be flowing."
+    },
+    "leads": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The curve of the back leads. The title in red on orange is held back on purpose.",
+      "at": [
+        [
+          48,
+          176,
+          668,
+          612
+        ],
+        [
+          70,
+          38,
+          656,
+          118
+        ]
+      ]
+    }
+  },
+  "owner": [],
+  "summary": {
+    "ai": "A huge black elephant, almost a perfect semicircle, stands on a toothpaste tube against flat orange. Details are cut out of the black as thin orange gaps, and green appears only as shading, at about one percent. It feels heavy, funny and calm. The title says toothpaste and toothbrush. The added English text dates it to Japanese advertising of the 1920s and 30s, and its light modern type clearly belongs to a later postcard set.",
+    "owner": ""
+  }
+}

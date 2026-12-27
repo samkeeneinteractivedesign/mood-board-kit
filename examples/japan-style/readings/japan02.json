@@ -1,0 +1,389 @@
+{
+  "image": "../assets/japan02.jpg",
+  "made": {
+    "by": "claude-opus-5-6",
+    "on": "2026-12-27"
+  },
+  "measured": "../measured/japan02.json",
+  "look": "A woodblock-style pattern print of blue chrysanthemums and grasses, set as a neat rectangle on an old cream page. The solid blue flower clusters come first, in three heavy groups. Then the eye goes into the grass between them, a tangle of thin orange, purple and green strokes like fireworks. Odd: some of the grass hangs upside down from the top, so the picture has no sure ground.",
+  "seen": {
+    "colour": [
+      {
+        "note": "Cream paper #ECDDCA covers about 60%, inside and outside the frame",
+        "at": [
+          [
+            0,
+            0,
+            452,
+            130
+          ]
+        ]
+      },
+      {
+        "note": "One blue, #3B5B7B, does all the heavy work, about 18%",
+        "at": [
+          [
+            47,
+            243,
+            280,
+            485
+          ],
+          [
+            248,
+            412,
+            398,
+            579
+          ]
+        ]
+      },
+      {
+        "note": "Orange #EA6941 is only in thin strokes, so it glows without taking over",
+        "at": [
+          [
+            52,
+            139,
+            123,
+            240
+          ]
+        ]
+      },
+      {
+        "note": "Pale green on the leaves is the only light spot on the blue",
+        "at": [
+          [
+            284,
+            165,
+            332,
+            207
+          ],
+          [
+            190,
+            527,
+            243,
+            579
+          ]
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "note": "A rectangle of pattern sits a little below the middle of the page, with wide empty margins",
+        "at": [
+          [
+            47,
+            133,
+            398,
+            579
+          ]
+        ]
+      },
+      {
+        "note": "Three blue clusters: top middle, left, bottom right, making a loose diagonal zigzag",
+        "at": [
+          [
+            150,
+            133,
+            360,
+            235
+          ],
+          [
+            47,
+            243,
+            280,
+            485
+          ],
+          [
+            190,
+            412,
+            398,
+            579
+          ]
+        ]
+      },
+      {
+        "note": "The frame cuts through the flowers on every side, so it reads as a piece of something endless",
+        "at": [
+          [
+            47,
+            250,
+            60,
+            485
+          ],
+          [
+            385,
+            412,
+            398,
+            579
+          ]
+        ]
+      }
+    ],
+    "line": [
+      {
+        "note": "A hairline dark frame, about 1 px",
+        "at": [
+          [
+            47,
+            133,
+            398,
+            579
+          ]
+        ]
+      },
+      {
+        "note": "Grass is drawn in thin tapering strokes fanning from one point, crossing freely",
+        "at": [
+          [
+            50,
+            480,
+            190,
+            579
+          ],
+          [
+            355,
+            295,
+            398,
+            400
+          ]
+        ]
+      },
+      {
+        "note": "Flower edges are one wobbling dark line with small scallops",
+        "at": [
+          [
+            248,
+            436,
+            342,
+            518
+          ]
+        ]
+      }
+    ],
+    "type": [
+      {
+        "note": "None here",
+        "at": [
+          [
+            0,
+            0,
+            452,
+            678
+          ]
+        ]
+      }
+    ],
+    "texture": [
+      {
+        "note": "The blue is mottled like ink soaked into paper, with a cluster of small dark dots at each flower's centre",
+        "at": [
+          [
+            250,
+            440,
+            340,
+            515
+          ]
+        ]
+      },
+      {
+        "note": "The paper has fibres, specks and slight stains",
+        "at": [
+          [
+            0,
+            0,
+            452,
+            130
+          ]
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "note": "Flowers sit on top of the grass and hide it completely. Leaves sit on top of the flowers",
+        "at": [
+          [
+            47,
+            243,
+            280,
+            485
+          ]
+        ]
+      },
+      {
+        "note": "Grass strokes of three colours cross without hiding each other",
+        "at": [
+          [
+            170,
+            330,
+            300,
+            460
+          ]
+        ]
+      }
+    ],
+    "oddities": [
+      {
+        "note": "Some orange strokes run a pixel or two past the frame at the top left",
+        "at": [
+          [
+            45,
+            130,
+            130,
+            140
+          ]
+        ]
+      },
+      {
+        "note": "Grass at the top hangs down, grass at the bottom grows up",
+        "at": [
+          [
+            50,
+            133,
+            240,
+            240
+          ],
+          [
+            50,
+            480,
+            190,
+            579
+          ]
+        ]
+      },
+      {
+        "note": "Stray specks on the paper outside the frame were never cleaned away",
+        "at": [
+          [
+            180,
+            594,
+            186,
+            602
+          ],
+          [
+            222,
+            76,
+            228,
+            82
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": {
+    "leaves_open": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "No words, title or signature, so nothing says what it is for. The plants are clear at once.",
+      "at": [
+        [
+          47,
+          133,
+          398,
+          579
+        ]
+      ]
+    },
+    "tension": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Heavy closed blue shapes against weightless open strokes. Each makes the other stronger.",
+      "at": [
+        [
+          150,
+          330,
+          345,
+          520
+        ]
+      ]
+    },
+    "who": {
+      "state": "not applicable",
+      "text": "Only plants, and they aren't doing anything."
+    },
+    "understanding": {
+      "state": "not applicable",
+      "text": "Nothing here watches or controls anything."
+    },
+    "time": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Around 1900 or a little later, from the paper, the ink and the flat pattern. Not checked."
+    },
+    "real": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Handmade throughout: soaked ink, wandering outlines, strokes that overshoot.",
+      "at": [
+        [
+          45,
+          130,
+          130,
+          140
+        ]
+      ]
+    },
+    "body": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Slows you down. The tangle invites you to follow single strokes."
+    },
+    "worn": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Chrysanthemums are among the most used Japanese motifs. The firework grass is what keeps this one fresh."
+    },
+    "talking_to": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Makers of textiles or paper: it looks like a sample of a pattern, not a picture for a wall."
+    },
+    "maker": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "A pattern designer, for a book of designs that craftspeople could copy."
+    },
+    "tradition": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Japanese woodblock pattern books, with a closeness to Art Nouveau."
+    },
+    "whole": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "It depends on the pairing. Flowers alone would be heavy, and grass alone would be noise.",
+      "at": [
+        [
+          47,
+          133,
+          398,
+          579
+        ]
+      ]
+    },
+    "sound": {
+      "state": "not applicable",
+      "text": "A print with no sound."
+    },
+    "over_time": {
+      "state": "not applicable",
+      "text": "A single printed image."
+    },
+    "leads": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Blue leads. The grass holds back by being thin, though it covers more ground.",
+      "at": [
+        [
+          47,
+          243,
+          280,
+          485
+        ]
+      ]
+    }
+  },
+  "owner": [],
+  "summary": {
+    "ai": "Three heavy clusters of blue chrysanthemums sit over a tangle of thin orange, purple and green grass, cropped by a hairline frame on a wide cream page. Mass against line does all the work, and a single blue carries most of the weight. It feels slow and natural, a quiet page with a lively middle. It is probably from a Japanese pattern book of around 1900, made to be copied by craftspeople, though that is a guess.",
+    "owner": ""
+  }
+}

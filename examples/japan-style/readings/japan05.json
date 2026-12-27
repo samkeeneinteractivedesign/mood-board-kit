@@ -1,0 +1,502 @@
+{
+  "image": "../assets/japan05.webp",
+  "made": {
+    "by": "claude-opus-5-6",
+    "on": "2026-12-27"
+  },
+  "measured": "../measured/japan05.json",
+  "look": "The cover of a children's magazine: two faceless children skipping rope on a flat teal field, under a huge black title. The title and the two figures come first together, then the big rope loops, then the tilted black strip along the bottom. The odd thing is that the two ropes are caught at opposite moments, one overhead and one underfoot, so the still picture seems to turn over.",
+  "seen": {
+    "colour": [
+      {
+        "note": "Teal #629589 fills one large panel, about 38%",
+        "at": [
+          [
+            111,
+            290,
+            722,
+            950
+          ]
+        ]
+      },
+      {
+        "note": "Bare paper #DCC1A4 is used as a colour: dress, hat, shorts, ropes and white lettering",
+        "at": [
+          [
+            230,
+            527,
+            369,
+            692
+          ],
+          [
+            479,
+            453,
+            582,
+            528
+          ],
+          [
+            408,
+            655,
+            655,
+            874
+          ]
+        ]
+      },
+      {
+        "note": "Near-black #2B2B2A for the title, one child, hair, strip and the 9",
+        "at": [
+          [
+            132,
+            97,
+            698,
+            226
+          ],
+          [
+            418,
+            474,
+            630,
+            869
+          ],
+          [
+            105,
+            822,
+            497,
+            925
+          ]
+        ]
+      },
+      {
+        "note": "Yellow #E9A22C, about 2%, in the girl's skin, the vest and the lettering",
+        "at": [
+          [
+            271,
+            688,
+            329,
+            831
+          ],
+          [
+            500,
+            536,
+            554,
+            634
+          ],
+          [
+            217,
+            243,
+            620,
+            280
+          ]
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "note": "A thin black frame holds everything; the teal panel fills the lower two thirds of it and the title the top",
+        "at": [
+          [
+            101,
+            39,
+            730,
+            959
+          ]
+        ]
+      },
+      {
+        "note": "Girl left and higher, boy right and lower, on a falling diagonal",
+        "at": [
+          [
+            177,
+            470,
+            414,
+            831
+          ],
+          [
+            408,
+            453,
+            655,
+            874
+          ]
+        ]
+      },
+      {
+        "note": "The strip tilts up to the right by about 7 degrees and is the only thing not straight or curved",
+        "at": [
+          [
+            105,
+            822,
+            497,
+            925
+          ]
+        ]
+      }
+    ],
+    "line": [
+      {
+        "note": "Black frame about 3 px, plain and square",
+        "at": [
+          [
+            101,
+            39,
+            730,
+            959
+          ]
+        ]
+      },
+      {
+        "note": "The ropes are one even pale line, about 5 px, in loose near-ovals",
+        "at": [
+          [
+            150,
+            319,
+            432,
+            600
+          ],
+          [
+            408,
+            655,
+            655,
+            874
+          ]
+        ]
+      },
+      {
+        "note": "Figures have no outlines at all: edges are where two flat shapes meet",
+        "at": [
+          [
+            177,
+            470,
+            414,
+            831
+          ]
+        ]
+      }
+    ],
+    "type": [
+      {
+        "note": "The title is very heavy, almost square characters with blade-like curved cuts",
+        "at": [
+          [
+            132,
+            97,
+            698,
+            226
+          ]
+        ]
+      },
+      {
+        "note": "SINRI NO KUNI in condensed yellow capitals with wide gaps",
+        "at": [
+          [
+            217,
+            243,
+            620,
+            280
+          ]
+        ]
+      },
+      {
+        "note": "The issue number 9 is a fat condensed figure, alone in the teal",
+        "at": [
+          [
+            590,
+            327,
+            634,
+            423
+          ]
+        ]
+      },
+      {
+        "note": "Smaller text is a plain book serif, widely spaced, in teal, yellow or paper colour",
+        "at": [
+          [
+            174,
+            50,
+            681,
+            68
+          ],
+          [
+            526,
+            893,
+            675,
+            930
+          ],
+          [
+            138,
+            961,
+            253,
+            982
+          ]
+        ]
+      }
+    ],
+    "texture": [
+      {
+        "note": "The teal is speckled all over with paper showing through",
+        "at": [
+          [
+            111,
+            290,
+            722,
+            950
+          ]
+        ]
+      },
+      {
+        "note": "The black has tiny pinholes",
+        "at": [
+          [
+            132,
+            97,
+            698,
+            226
+          ]
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "note": "The strip covers the bottom of the boy's rope and crosses the panel's left edge to the frame",
+        "at": [
+          [
+            105,
+            822,
+            497,
+            925
+          ]
+        ]
+      },
+      {
+        "note": "Yellow overlaps teal by a hair around the girl's arms and legs, making a dark olive edge",
+        "at": [
+          [
+            177,
+            560,
+            414,
+            831
+          ]
+        ]
+      }
+    ],
+    "oddities": [
+      {
+        "note": "Neither child has a face",
+        "at": [
+          [
+            277,
+            470,
+            316,
+            533
+          ],
+          [
+            503,
+            474,
+            543,
+            540
+          ]
+        ]
+      },
+      {
+        "note": "The teal panel sits slightly off inside its frame, with a thin strip of paper on some sides",
+        "at": [
+          [
+            103,
+            288,
+            730,
+            958
+          ]
+        ]
+      },
+      {
+        "note": "The boy's bent leg simply stops at the knee",
+        "at": [
+          [
+            489,
+            697,
+            524,
+            765
+          ]
+        ]
+      },
+      {
+        "note": "A pencil note and stains are damage or handling, not design",
+        "at": [
+          [
+            120,
+            236,
+            160,
+            265
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": {
+    "leaves_open": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Gives no faces, ground or place, so they could be any children. Says clearly that it is a first issue for boys and girls.",
+      "at": [
+        [
+          277,
+          470,
+          316,
+          533
+        ],
+        [
+          526,
+          893,
+          675,
+          930
+        ]
+      ]
+    },
+    "tension": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "A stern, heavy title against light skipping children. It helps: the magazine looks serious and fun.",
+      "at": [
+        [
+          132,
+          97,
+          698,
+          226
+        ],
+        [
+          177,
+          470,
+          655,
+          874
+        ]
+      ]
+    },
+    "who": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "A girl and a boy, skipping separately, side by side.",
+      "at": [
+        [
+          177,
+          470,
+          414,
+          831
+        ],
+        [
+          408,
+          453,
+          655,
+          874
+        ]
+      ]
+    },
+    "understanding": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The strip calls it a science and culture magazine for boys and girls, so the subject is learning, though the picture shows play.",
+      "at": [
+        [
+          105,
+          822,
+          497,
+          925
+        ]
+      ]
+    },
+    "time": {
+      "state": "answered",
+      "basis": "known",
+      "text": "The line at the top gives September of Showa 21, which is 1946. It looks earlier, and also quite modern."
+    },
+    "real": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Clearly printed cheaply and handled: pinholes, slipped inks, browned paper.",
+      "at": [
+        [
+          120,
+          236,
+          160,
+          265
+        ]
+      ]
+    },
+    "body": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Light, a small bounce, from the loops and the pointed feet."
+    },
+    "worn": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Faceless flat figures are everywhere in today's illustration. The paper-coloured shapes and rough ink keep this one apart."
+    },
+    "talking_to": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Children and their parents. Friendly, without talking down.",
+      "at": [
+        [
+          105,
+          822,
+          497,
+          925
+        ]
+      ]
+    },
+    "maker": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "A small publisher starting again just after the war, with few inks and poor paper."
+    },
+    "tradition": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Japanese modernist graphics close to European poster design: flat shapes, few inks, drawn titles."
+    },
+    "whole": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Yes. Four tones pass between title, figures and strip, so nothing is only decoration.",
+      "at": [
+        [
+          101,
+          39,
+          730,
+          959
+        ]
+      ]
+    },
+    "sound": {
+      "state": "not applicable",
+      "text": "A printed cover with no sound."
+    },
+    "over_time": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "The ropes would swing. Showing one up and one down already suggests a full turn."
+    },
+    "leads": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The title leads by weight and the figures by contrast. Dates and publisher are small and coloured.",
+      "at": [
+        [
+          132,
+          97,
+          698,
+          226
+        ],
+        [
+          177,
+          470,
+          655,
+          874
+        ]
+      ]
+    }
+  },
+  "owner": [],
+  "summary": {
+    "ai": "Two faceless children skip rope on a flat teal panel, under a very heavy black title. There are only three inks, and the bare paper acts as a fourth colour for the dress, hat and ropes. A thin square frame keeps it orderly, and one tilted strip breaks it. It feels light and hopeful on rough, cheap paper. It is the first issue of a science and culture magazine for children, dated September 1946.",
+    "owner": ""
+  }
+}

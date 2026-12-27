@@ -1,0 +1,83 @@
+{
+  "accents" : [
+    {
+      "at" : [
+        [
+          21,
+          332,
+          299,
+          600
+        ],
+        [
+          14,
+          0,
+          208,
+          188
+        ]
+      ],
+      "hex" : "#DF7F2B",
+      "percent" : 3.36
+    }
+  ],
+  "area" : [
+    {
+      "hex" : "#DAD2C2",
+      "percent" : 53.21
+    },
+    {
+      "hex" : "#D2B435",
+      "percent" : 10.97
+    },
+    {
+      "hex" : "#847C72",
+      "percent" : 7.11
+    },
+    {
+      "hex" : "#231D1B",
+      "percent" : 6.87
+    },
+    {
+      "hex" : "#C5322D",
+      "percent" : 5.84
+    },
+    {
+      "hex" : "#1C5E91",
+      "percent" : 2.67
+    }
+  ],
+  "edge_percent" : 8.73,
+  "file" : "bauhaus.jpg",
+  "ink_percent" : 44.71,
+  "median_ink_run_px" : 7,
+  "row_period" : null,
+  "settings" : {
+    "accent_min_chroma" : 38,
+    "accent_min_distance" : 18,
+    "accent_min_hue_degrees" : 15,
+    "accent_min_lightness" : 35,
+    "accent_min_share" : 0.00008,
+    "accent_min_solid_px" : 4,
+    "accent_most" : 12,
+    "accent_vivid_share" : 0.05,
+    "area_merge_distance" : 14,
+    "area_most" : 6,
+    "box_min_share" : 0.02,
+    "box_most" : 6,
+    "box_tile_px" : 12,
+    "colour_bits" : 5,
+    "core_min_strength" : 0.9,
+    "core_reach_px" : 2,
+    "edge_min_lightness" : 10,
+    "ink_min_distance" : 18,
+    "row_max_px" : 24,
+    "row_min_px" : 2,
+    "row_min_strength" : 0.35,
+    "row_smooth_px" : 8
+  },
+  "sha256" : "a85c6686c1d9eb71bd8dd745ce551bdf002203f8767fcf218cc0324fa5be0802",
+  "size" : [
+    425,
+    600
+  ],
+  "tool" : "pixels 2"
+}

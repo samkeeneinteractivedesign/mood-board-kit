@@ -1,0 +1,81 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><title>Tide Baths 1</title><style>html,body{margin:0;width:1200px;height:960px;overflow:hidden}svg{display:block}</style></head><body></body><script>
+let seed=7;const R=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const rect=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;
+const circ=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const path=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`;
+const line=(d,c,w,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" ${x}/>`;
+const txt=(s,x,y,z,c,o={})=>`<text x="${x}" y="${y}" font-size="${z}" fill="${c}" letter-spacing="${o.ls??z*.06}" text-anchor="${o.a||'start'}" font-weight="${o.w||500}" ${o.x||''}>${s}</text>`;
+// limb: hull of two circles
+const limb=(x1,y1,r1,x2,y2,r2,f)=>{const a=Math.atan2(y2-y1,x2-x1),d=Math.hypot(x2-x1,y2-y1),b=Math.acos((r1-r2)/d),p=(x,y,r,t)=>`${(x+r*Math.cos(t)).toFixed(1)} ${(y+r*Math.sin(t)).toFixed(1)}`;
+return path(`M${p(x1,y1,r1,a+b)}L${p(x2,y2,r2,a+b)}L${p(x2,y2,r2,a-b)}L${p(x1,y1,r1,a-b)}Z`,f)+circ(x1,y1,r1,f)+circ(x2,y2,r2,f)};
+const specks=(n,x,y,w,h,c)=>Array.from({length:n},()=>circ((x+R()*w).toFixed(1),(y+R()*h).toFixed(1),(.6+R()*.7).toFixed(2),c)).join('');
+const grain=s=>`<g filter="url(#g)">${s}</g>`;
+// cut letters, box 100 x 130, [width, path]
+const FAT={T:[100,'M0 0H100V42H73V130H27V42H0Z'],I:[46,'M0 0H46V130H0Z'],
+D:[100,'M0 0H46Q100 0 100 65Q100 130 46 130H0ZM45 32V98H54V32Z'],
+E:[90,'M0 0H90V37H46V46H90V84H46V93H90V130H0Z'],
+B:[98,'M0 0H60Q94 0 94 32Q94 56 78 63Q98 72 98 96Q98 130 62 130H0ZM44 34V43H60V34ZM44 86V95H62V86Z'],
+A:[106,'M30 0H76L106 130H60V101H47V130H0ZM49 44L46 72H61L58 44Z'],
+H:[102,'M0 0H46V46H56V0H102V130H56V84H46V130H0Z'],
+S:[94,'M40 0H94V36H44V45H58Q94 45 94 86Q94 130 54 130H0V94H50V85H36Q0 85 0 44Q0 0 40 0Z'],
+O:[110,'M55 0A55 65 0 0 1 55 130A55 65 0 0 1 55 0ZM50 32V98H60V32Z'],
+Y:[104,'M0 0H46L52 40L58 0H104L76 84V130H28V84Z']};
+const CUT={T:[100,'M0 0H100V34L70 42L78 130H22L30 42L0 34Z'],I:[50,'M4 0H46L50 130H0Z'],
+D:[100,'M0 0H34L100 58V72L34 130H0ZM40 46V84L58 65Z'],
+E:[88,'M0 0H88V32L40 43L88 52V80L40 90L88 100V130H0Z'],
+B:[96,'M0 0H60L94 30L74 62L96 94L62 130H0ZM40 28V46L58 37ZM40 82V104L60 93Z'],
+A:[110,'M38 0H72L110 130H66L55 96L44 130H0ZM55 38L47 70H63Z'],
+H:[100,'M0 0H42L37 47H63L58 0H100V130H58L63 83H37L42 130H0Z'],
+S:[92,'M34 0H92V30L42 42L92 70V96L58 130H0V100L50 88L0 60V34Z'],
+O:[108,'M34 0H74L108 40V90L74 130H34L0 90V40ZM54 36L42 65L54 94L66 65Z'],
+Y:[104,'M0 0H42L52 38L62 0H104L74 76V130H30V76Z'],
+K:[100,'M0 0H42V48L62 0H100L74 62L100 130H60L42 82V130H0Z']};
+const word=(s,x,y,h,set,f,gap=7,wide=1)=>{const k=h/130;let o='';for(const c of s){if(c==' '){x+=34*k*wide;continue}const[w,d]=set[c];o+=path(d,f,`fill-rule="evenodd" transform="translate(${x.toFixed(1)} ${y}) scale(${k*wide} ${k})"`);x+=w*k*wide+gap*k}word.end=x-gap*k;return o};
+// built letters: bars and 45 degree corners
+const bar=(c,x,y,w,h,s,f)=>{const a=s/2,b=w-a,t=a,e=h-a,m=h/2,k=Math.min(w,h)*.24,mid=w/2;const P={
+T:`M0 ${t}H${w}M${mid} ${t}V${h}`,I:`M${mid} 0V${h}`,D:`M${a} ${t}H${b-k}L${b} ${t+k}V${e-k}L${b-k} ${e}H${a}Z`,
+E:`M${w} ${t}H${a}V${e}H${w}M${a} ${m}H${w*.88}`,B:`M${a} ${t}H${b-k*.7}L${b} ${t+k*.7}V${e-k*.7}L${b-k*.7} ${e}H${a}ZM${a} ${m}H${b}`,
+A:`M${a} ${h}V${t+k}L${a+k} ${t}H${b-k}L${b} ${t+k}V${h}M${a} ${h*.62}H${b}`,H:`M${a} 0V${h}M${b} 0V${h}M${a} ${m}H${b}`,
+S:`M${w} ${t}H${a+k*.7}L${a} ${t+k*.7}V${m-k*.7}L${a+k*.7} ${m}H${b-k*.7}L${b} ${m+k*.7}V${e-k*.7}L${b-k*.7} ${e}H0`,
+O:`M${a+k} ${t}H${b-k}L${b} ${t+k}V${e-k}L${b-k} ${e}H${a+k}L${a} ${e-k}V${t+k}Z`,Y:`M${a} 0V${h*.3}L${mid} ${h*.3+mid-a}L${b} ${h*.3}V0M${mid} ${h*.3+mid-a}V${h}`,
+K:`M${a} 0V${h}M${b} 0V${m-(b-a)*.55+0}L${a+s*.6} ${m}L${b} ${m+(b-a)*.55}V${h}`};
+return `<path d="${P[c]}" fill="none" stroke="${f}" stroke-width="${s}" transform="translate(${x} ${y})"/>`};
+const draw=(sheet,paper,poster,app)=>{document.body.innerHTML=`<svg width="1200" height="960" viewBox="0 0 1200 960" font-family="Futura,'Avenir Next','Century Gothic',sans-serif"><defs>
+<filter id="g" filterUnits="userSpaceOnUse" x="-80" y="-20" width="720" height="960" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" values="1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1" result="m"/><feComposite in="SourceGraphic" in2="m" operator="arithmetic" k2="1" k3=".13" k4="-.065" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in"/></filter>
+<clipPath id="cp"><rect width="600" height="900"/></clipPath><clipPath id="ca"><rect width="390" height="844"/></clipPath></defs>
+<rect width="1200" height="960" fill="${sheet}"/>
+<g transform="translate(40 30)" clip-path="url(#cp)">${rect(0,0,600,900,paper)}${poster}</g>
+<g transform="translate(740 58)" clip-path="url(#ca)">${rect(0,0,390,844,paper)}${app}</g></svg>`};
+const P='#DCC1A4',K='#2B2B2A',T='#629589',Y='#E9A22C';
+const frog=()=>{const L=(...a)=>limb(...a,K);let s='';
+// hand: fingers with round pads
+const hand=(x,y,dir)=>[-62,-22,18,56].map(a=>{const t=(a+dir)*Math.PI/180,q=[x+44*Math.sin(t),y-44*Math.cos(t)];return L(x,y,9,q[0],q[1],5)+circ(q[0],q[1],9.5,K)}).join('');
+const foot=(x,y,dir,n)=>{const A=[-44,-15,15,44].map(a=>(a+dir)*Math.PI/180),q=A.map(t=>[x+n*Math.cos(t),y+n*Math.sin(t)]);let d=`M${x} ${y}L${q[0]}`;for(let i=1;i<4;i++){const m=(A[i]+A[i-1])/2;d+=`Q${x+n*.66*Math.cos(m)} ${y+n*.66*Math.sin(m)} ${q[i]}`}return path(d+'Z',K)+q.map(p=>circ(p[0],p[1],10,K)).join('')};
+// arms
+s+=L(215,285,25,128,262,17)+L(128,262,17,118,160,12)+hand(118,160,-8);
+s+=L(365,285,25,452,262,17)+L(452,262,17,462,160,12)+hand(462,160,8);
+// left leg tucked, right leg kicked out over the edge
+s+=L(250,436,34,122,424,27)+L(122,424,27,192,506,14)+L(192,506,14,146,540,10)+foot(146,540,172,82);
+s+=L(330,436,34,452,470,27)+L(452,470,27,436,596,14)+L(436,596,14,470,668,11)+foot(470,668,66,98);
+const body='M290 142C362 142 402 176 402 222C403 246 388 258 382 268C402 316 396 396 360 446C344 476 318 484 290 484C262 484 236 476 220 446C184 396 178 316 198 268C192 258 177 246 178 222C180 176 218 142 290 142Z';
+s+=line('M196 462L236 402M384 462L344 402',T,5);
+s+=path(body,K)+circ(214,170,27,K)+circ(366,170,27,K);
+s+=`<clipPath id="b"><path d="${body}"/></clipPath><g clip-path="url(#b)">${[292,336,380,424].map(y=>rect(170,y,240,22,P)).join('')}</g>`;
+s+=line('M226 262Q290 282 354 262',T,5);
+s+=circ(209,166,13,P)+circ(371,166,13,P)+circ(207,162,6,K)+circ(373,162,6,K);
+// cap, slipped 1.5px off its paper hole
+const cap='M238 176C236 98 344 98 342 176Q290 192 238 176Z';
+return s+path(cap,P)+path(cap,Y,'transform="translate(1.6 -1.2)"')+line('M290 110V188',K,5)};
+const tiles=(w,y,n,h)=>{const g=6,c=(w-(n-1)*g)/n;return Array.from({length:n},(_,i)=>rect(i*(c+g),y,c,h,K)).join('')};
+let p=grain(rect(0,0,600,640,T))+specks(11,0,130,600,490,P)+rect(0,634,600,26,P)+grain(tiles(600,640,20,20))+grain(frog());
+p+=grain(word('TIDE',32,692,84,FAT,K,8,1.02)+word('BATHS',32,784,84,FAT,K,8,1.02));
+p+=txt('Summer season',32,54,24,K)+txt('From 1 June',568,54,24,K,{a:'end'})+txt('6 am to 10 pm',568,86,24,K,{a:'end'});
+const k=.43,ey=304;
+let a=grain(rect(0,0,390,ey,T))+specks(5,0,60,390,230,P)+rect(0,ey-4,390,18,P)+grain(tiles(390,ey,13,14))+`<g transform="translate(132 ${ey-640*k}) scale(${k})">${frog().replace(/id="b"/,'id="b2"').replace(/#b\)/,'#b2)')}</g>`;
+a+=txt('Tide Baths',24,48,20,K)+grain(word('TODAY',24,344,58,FAT,K,8,.98));
+[['6:30','Lane 2','8 places left'],['9:00','Lane 4','3 places left'],['12:30','Lane 1','11 places left'],['18:00','Lane 5','6 places left']].forEach(([t,l,n],i)=>{const y=430+i*76,on=i==1,c=on?P:K;
+if(on)a+=grain(rect(0,y,390,76,K));
+a+=txt(t,24,y+47,26,c,{ls:1})+txt(l,136,y+46,17,c,{ls:.6})+txt(n,366,y+46,17,c,{a:'end',ls:.6})});
+a+=grain(rect(24,760,342,60,K))+txt('Book',195,797,20,P,{a:'middle',ls:2});
+draw('#B8A084',P,p,a);
+</script></html>

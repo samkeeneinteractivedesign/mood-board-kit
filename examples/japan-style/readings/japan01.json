@@ -1,0 +1,431 @@
+{
+  "image": "../assets/japan01.jpg",
+  "made": {
+    "by": "claude-opus-5-6",
+    "on": "2026-12-27"
+  },
+  "measured": "../measured/japan01.json",
+  "look": "A modern book cover about Japanese shop signs, built around a printed drawing of a red, white and blue striped stall with a tall pointed roof. The stall comes first, because it is the only busy thing on a flat blue ground. Then the big white characters running down both sides, which slide off the blue panel onto the grey margin and nearly disappear there. The odd thing is that the stall's stage, the obvious place for a picture, is left blank white.",
+  "seen": {
+    "colour": [
+      {
+        "note": "Flat navy blue #054B8B is the ground, about 37% of the picture",
+        "at": [
+          [
+            25,
+            36,
+            439,
+            640
+          ]
+        ]
+      },
+      {
+        "note": "Red #E40C12 is only about 6% but is what you see first: roof stripes, curtains, base",
+        "at": [
+          [
+            50,
+            120,
+            425,
+            585
+          ]
+        ]
+      },
+      {
+        "note": "Pale grey #CACACA margin on three sides makes the blue a panel, not a page",
+        "at": [
+          [
+            0,
+            0,
+            464,
+            36
+          ]
+        ]
+      },
+      {
+        "note": "Pinks and light blues are not extra inks: they are red and blue sprayed as dots on white",
+        "at": [
+          [
+            45,
+            345,
+            130,
+            515
+          ]
+        ]
+      }
+    ],
+    "layout": [
+      {
+        "note": "The stall is symmetrical and fills the lower two thirds, its flag almost at the top edge",
+        "at": [
+          [
+            50,
+            36,
+            425,
+            585
+          ]
+        ]
+      },
+      {
+        "note": "Title type is set in vertical columns in both top corners, reading right to left, and shares the space with the roof's slope",
+        "at": [
+          [
+            25,
+            14,
+            182,
+            300
+          ],
+          [
+            405,
+            14,
+            464,
+            390
+          ]
+        ]
+      },
+      {
+        "note": "The panel has square top corners and a wide curved bottom",
+        "at": [
+          [
+            25,
+            560,
+            439,
+            642
+          ]
+        ]
+      },
+      {
+        "note": "The stage is an empty white rectangle, the calmest place in the picture",
+        "at": [
+          [
+            130,
+            400,
+            335,
+            515
+          ]
+        ]
+      }
+    ],
+    "line": [
+      {
+        "note": "Thin blue outlines of about 1 px hold the stall, with heavier red strokes inside them",
+        "at": [
+          [
+            130,
+            268,
+            345,
+            335
+          ]
+        ]
+      },
+      {
+        "note": "Stripes change width: thin at the roof tip, thicker lower down, then thin again",
+        "at": [
+          [
+            135,
+            150,
+            320,
+            290
+          ]
+        ]
+      },
+      {
+        "note": "Curtain stripes fan out from the bottom corners of the stage",
+        "at": [
+          [
+            92,
+            375,
+            170,
+            512
+          ],
+          [
+            300,
+            375,
+            365,
+            512
+          ]
+        ]
+      }
+    ],
+    "type": [
+      {
+        "note": "Even-weight sans characters in white, very large, stacked vertically",
+        "at": [
+          [
+            125,
+            14,
+            182,
+            130
+          ],
+          [
+            405,
+            14,
+            464,
+            390
+          ]
+        ]
+      },
+      {
+        "note": "'1920-30s' is turned on its side to run down the column",
+        "at": [
+          [
+            22,
+            14,
+            57,
+            300
+          ]
+        ]
+      },
+      {
+        "note": "Small red Japanese text runs down the grey margin; small white English runs down beside the title",
+        "at": [
+          [
+            5,
+            14,
+            20,
+            350
+          ],
+          [
+            372,
+            14,
+            398,
+            236
+          ]
+        ]
+      },
+      {
+        "note": "FUKU on the sign is a fat-and-thin display face drawn as outlines, bulging to fill the arch",
+        "at": [
+          [
+            165,
+            270,
+            300,
+            328
+          ]
+        ]
+      }
+    ],
+    "texture": [
+      {
+        "note": "Sprayed dots make the tints, thicker at the edge of the sign and fading inward",
+        "at": [
+          [
+            130,
+            268,
+            345,
+            335
+          ]
+        ]
+      },
+      {
+        "note": "The dots are irregular, like spatter, not a regular halftone",
+        "at": [
+          [
+            45,
+            345,
+            95,
+            515
+          ]
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "note": "White title type runs over the edge of the blue panel onto the grey, where it is hard to read",
+        "at": [
+          [
+            22,
+            14,
+            182,
+            40
+          ],
+          [
+            437,
+            14,
+            464,
+            390
+          ]
+        ]
+      },
+      {
+        "note": "Dark edges sit beside the red on the lanterns and curtains, as if red overprints blue there",
+        "at": [
+          [
+            112,
+            378,
+            352,
+            405
+          ]
+        ]
+      }
+    ],
+    "oddities": [
+      {
+        "note": "Dark and red edges don't line up exactly on the lanterns: slight misregistration",
+        "at": [
+          [
+            112,
+            378,
+            352,
+            405
+          ]
+        ]
+      },
+      {
+        "note": "The patchwork wall is made of rectangles that never repeat, inside a strictly symmetrical building",
+        "at": [
+          [
+            35,
+            345,
+            130,
+            515
+          ],
+          [
+            335,
+            345,
+            425,
+            515
+          ]
+        ]
+      },
+      {
+        "note": "The right-hand title is cropped by the edge of the page",
+        "at": [
+          [
+            437,
+            14,
+            464,
+            390
+          ]
+        ]
+      }
+    ]
+  },
+  "questions": {
+    "leaves_open": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Leaves the stage blank, so what is being sold or shown is up to you. Says its subject and dates outright in the title.",
+      "at": [
+        [
+          130,
+          400,
+          335,
+          515
+        ]
+      ]
+    },
+    "tension": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "A strictly symmetrical building against type that ignores the panel's edges. It helps: the type stops the stall from feeling like a toy.",
+      "at": [
+        [
+          405,
+          14,
+          464,
+          390
+        ]
+      ]
+    },
+    "who": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Nobody. A shop front with its curtains open, waiting for someone.",
+      "at": [
+        [
+          90,
+          370,
+          368,
+          515
+        ]
+      ]
+    },
+    "understanding": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "The book looks back at the signs and tries to catalogue them, but the cover itself celebrates more than it explains."
+    },
+    "time": {
+      "state": "answered",
+      "basis": "known",
+      "text": "Two times at once: the title gives the 1920s and 30s for the stall, and the thin even type is recent book design."
+    },
+    "real": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "The stall feels handmade, from its spatter and slipped inks. The type around it is clean and digital.",
+      "at": [
+        [
+          130,
+          268,
+          345,
+          335
+        ]
+      ]
+    },
+    "body": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Lifts you upward, to the flag, like walking up to a fairground."
+    },
+    "worn": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Circus stripes in red, white and blue are common. The empty stage and type running off the panel are not."
+    },
+    "talking_to": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "Designers and people who collect old graphics. Cheerful, and a little scholarly."
+    },
+    "maker": {
+      "state": "answered",
+      "basis": "guessed",
+      "text": "A present-day book designer framing an older commercial artist's drawing, to sell a reference book."
+    },
+    "tradition": {
+      "state": "answered",
+      "basis": "known",
+      "text": "Showa-era commercial design, by its own title, with patchwork rectangles close to De Stijl and Art Deco."
+    },
+    "whole": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Works together through three inks. The grey margin and white type are what tie the old drawing to the new cover.",
+      "at": [
+        [
+          0,
+          0,
+          464,
+          661
+        ]
+      ]
+    },
+    "sound": {
+      "state": "not applicable",
+      "text": "A printed cover with no sound."
+    },
+    "over_time": {
+      "state": "not applicable",
+      "text": "A single printed image."
+    },
+    "leads": {
+      "state": "answered",
+      "basis": "seen",
+      "text": "Red leads. The small text is held back in thin columns at the edges.",
+      "at": [
+        [
+          50,
+          120,
+          425,
+          585
+        ]
+      ]
+    }
+  },
+  "owner": [],
+  "summary": {
+    "ai": "A book cover built on three inks: navy, red and the white of the paper. A symmetrical striped stall stands on a flat blue panel, its tints made from sprayed dots of the same red and blue. Large white characters run down both sides and slide off the panel. It feels cheerful and orderly, with small slips that show a hand and a press. The drawing belongs to Japanese shop design of the 1920s and 30s, framed by a modern book designer.",
+    "owner": ""
+  }
+}

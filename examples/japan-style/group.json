@@ -1,0 +1,131 @@
+{
+  "name": "Japan Style",
+  "step": 10,
+  "picked": [
+    {
+      "image": "assets/japan01.jpg",
+      "source": null
+    },
+    {
+      "image": "assets/japan03.jpg",
+      "source": null
+    },
+    {
+      "image": "assets/japan02.jpg",
+      "source": null
+    },
+    {
+      "image": "assets/japan04.jpg",
+      "source": null
+    },
+    {
+      "image": "assets/japan05.webp",
+      "source": null
+    },
+    {
+      "image": "assets/japan07.jpg",
+      "source": null
+    },
+    {
+      "image": "assets/japan06.jpg",
+      "source": null
+    },
+    {
+      "image": "assets/japan08.jpg",
+      "source": null
+    },
+    {
+      "image": "assets/swiss.jpg",
+      "source": null
+    }
+  ],
+  "why": {
+    "drew_you_in": "minimal, printed, beautifal graphic design",
+    "must_survive": "strong shapes, small amounts of color, strong grid systems and broken grids",
+    "by_accident": "hand drawn"
+  },
+  "turned_down": [
+    {
+      "image": "assets/bauhaus.jpg",
+      "source": null,
+      "reason": "it is German bauhaus not Janpanese"
+    }
+  ],
+  "suggested": [
+    {
+      "image": "assets/japan08.jpg",
+      "kind": "remove",
+      "why": "Twenty different designs in one shop photo. Together they are loud, and you said small amounts of colour must survive. It also repeats the elephant and the pen."
+    },
+    {
+      "image": "assets/japan02.jpg",
+      "kind": "remove",
+      "why": "A hand-drawn plant pattern with no type and no grid. You called hand drawn an accident. It does share the cream paper and the one heavy blue."
+    },
+    {
+      "image": "assets/swiss.jpg",
+      "kind": "add",
+      "why": "Not Japanese, but it is a strong grid being broken, with three or four flat inks on a pale ground."
+    },
+    {
+      "image": "assets/bauhaus.jpg",
+      "kind": "add",
+      "why": "Few flat colours on cream and a whole grid tipped on its side. It may feel too clean and digital beside the printed ones."
+    }
+  ],
+  "answered": {
+    "assets/japan08.jpg": "in",
+    "assets/japan02.jpg": "in",
+    "assets/swiss.jpg": "in",
+    "assets/bauhaus.jpg": "out"
+  },
+  "designs": [
+    "groups/japan-style/1.png",
+    "groups/japan-style/2.png",
+    "groups/japan-style/3.png",
+    "groups/japan-style/4.png"
+  ],
+  "preferred_design": {
+    "pick": "groups/japan-style/4.png",
+    "why": "The frog is great, the only thing I don't like is the theme of the text in most of the posters, it's too focused on something that is lame (tide baths, summer season) and not in an ironic way, mundane is fine, but it's like a 3 year olds birthday party in text and the graphics are this amazing 20 century master pieces. Let's keep the copy in japanese writing if we can't make it aligned with the period or the original posters - as in keep it arty or hide it behind a different language"
+  },
+  "table": {
+    "assets/japan01.jpg": [
+      16,
+      16
+    ],
+    "assets/japan03.jpg": [
+      262,
+      16
+    ],
+    "assets/japan02.jpg": [
+      508,
+      16
+    ],
+    "assets/japan04.jpg": [
+      16,
+      202
+    ],
+    "assets/japan05.webp": [
+      262,
+      202
+    ],
+    "assets/japan07.jpg": [
+      508,
+      202
+    ],
+    "assets/japan06.jpg": [
+      16,
+      388
+    ],
+    "assets/japan08.jpg": [
+      262,
+      388
+    ]
+  },
+  "described": {},
+  "summary": {
+    "ai": "Nine printed images, eight of them Japanese: magazine covers, a sheet music cover, shop signs, adverts, one pattern print and a pair of Swiss concert posters. Most are built from a few flat inks on cream or strongly coloured ground, with bare paper used as one of the colours. One large shape usually does the work: a red block, a near-semicircle of an elephant, a teal panel, a face split down the middle. Edges come from one flat shape meeting another, not from outlines. Titles are drawn as heavy shapes, small text runs in thin vertical columns, and a frame or grid is set up and then broken by one thing: a red line through a figure, a tilted strip, type sliding off its panel.\n\nThey feel confident, witty and calm, with one odd idea in each. Rough ink, slipped colours and speckle keep the strict shapes from feeling cold.\n\nBy their own text or by their look, six belong to Japanese commercial design of roughly the 1920s to 1940s, when European modernism met vertical text and brush drawing. Two of those are framed by recent book or postcard design. Three images differ: swiss is a pair of posters from Zurich, 1959, with no figures and hardly any texture, japan02 is a hand-drawn plant pattern with no type and is probably older, and japan08 is a recent photo of twenty cards, loud as a whole, with the elephant and pen from this group inside it.",
+    "owner": ""
+  }
+}
