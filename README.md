@@ -16,6 +16,10 @@ It's an experiment, shared as an example of what's possible. Take it apart and c
 
 *Claude designs something new in the style, and you choose what to keep.*
 
+![A drone synth screen in two states: a black cicada on an orange panel with its wings folded, then with one wing swung out past the panel's edge](examples/japan-style/tests/designs/4.png)
+
+*The same style as an audio app. Pulling the cicada's wing opens the sound. It's a picture, not a working app. The words are Bashō's: "stillness / sinking into the rocks / the cicada's voice". No Japanese speaker has checked them yet.*
+
 The board here is filled with designs made in the style, and close-ups of them, because the pictures it was learned from are other people's work. See [the example](examples/japan-style/README.md) for how it was made.
 
 ## What you need

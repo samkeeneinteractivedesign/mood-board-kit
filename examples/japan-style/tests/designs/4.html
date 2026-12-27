@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><title>蝉の声</title><style>html,body{margin:0;width:2400px;height:1920px;overflow:hidden}svg{display:block}</style></head><body></body><script>
+// An audio app in the cut-shapes family, japan07's colours. Left: silent, wings folded. Right: sounding, a wing swung over the edge.
+const P='#F2E4D2',K='#1C1912',O='#EA6229',G='#3BAB64';
+let seed=11;const R=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const rect=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;
+const circ=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`;
+const path=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`;
+const line=(d,c,w)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}"/>`;
+const txt=(s,x,y,z,c,a='start',ls=1)=>`<text x="${x}" y="${y}" font-size="${z}" fill="${c}" letter-spacing="${ls}" text-anchor="${a}" font-weight="600">${s}</text>`;
+const down=(s,x,y,z,c)=>[...s].map((ch,i)=>txt(ch,x,y+i*z*1.18,z,c,'middle',0)).join('');
+const grain=s=>`<g filter="url(#g)">${s}</g>`;
+const specks=(n,x,y,w,h,c)=>Array.from({length:n},()=>circ((x+R()*w).toFixed(1),(y+R()*h).toFixed(1),(.6+R()*.6).toFixed(2),c)).join('');
+// drawn letters, box 130 x 130
+const JA={
+'蝉':['M0 24H54V68H0ZM14 38V54H20V38ZM34 38V54H40V38Z','M20 8H34V104H20Z','M0 98L54 92V110L0 116Z','M40 78H53L62 122H47Z',
+ 'M66 0H80L86 20H72ZM92 0H105V20H92ZM118 0H131L125 20H111Z','M66 26H130V80H66ZM80 38V47H90V38ZM106 38V47H116V38ZM80 59V68H90V59ZM106 59V68H116V59Z','M60 88H134V105H60Z','M89 70H107V130H89Z'],
+'の':['M65 2A64 63 0 0 1 65 128L58 128Q100 104 97 64Q95 34 76 27Q74 92 38 122A64 63 0 0 1 65 2ZM55 29Q32 42 33 68Q34 84 42 88Q55 66 55 29Z'],
+'声':['M2 12H128V32H2Z','M52 0H78V60H52Z','M18 42H112V60H18Z','M16 70H122V110H16ZM42 84V96H56V84ZM76 84V96H96V84Z','M16 100H42Q40 120 26 130H0Q14 118 16 100Z']};
+const ja=(s,x,y,h,f)=>[...s].map((c,i)=>`<g transform="translate(${x+i*h*1.12} ${y}) scale(${h/130})">${JA[c].map(d=>path(d,f,'fill-rule="evenodd"')).join('')}</g>`).join('');
+// wing: hangs down from its hinge at 0 0. Veins are real gaps, so whatever is behind shows through
+const WING='M-12 -4C14 -20 44 14 56 66C72 138 62 216 34 252C24 264 8 256 -2 236C-22 190 -28 60 -12 -4Z';
+const VEINS=['M2 6C34 44 48 130 34 262','M0 10C14 70 18 150 8 254','M29 66L62 84','M41 128L70 142','M39 186L66 200','M12 74L29 66','M16 142L42 130','M13 204L40 190','M-24 108L15 118','M-20 174L15 180'];
+const wing=(x,y,a,flip)=>`<g transform="translate(${x} ${y}) scale(${flip?-.94:.94} .94) rotate(${-a})">${a<10?path(WING,O,`stroke="${O}" stroke-width="9"`):''}<g mask="url(#v)">${path(WING,K)}</g></g>`;
+const cicada=(cx,open,on)=>{const m=(d,f)=>path(d,f,`transform="translate(${cx} 0)"`),both=(d,w)=>[1,-1].map(s=>`<path d="${d}" transform="translate(${cx} 0) scale(${s} 1)" fill="none" stroke="${K}" stroke-width="${w}" stroke-linejoin="miter"/>`).join('');
+let s=both('M40 150L88 126L82 74',9)+both('M44 178L108 172L122 128',8);
+const ab='M-42 214H42C44 280 26 336 0 372C-26 336 -44 280 -42 214Z';
+s+=m(ab,K)+`<clipPath id="ab${cx}${open}"><path d="${ab}" transform="translate(${cx} 0)"/></clipPath><g clip-path="url(#ab${cx}${open})">${[232,256,280,304,328].map(y=>rect(cx-60,y,120,11,P)).join('')}</g>`;
+s+=wing(cx-34,190,5,true)+wing(cx+34,190,open,false);
+const halo=d=>path(d,K,`stroke="${O}" stroke-width="10" paint-order="stroke" transform="translate(${cx} 0)"`);
+s+=halo('M-54 134H54C64 160 60 196 40 220C24 236 -24 236 -40 220C-60 196 -64 160 -54 134Z');
+s+=halo('M-44 92C-24 78 24 78 44 92L58 128H-58Z');
+s+=line(`M${cx-34} 150Q${cx-10} 168 ${cx-18} 206M${cx+34} 150Q${cx+10} 168 ${cx+18} 206`,O,5);
+for(const d of[-1,1])s+=circ(cx+d*54,104,17,O)+circ(cx+d*54,104,14,K)+circ(cx+d*54,104,8,on?G:P);
+return s+line(`M${cx-15} 128V108M${cx} 128V102M${cx+15} 128V108`,O,4)};
+const phone=(on)=>{const cx=135,W=272,H=486;
+let s=grain(rect(0,0,W,H,O))+specks(6,10,10,250,460,P);
+// scale the wing tip travels over
+for(let i=0;i<=6;i++){const t=(24+i*3.8)*Math.PI/180,x=169,y=190,a=268,b=i%3?277:284;s+=line(`M${x+a*Math.sin(t)} ${y+a*Math.cos(t)}L${x+b*Math.sin(t)} ${y+b*Math.cos(t)}`,K,2)}
+s+=grain(cicada(cx,on?39:5,on));
+s+=down('閑さや',364,42,20,K)+down('岩にしみ入る',334,42,20,K);
+s+=grain(ja('蝉の声',24,512,68,K));
+[['高さ',.46,'イ'],['響き',.7,'七割'],['揺れ',.2,'二割']].forEach(([l,v,n],i)=>{const y=628+i*46,x=84,w=196;
+s+=txt(l,24,y+6,17,K)+rect(x,y-1,w,2,K)+grain(rect(x,y-9,w*v,18,i==0?K:K))+txt(n,366,y+9,26,K,'end',0)});
+s+=grain(rect(24,760,222,60,K))+txt(on?'止める':'鳴らす',137,798,23,P,'middle',6)+grain(rect(252,760,114,60,O))+txt('録音',311,798,23,K,'middle',6);
+return s};
+document.body.innerHTML=`<svg width="2400" height="1920" viewBox="0 0 1200 960" font-family="'Hiragino Mincho ProN',serif"><defs>
+<filter id="g" filterUnits="userSpaceOnUse" x="-20" y="-20" width="440" height="900" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="4" result="n"/><feColorMatrix in="n" values="1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 0 1" result="m"/><feComposite in="SourceGraphic" in2="m" operator="arithmetic" k2="1" k3=".13" k4="-.065" result="c"/><feComposite in="c" in2="SourceAlpha" operator="in"/></filter>
+<mask id="v" maskUnits="userSpaceOnUse" x="-60" y="-40" width="180" height="330"><rect x="-60" y="-40" width="180" height="330" fill="#fff"/>${VEINS.map(d=>line(d,'#000',4.6)).join('')}</mask>
+<clipPath id="ca"><rect width="390" height="844"/></clipPath></defs>
+${rect(0,0,1200,960,'#CDBBA3')}
+${[0,1].map(i=>`<g transform="translate(${i?665:145} 58)" clip-path="url(#ca)">${rect(0,0,390,844,P)}${phone(i)}</g>`).join('')}</svg>`;
+</script></html>
