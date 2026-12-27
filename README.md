@@ -4,6 +4,16 @@ Put images you're drawn to in a folder, sort them on a board, pick the ones that
 
 It's an experiment, shared as an example of what's possible. Take it apart and change it.
 
+![The board with a style group called Japan Style open: posters of a frog, a sign and a diver, with the picked images in a tray along the bottom](docs/board.png)
+
+*Pick the pictures that belong together.*
+
+![Four designs side by side under the question "Which would you keep?", with the fourth one picked](docs/designs.png)
+
+*Claude designs something new in the style, and you choose what to keep.*
+
+The board here is filled with designs made in the style, because the pictures it was learned from are other people's work. See [the example](examples/japan-style/README.md) for how it was made.
+
 ## What you need
 
 - A Mac, with Python 3 and Swift. If you don't have them, run `xcode-select --install`.
