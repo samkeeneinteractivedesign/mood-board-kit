@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mood board</title>
+<style>
+  :root {
+    --paper: #ECE9E1;
+    --ink: #0B0B0B;
+    --mute: #6B6862;
+    --line: #CFCBC0;
+    --accent: #7F9BB3;
+    --card: #F7F5EF;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 15px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  header {
+    padding: 28px 32px 16px;
+    border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; background: var(--paper); z-index: 2;
+  }
+  h1 { font-size: 20px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--mute); font-size: 13px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; align-items: center; }
+  input[type=search] {
+    font: inherit; padding: 6px 10px; border: 1px solid var(--line);
+    background: var(--card); min-width: 220px; border-radius: 2px;
+  }
+  .chip {
+    font: inherit; font-size: 12px; padding: 4px 10px; border: 1px solid var(--ink);
+    background: transparent; color: var(--ink); border-radius: 999px; cursor: pointer;
+  }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  button.action {
+    font: inherit; font-size: 13px; padding: 6px 12px; border: 1px solid var(--ink);
+    background: var(--ink); color: var(--paper); cursor: pointer; border-radius: 2px;
+  }
+  button.ghost { background: transparent; color: var(--ink); }
+  main { padding: 24px 32px 64px; }
+  .grid {
+    display: grid; gap: 18px;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 2px;
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  .card img { width: 100%; display: block; background: var(--ink); }
+  .card .lead { max-height: 440px; object-fit: contain; background: var(--card); }
+  .card.off { opacity: .55; }
+  .keep { display: flex; gap: 6px; align-items: center; font-size: 12px; color: var(--mute); cursor: pointer; }
+  .keep input { margin: 0; width: 16px; height: 16px; accent-color: var(--ink); }
+  .warn { color: #9C5B3A; font-size: 13px; margin-top: 8px; }
+  .card .body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 10px; }
+  .card h2 { font-size: 16px; margin: 0; }
+  .meta { color: var(--mute); font-size: 12px; }
+  .meta a { color: inherit; }
+  .takeaway { font-style: italic; margin: 0; }
+  .axes { display: grid; grid-template-columns: 96px 1fr; gap: 4px 10px; font-size: 13px; }
+  .axes dt { color: var(--mute); text-transform: lowercase; }
+  .axes dd { margin: 0; }
+  .swatches { display: flex; gap: 4px; }
+  .swatches span { width: 22px; height: 22px; border: 1px solid var(--line); }
+  .empty { color: var(--mute); padding: 40px 0; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 7px; margin: 1px 3px 1px 0; border: 1px solid var(--line); border-radius: 999px; }
+</style>
+<link rel="stylesheet" href="groups.css">
+</head>
+<body>
+
+<header>
+  <h1>Mood board</h1>
+  <div class="sub">Put pictures in the <b>images</b> folder, then press Scan new. <span id="scanned" role="status"></span></div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search tags, titles, takeaways">
+    <span id="axisChips"></span>
+    <span style="flex:1"></span>
+    <label class="keep"><input type="checkbox" id="showOff"> <span id="showOffText">Show removed</span></label>
+    <button class="action" id="scanBtn" disabled>Scan new</button>
+    <button class="action" id="pickBtn" disabled>Pick a style group</button>
+    <button class="action ghost" id="exportBtn">Export JSON</button>
+  </div>
+  <div class="warn" id="warn" hidden></div>
+</header>
+
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>Nothing to show yet. Put pictures in the images folder and press Scan new.</div>
+</main>
+
+<script>
+// Everything on the board comes from tools/board.py, which open-board.command starts.
+let AXES = [];        // the tag headings, from settings.md
+let entries = [];     // the images on the board, newest first
+let removed = [];     // the ones taken off it
+let activeAxis = null;
+let canSave = false;
+
+const $ = sel => document.querySelector(sel);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function matches(e, q) {
+  if (activeAxis && !(e.tags?.[activeAxis]?.length)) return false;
+  if (!q) return true;
+  const hay = [e.title, e.file, e.author, e.takeaway, e.notes, ...AXES.flatMap(a => e.tags?.[a] || [])].join(" ").toLowerCase();
+  return q.split(/\s+/).every(w => hay.includes(w));
+}
+
+function card(e) {
+  const off = removed.includes(e), src = (off ? "removed/" : "") + e.image;
+  const axes = AXES.map(a => {
+    const t = e.tags?.[a] || [];
+    return t.length ? `<dt>${esc(a)}</dt><dd>${t.map(x => `<span class="tag">${esc(x)}</span>`).join("")}</dd>` : "";
+  }).join("");
+  const sw = (e.palette || []).map(c => `<span title="${esc(c)}" style="background:${esc(c)}"></span>`).join("");
+  const link = /^https?:/.test(e.source || "") ? `<a href="${esc(e.source)}" target="_blank" rel="noopener">source</a>` : "";
+  return `<article class="card ${off ? "off nopick" : ""}" data-id="${esc(e.id)}">
+    <button class="leadbtn" data-pic="${esc(e.image)}" disabled><img class="lead" src="${esc(src)}" alt="${esc(e.title)}" loading="lazy"></button>
+    <div class="body">
+      <label class="keep"><input type="checkbox" data-post ${off ? "" : "checked"} ${canSave ? "" : "disabled"}> Keep on board</label>
+      <div class="pickacts"><button data-closer>Look closer</button></div>
+      <h2>${esc(e.title)}</h2>
+      <div class="meta">${[e.author && esc(e.author), e.date && "added " + esc(e.date), link].filter(Boolean).join(" · ")}</div>
+      ${e.takeaway ? `<p class="takeaway">${esc(e.takeaway)}</p>` : ""}
+      ${sw ? `<div class="swatches">${sw}</div>` : ""}
+      ${axes ? `<dl class="axes">${axes}</dl>` : ""}
+      ${e.notes ? `<div class="meta">${esc(e.notes)}</div>` : ""}
+    </div>
+  </article>`;
+}
+
+function render() {
+  const q = $("#q").value.trim().toLowerCase();
+  const all = $("#showOff").checked;
+  const shown = [...entries, ...(all ? removed : [])].filter(e => matches(e, q));
+  $("#showOffText").textContent = `Show removed (${removed.length})`;
+  $("#grid").innerHTML = shown.map(card).join("");
+  $("#empty").hidden = shown.length > 0;
+  if (entries.length) $("#empty").textContent = "Nothing matches. Clear the search or the filter.";
+  Groups.marks();
+}
+
+function renderChips() {
+  $("#axisChips").innerHTML = AXES.filter(a => entries.some(e => e.tags?.[a]?.length)).map(a =>
+    `<button class="chip" data-axis="${a}" aria-pressed="${activeAxis === a}">${a}</button>`
+  ).join("") + (activeAxis ? ` <button class="chip" data-axis="">clear</button>` : "");
+}
+
+$("#axisChips").addEventListener("click", ev => {
+  const b = ev.target.closest("button[data-axis]");
+  if (!b) return;
+  activeAxis = b.dataset.axis || null;
+  renderChips(); render();
+});
+$("#q").addEventListener("input", render);
+// ---- the board's data, and taking an image off it or putting it back
+const find = id => entries.find(e => e.id === id) || removed.find(e => e.id === id);
+async function post(path, data) {
+  const r = await fetch(path, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+  const d = await r.json(); if (!r.ok) throw new Error(d.error);
+  return d;
+}
+function warn(text) { $("#warn").textContent = text; $("#warn").hidden = !text; }
+async function load() {
+  const r = await fetch("/api/board"), d = await r.json(); if (!r.ok) throw new Error(d.error);
+  AXES = d.headings; entries = d.posts; removed = d.removed; canSave = true;
+  $("#scanBtn").disabled = false; renderChips(); render();
+}
+$("#grid").addEventListener("change", async ev => {
+  const box = ev.target, el = box.closest(".card");
+  if (!el || box.type !== "checkbox") return;
+  box.disabled = true;
+  try { await post("/api/post", { id: el.dataset.id, on: box.checked }); await load(); warn(""); }
+  catch (x) { warn("Not saved: " + x.message); render(); }
+});
+$("#showOff").addEventListener("change", render);
+
+// ---- scan the images folder for file names the board has not seen
+$("#scanBtn").addEventListener("click", async () => {
+  const b = $("#scanBtn"), say = $("#scanned"); b.disabled = true; b.textContent = "Scanning…"; say.textContent = "";
+  try {
+    const { added, skipped } = await post("/api/scan", {}); await load(); warn("");
+    say.textContent = (added.length ? `Added ${added.length} new image${added.length === 1 ? "" : "s"}.` : "Nothing new in the images folder.")
+      + [...new Set(skipped.map(x => x.why))].map(why => ` Skipped, ${why}: ${skipped.filter(x => x.why === why).map(x => x.file).join(", ")}.`).join("");
+  } catch (x) { warn("Scan failed: " + x.message); }
+  b.textContent = "Scan new"; b.disabled = false;
+});
+
+async function connect() {
+  try { await load(); } catch (x) {
+    warn(location.protocol === "file:" ? "Open the board by double-clicking open-board.command." : "The board could not be read: " + x.message);
+    $("#empty").hidden = false; return;
+  }
+  await Groups.load().catch(x => warn("Could not read the style groups: " + x.message));
+  render();
+}
+
+// ---- export
+$("#exportBtn").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(entries, null, 2)], { type: "application/json" });
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "moodboard-entries.json" });
+  a.click();
+});
+
+</script>
+<script src="groups.js"></script>
+<script>connect();</script>
+</body>
+</html>

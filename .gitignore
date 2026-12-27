@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+.board.lock
+
+# Your images and everything made from them stay on your computer, because they are often other people's work.
+# Delete these lines if you want them in git.
+images/*
+!images/README.md
+mood-board/board.json
+mood-board/assets/
+mood-board/removed/
+mood-board/groups/
+mood-board/readings/
+mood-board/measured/
+styles/*
+!styles/README.md
