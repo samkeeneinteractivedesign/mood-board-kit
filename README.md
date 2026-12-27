@@ -44,7 +44,7 @@ Then ask for something new in that style:
 
 > Design a poster in the style in styles/NAME. Start at its START.md.
 
-To come back to a group later, press **View or pick a style group**.
+To come back to a group later, press **View or pick a style group**. To add or take out images then, press **Change pictures** first.
 
 ## Good to know
 
@@ -62,3 +62,7 @@ To come back to a group later, press **View or pick a style group**.
 | `mood-board/settings.md` | Your tag headings, rules and questions |
 | `.claude/skills/read-images/` | How Claude reads an image, and the questions it asks |
 | `GLOSSARY.md` | What the words mean |
+
+## Licence
+
+MIT. See [LICENSE](LICENSE). It covers the kit, not the pictures you put in it.

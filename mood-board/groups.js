@@ -8,6 +8,7 @@ const Groups = (() => {
   let readings = {}, asked = {};    // what the AI saw in each image, and the questions it answered
   const edited = new Set();         // images whose summary was changed here and is not saved yet
   let all = [], now = null, picking = false, naming = false, folded = false, screen = null, asking = null, shown = 0;
+  let editing = false;              // a group that is done being picked changes only after Change pictures
   let gone = null;                  // the images last taken out, and where they were, for Put back
 
   const el = (tag, cls) => { const x = document.createElement(tag); x.className = cls; document.body.append(x); return x; };
@@ -20,6 +21,7 @@ const Groups = (() => {
   const title = image => owner(image)?.title || image;
   const img = (image, extra = "") => `<img src="${esc(url(image))}" alt="${esc(title(image))}" ${extra}>`;
   const has = image => now?.picked.some(x => x.image === image);
+  const canPick = () => !now || now.step < 1 || editing;
   const waiting = () => now.suggested.filter(x => !now.answered[x.image]);
   const video = image => image.match(/^assets\/(.+)-f\d+\.\w+$/)?.[1];   // every frame of one video shares this name
   const videos = () => [...new Map(now.picked.filter(x => video(x.image)).reverse().map(x => [video(x.image), x.image]))].reverse();
@@ -88,7 +90,7 @@ const Groups = (() => {
     if (!now) { naming = true; draw(); return; }
     const every = images.every(has); every ? takeOut(images) : images.forEach(put); changed();
   }
-  function use(id) { flush(); now = all.find(g => g.id === id); localStorage.setItem(OPEN, id); shown = 0; draw(); }
+  function use(id) { flush(); editing = false; now = all.find(g => g.id === id); localStorage.setItem(OPEN, id); shown = 0; draw(); }
   async function create(name) {
     try {
       const r = await fetch("/api/group/new", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name }) });
@@ -102,14 +104,14 @@ const Groups = (() => {
     document.body.classList.toggle("picking", picking);
     $("#pickBtn").textContent = picking ? "Close style group" : all.length ? "View or pick a style group" : "Pick a style group";
     document.querySelectorAll("#grid .card").forEach(c => {
-      const can = picking && !c.classList.contains("nopick");
-      c.querySelectorAll("[data-pic]").forEach(b => { b.classList.toggle("picked", can && has(b.dataset.pic)); if (b.className.includes("leadbtn")) { b.disabled = !can; b.setAttribute("aria-pressed", !!(can && has(b.dataset.pic))); } });
+      const can = picking && !c.classList.contains("nopick"), on = can && canPick();
+      c.querySelectorAll("[data-pic]").forEach(b => { b.classList.toggle("picked", can && has(b.dataset.pic)); if (b.className.includes("leadbtn")) { b.disabled = !on; b.setAttribute("aria-pressed", !!(can && has(b.dataset.pic))); } });
     });
   }
-  $("#pickBtn").onclick = () => { picking = !picking; naming = picking && !now; folded = false; draw(); };
+  $("#pickBtn").onclick = () => { picking = !picking; editing = false; naming = picking && !now; folded = false; draw(); };
   $("#grid").addEventListener("click", ev => {
     const b = ev.target.closest("button"), c = b?.closest(".card"); if (!picking || !c || c.classList.contains("nopick")) return;
-    if (b.dataset.pic) toggle([b.dataset.pic]);
+    if (b.dataset.pic && canPick()) toggle([b.dataset.pic]);
     if ("closer" in b.dataset) closer(c.querySelector(".leadbtn").dataset.pic);
   });
 
@@ -132,9 +134,9 @@ const Groups = (() => {
       ${now.review ? `<a class="g-btn" href="/review/${esc(now.id)}/review.html" target="_blank">Did I see this right?</a>` : ""}
       ${now.designs.length ? `<button class="g-btn" data-do="designs">Designs</button>` : ""}
       ${now.step < 1 ? "" : `<button class="g-btn" data-do="why" ${n ? "" : "disabled"}>Say why</button>`}
-      <button class="g-btn main" data-do="${now.step < 1 ? "why" : "stop"}" ${n ? "" : "disabled"}>Done picking</button>
+      ${canPick() ? `<button class="g-btn main" data-do="${now.step < 1 ? "why" : "stop"}" ${n ? "" : "disabled"}>Done picking</button>` : `<button class="g-btn" data-do="edit">Change pictures</button>`}
       <button class="g-btn" data-do="fold" aria-expanded="${!folded}">${folded ? "Unfold" : "Fold away"}</button></div>
-      ${goneLine()}${folded ? "" : (n ? `<div class="g-strip">${now.picked.map(x => `<div><button data-note="${esc(x.image)}" aria-label="Notes on: ${esc(title(x.image))}">${img(x.image)}<span>Notes</span></button><button class="g-x" data-off="${esc(x.image)}" aria-label="Take out: ${esc(title(x.image))}" title="Take out">×</button></div>`).join("")}</div>` : `<p class="g-mute">Click any image on the board.</p>`) + next}`;
+      ${goneLine()}${folded ? "" : (n ? `<div class="g-strip">${now.picked.map(x => `<div><button data-note="${esc(x.image)}" aria-label="Notes on: ${esc(title(x.image))}">${img(x.image)}<span>Notes</span></button>${canPick() ? `<button class="g-x" data-off="${esc(x.image)}" aria-label="Take out: ${esc(title(x.image))}" title="Take out">×</button>` : ""}</div>`).join("")}</div>` : `<p class="g-mute">${canPick() ? "Click any image on the board." : "No images. Press Change pictures to add some."}</p>`) + next}`;
     const s = tray.querySelector(".g-strip"); if (s) s.scrollLeft = n > shown && shown ? 1e6 : left;
     shown = n; status();
   }
@@ -151,7 +153,8 @@ const Groups = (() => {
     if (d.do === "putback") putBack();
     if (d.do === "new") { naming = true; drawTray(); }
     if (d.do === "cancel") { naming = false; drawTray(); }
-    if (d.do === "stop") { flush(); picking = false; draw(); }
+    if (d.do === "stop") { flush(); picking = editing = false; draw(); }
+    if (d.do === "edit") { editing = true; draw(); }
     if (d.do === "fold") { folded = !folded; drawTray(); }
     if (d.do === "why") { if (now.step < 1) { now.step = 1; save("step"); } open("drew_you_in"); }
     if (["table", "readings", "suggest", "designs"].includes(d.do)) open(d.do);
